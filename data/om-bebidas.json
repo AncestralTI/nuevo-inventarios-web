@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:15:37.430Z",
+  "generatedAt": "2026-11-28T20:58:07.602Z",
   "rangoFechas": {
     "desde": "2026-09-21",
     "hasta": "2026-11-28"
@@ -131,14 +131,14 @@
       "weekYear": "202648",
       "invMenos7": 46,
       "compras": 24,
-      "vtasIzi": 3,
+      "vtasIzi": 4,
       "vtasExt": 13,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 16,
+      "vtasTot": 17,
       "inv": null,
-      "cierre": 54,
+      "cierre": 53,
       "dif": null
     },
     {
@@ -356,14 +356,14 @@
       "weekYear": "202648",
       "invMenos7": null,
       "compras": 102,
-      "vtasIzi": 5,
+      "vtasIzi": 6,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 5,
+      "vtasTot": 6,
       "inv": null,
-      "cierre": 97,
+      "cierre": 96,
       "dif": null
     },
     {
@@ -491,14 +491,14 @@
       "weekYear": "202648",
       "invMenos7": 0,
       "compras": 42,
-      "vtasIzi": 1,
+      "vtasIzi": 2,
       "vtasExt": 9,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 11,
       "inv": null,
-      "cierre": 32,
+      "cierre": 31,
       "dif": null
     },
     {
@@ -746,14 +746,14 @@
       "weekYear": "202648",
       "invMenos7": null,
       "compras": 28,
-      "vtasIzi": 19,
+      "vtasIzi": 20,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 19,
+      "vtasTot": 20,
       "inv": null,
-      "cierre": 9,
+      "cierre": 8,
       "dif": null
     },
     {
@@ -836,14 +836,14 @@
       "weekYear": "202648",
       "invMenos7": 31,
       "compras": 24,
-      "vtasIzi": 1,
+      "vtasIzi": 2,
       "vtasExt": 7,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 8,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 47,
+      "cierre": 46,
       "dif": null
     },
     {
@@ -8460,6 +8460,76 @@
     },
     {
       "producto": "Agua",
+      "fecha": "2026-11-28",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 53,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Coca Cola",
+      "fecha": "2026-11-28",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 96,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Fanta Papaya",
+      "fecha": "2026-11-28",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 31,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Refresco Artesanal",
+      "fecha": "2026-11-28",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 8,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Sprite Zero",
+      "fecha": "2026-11-28",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 46,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Agua",
       "fecha": "2026-11-16",
       "dia": "lun",
       "compras": 0,
@@ -10093,7 +10163,7 @@
       },
       {
         "weekYear": "202648",
-        "valor": 66
+        "valor": 71
       }
     ],
     "Vtas Ext.": [
@@ -10171,7 +10241,7 @@
       },
       {
         "weekYear": "202648",
-        "valor": 261
+        "valor": 266
       }
     ],
     "Compras": [
@@ -10207,10 +10277,10 @@
     "filasInventariosOmuh": 526,
     "filasCompras": 1654,
     "filasSalidas": 126,
-    "filasVentasIzi": 6636,
+    "filasVentasIzi": 6709,
     "filasVentasPY": 11750,
     "filasExtras": 20264,
-    "filasMovInv": 316,
+    "filasMovInv": 320,
     "filasVentasAncIzi": 5195,
     "warnings": []
   }

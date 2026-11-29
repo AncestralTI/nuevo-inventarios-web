@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T20:57:36.406Z",
+  "generatedAt": "2026-11-29T01:51:26.868Z",
   "rangoFechas": {
     "desde": "2026-09-21",
-    "hasta": "2026-11-28"
+    "hasta": "2026-11-29"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -3653,28 +3653,28 @@
       "weekYear": "202640",
       "invMenos7": 36,
       "compras": 0,
-      "vtas": 11,
+      "vtas": 10,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 11,
+      "vtasTot": 10,
       "inv": 25,
-      "cierre": 25,
-      "dif": 0
+      "cierre": 26,
+      "dif": -1
     },
     {
       "producto": "COCA COLA SIN AZUCAR",
       "weekYear": "202640",
       "invMenos7": 41,
       "compras": 0,
-      "vtas": 12,
+      "vtas": 11,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 12,
+      "vtasTot": 11,
       "inv": 29,
-      "cierre": 29,
-      "dif": 0
+      "cierre": 30,
+      "dif": -1
     },
     {
       "producto": "FANTA",
@@ -5136,8 +5136,8 @@
     "filasInventariosGs": 4470,
     "filasCompras": 2559,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5195,
-    "filasMovInv": 320,
+    "filasVentasIzi": 5088,
+    "filasMovInv": 316,
     "filasDimProducto": 464,
     "warnings": []
   }

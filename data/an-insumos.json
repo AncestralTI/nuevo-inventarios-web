@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T20:57:05.456Z",
+  "generatedAt": "2026-11-29T01:50:56.598Z",
   "rangoFechas": {
     "desde": "2026-09-21",
-    "hasta": "2026-11-28"
+    "hasta": "2026-11-29"
   },
   "insumos": [
     "Chuleton",
@@ -233,12 +233,12 @@
       "insumo": "Pescado amazonico",
       "weekYear": "202648",
       "invMenos7": 9,
-      "compras": 39,
+      "compras": 41,
       "vtas": 9,
       "salidas": 0,
       "vtasTot": 9,
       "inv": null,
-      "cierre": 39,
+      "cierre": 41,
       "dif": null
     },
     {
@@ -1434,60 +1434,60 @@
       "weekYear": "202640",
       "invMenos7": 7,
       "compras": 25,
-      "vtas": 22,
+      "vtas": 15,
       "salidas": 0,
-      "vtasTot": 22,
+      "vtasTot": 15,
       "inv": 10,
-      "cierre": 10,
-      "dif": 0
+      "cierre": 17,
+      "dif": -7
     },
     {
       "insumo": "Corazon de pollo",
       "weekYear": "202640",
       "invMenos7": 16,
       "compras": 6,
-      "vtas": 4,
+      "vtas": 3,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 3,
       "inv": 18,
-      "cierre": 18,
-      "dif": 0
+      "cierre": 19,
+      "dif": -1
     },
     {
       "insumo": "Cordero",
       "weekYear": "202640",
       "invMenos7": 16,
       "compras": 20,
-      "vtas": 14,
+      "vtas": 11,
       "salidas": 0,
-      "vtasTot": 14,
+      "vtasTot": 11,
       "inv": 22,
-      "cierre": 22,
-      "dif": 0
+      "cierre": 25,
+      "dif": -3
     },
     {
       "insumo": "Keperi",
       "weekYear": "202640",
       "invMenos7": 34,
       "compras": 40,
-      "vtas": 34,
+      "vtas": 29,
       "salidas": 1,
-      "vtasTot": 35,
+      "vtasTot": 30,
       "inv": 38,
-      "cierre": 39,
-      "dif": -1
+      "cierre": 44,
+      "dif": -6
     },
     {
       "insumo": "Llama",
       "weekYear": "202640",
       "invMenos7": 24,
       "compras": 20,
-      "vtas": 12,
+      "vtas": 10,
       "salidas": 7.35,
-      "vtasTot": 19.35,
+      "vtasTot": 17.35,
       "inv": 16,
-      "cierre": 24.65,
-      "dif": -8.65
+      "cierre": 26.65,
+      "dif": -10.65
     },
     {
       "insumo": "Matambre de cerdo",
@@ -1506,12 +1506,12 @@
       "weekYear": "202640",
       "invMenos7": 37,
       "compras": 47,
-      "vtas": 25,
+      "vtas": 19,
       "salidas": 17.43,
-      "vtasTot": 42.43,
+      "vtasTot": 36.43,
       "inv": 36,
-      "cierre": 41.57,
-      "dif": -5.57
+      "cierre": 47.57,
+      "dif": -11.57
     },
     {
       "insumo": "Oreja de cerdo",
@@ -1530,24 +1530,24 @@
       "weekYear": "202640",
       "invMenos7": 28,
       "compras": 21,
-      "vtas": 17,
+      "vtas": 13,
       "salidas": 0,
-      "vtasTot": 17,
+      "vtasTot": 13,
       "inv": 32,
-      "cierre": 32,
-      "dif": 0
+      "cierre": 36,
+      "dif": -4
     },
     {
       "insumo": "Panza",
       "weekYear": "202640",
       "invMenos7": 13,
       "compras": 21,
-      "vtas": 10,
+      "vtas": 8,
       "salidas": 6.12,
-      "vtasTot": 16.12,
+      "vtasTot": 14.12,
       "inv": 21,
-      "cierre": 17.88,
-      "dif": 3.12
+      "cierre": 19.88,
+      "dif": 1.12
     },
     {
       "insumo": "Pato",
@@ -1566,12 +1566,12 @@
       "weekYear": "202640",
       "invMenos7": 10,
       "compras": 25,
-      "vtas": 12,
+      "vtas": 9,
       "salidas": 0,
-      "vtasTot": 12,
+      "vtasTot": 9,
       "inv": 20,
-      "cierre": 23,
-      "dif": -3
+      "cierre": 26,
+      "dif": -6
     },
     {
       "insumo": "Pescado amazonico",
@@ -1590,12 +1590,12 @@
       "weekYear": "202640",
       "invMenos7": 45,
       "compras": 18,
-      "vtas": 45,
+      "vtas": 35,
       "salidas": 11,
-      "vtasTot": 56,
+      "vtasTot": 46,
       "inv": 30,
-      "cierre": 7,
-      "dif": 23
+      "cierre": 17,
+      "dif": 13
     },
     {
       "insumo": "Chuleton",
@@ -2095,10 +2095,10 @@
       "insumo": "Pescado amazonico",
       "fecha": "2026-11-26",
       "dia": "jue",
-      "compras": 39,
+      "compras": 41,
       "vtas": 0,
       "salidas": 0,
-      "invEsperado": 36,
+      "invEsperado": 38,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -2218,7 +2218,7 @@
       "compras": 0,
       "vtas": 6,
       "salidas": 0,
-      "invEsperado": 30,
+      "invEsperado": 32,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -3214,7 +3214,7 @@
       },
       {
         "weekYear": "202648",
-        "valor": 218
+        "valor": 220
       }
     ]
   },
@@ -3224,6 +3224,6 @@
     "filasSalidas": 1111,
     "filasMatriz": 23,
     "filasInventarios": 514,
-    "filasVentasIzi": 5195
+    "filasVentasIzi": 5088
   }
 }

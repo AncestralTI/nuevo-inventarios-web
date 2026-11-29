@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:41:01.122Z",
+  "generatedAt": "2026-11-29T18:19:54.857Z",
   "rangoFechas": {
     "desde": "2026-09-21",
     "hasta": "2026-11-29"
@@ -18501,7 +18501,7 @@
     "filasCompras": 2559,
     "filasMatrizChuleton": 1,
     "filasVentasIzi": 5088,
-    "filasMovInv": 316,
+    "filasMovInv": 317,
     "filasDimProducto": 464,
     "warnings": []
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:29:06.549Z",
+  "generatedAt": "2026-11-30T08:51:51.008Z",
   "rangoFechas": {
     "desde": "2026-09-28",
     "hasta": "2026-11-30"
@@ -129,7 +129,7 @@
     {
       "producto": "Agua",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 44,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -138,13 +138,13 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 44,
       "dif": null
     },
     {
       "producto": "Agua con gas",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 58,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -153,7 +153,7 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 58,
       "dif": null
     },
     {
@@ -249,7 +249,7 @@
     {
       "producto": "Cerveza Bendita Hoppy Lager",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 25,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -258,7 +258,7 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 25,
       "dif": null
     },
     {
@@ -279,7 +279,7 @@
     {
       "producto": "Cerveza Huari",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 124,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -288,7 +288,7 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 124,
       "dif": null
     },
     {
@@ -324,7 +324,7 @@
     {
       "producto": "Chop Cerveza",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 0,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -339,7 +339,7 @@
     {
       "producto": "Chop Cerveza 2X1",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 0,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -369,7 +369,7 @@
     {
       "producto": "COCA COLA",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 156,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -378,7 +378,7 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 156,
       "dif": null
     },
     {
@@ -414,7 +414,7 @@
     {
       "producto": "Coca Zero",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 53,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -423,13 +423,13 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 53,
       "dif": null
     },
     {
       "producto": "Curandero",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 13,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -438,7 +438,7 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 13,
       "dif": null
     },
     {
@@ -459,7 +459,7 @@
     {
       "producto": "FANTA",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 91,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -468,13 +468,13 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 91,
       "dif": null
     },
     {
       "producto": "Fanta Guarana",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 0,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -489,7 +489,7 @@
     {
       "producto": "Fanta Papaya",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 29,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -498,7 +498,7 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 29,
       "dif": null
     },
     {
@@ -534,7 +534,7 @@
     {
       "producto": "Guaraná Antártica",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 35,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -543,7 +543,7 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 35,
       "dif": null
     },
     {
@@ -624,7 +624,7 @@
     {
       "producto": "Mandala Frambuesa",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 19,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -633,13 +633,13 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 19,
       "dif": null
     },
     {
       "producto": "Pepsi",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 239,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -648,7 +648,7 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 239,
       "dif": null
     },
     {
@@ -819,7 +819,7 @@
     {
       "producto": "SPRITE",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 38,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -828,13 +828,13 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 38,
       "dif": null
     },
     {
       "producto": "Sprite Zero",
       "weekYear": "202649",
-      "invMenos7": null,
+      "invMenos7": 36,
       "compras": 0,
       "vtasIzi": 0,
       "vtasExt": 0,
@@ -843,7 +843,7 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 36,
       "dif": null
     },
     {
@@ -867,14 +867,14 @@
       "invMenos7": 46,
       "compras": 24,
       "vtasIzi": 4,
-      "vtasExt": 15,
+      "vtasExt": 22,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 19,
-      "inv": null,
-      "cierre": 51,
-      "dif": null
+      "vtasTot": 26,
+      "inv": 44,
+      "cierre": 44,
+      "dif": 0
     },
     {
       "producto": "Agua con gas",
@@ -882,14 +882,14 @@
       "invMenos7": 65,
       "compras": 12,
       "vtasIzi": 7,
-      "vtasExt": 10,
+      "vtasExt": 12,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 17,
-      "inv": null,
-      "cierre": 60,
-      "dif": null
+      "vtasTot": 19,
+      "inv": 58,
+      "cierre": 58,
+      "dif": 0
     },
     {
       "producto": "BENDITA HOPPY",
@@ -992,9 +992,9 @@
       "vtasAnc": 0,
       "salidas": 0,
       "vtasTot": 3,
-      "inv": null,
+      "inv": 25,
       "cierre": 25,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "Cerveza Bendita IPA",
@@ -1016,15 +1016,15 @@
       "weekYear": "202648",
       "invMenos7": 143,
       "compras": 0,
-      "vtasIzi": 13,
+      "vtasIzi": 14,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 1,
-      "vtasTot": 14,
-      "inv": null,
-      "cierre": 129,
-      "dif": null
+      "vtasTot": 15,
+      "inv": 124,
+      "cierre": 128,
+      "dif": -4
     },
     {
       "producto": "Cerveza Uyuni",
@@ -1067,7 +1067,7 @@
       "vtasAnc": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1082,7 +1082,7 @@
       "vtasAnc": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1107,14 +1107,14 @@
       "invMenos7": 152,
       "compras": 0,
       "vtasIzi": 0,
-      "vtasExt": 73,
+      "vtasExt": 87,
       "vtasPY": 0,
       "vtasAnc": 8,
       "salidas": 0,
-      "vtasTot": 81,
-      "inv": null,
-      "cierre": 71,
-      "dif": null
+      "vtasTot": 95,
+      "inv": 156,
+      "cierre": 57,
+      "dif": 99
     },
     {
       "producto": "Coca Cola MINI",
@@ -1152,14 +1152,14 @@
       "invMenos7": 63,
       "compras": 66,
       "vtasIzi": 14,
-      "vtasExt": 47,
+      "vtasExt": 60,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 61,
-      "inv": null,
-      "cierre": 68,
-      "dif": null
+      "vtasTot": 74,
+      "inv": 53,
+      "cierre": 55,
+      "dif": -2
     },
     {
       "producto": "Curandero",
@@ -1172,9 +1172,9 @@
       "vtasAnc": 0,
       "salidas": 0,
       "vtasTot": 5,
-      "inv": null,
+      "inv": 13,
       "cierre": 1,
-      "dif": null
+      "dif": 12
     },
     {
       "producto": "Fanta",
@@ -1197,14 +1197,14 @@
       "invMenos7": 80,
       "compras": 0,
       "vtasIzi": 0,
-      "vtasExt": 10,
+      "vtasExt": 12,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 10,
-      "inv": null,
-      "cierre": 70,
-      "dif": null
+      "vtasTot": 12,
+      "inv": 91,
+      "cierre": 68,
+      "dif": 23
     },
     {
       "producto": "Fanta Guarana",
@@ -1217,7 +1217,7 @@
       "vtasAnc": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1227,14 +1227,14 @@
       "invMenos7": 0,
       "compras": 42,
       "vtasIzi": 2,
-      "vtasExt": 10,
+      "vtasExt": 11,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 12,
-      "inv": null,
-      "cierre": 30,
-      "dif": null
+      "vtasTot": 13,
+      "inv": 29,
+      "cierre": 29,
+      "dif": 0
     },
     {
       "producto": "Fanta Papaya MINI",
@@ -1272,14 +1272,14 @@
       "invMenos7": 56,
       "compras": 0,
       "vtasIzi": 2,
-      "vtasExt": 17,
+      "vtasExt": 19,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 19,
-      "inv": null,
-      "cierre": 37,
-      "dif": null
+      "vtasTot": 21,
+      "inv": 35,
+      "cierre": 35,
+      "dif": 0
     },
     {
       "producto": "HOPPY BARRIL",
@@ -1367,9 +1367,9 @@
       "vtasAnc": 0,
       "salidas": 0,
       "vtasTot": 5,
-      "inv": null,
+      "inv": 19,
       "cierre": 7,
-      "dif": null
+      "dif": 12
     },
     {
       "producto": "Pepsi",
@@ -1377,14 +1377,14 @@
       "invMenos7": 243,
       "compras": 0,
       "vtasIzi": 0,
-      "vtasExt": 3,
+      "vtasExt": 4,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 3,
-      "inv": null,
-      "cierre": 240,
-      "dif": null
+      "vtasTot": 4,
+      "inv": 239,
+      "cierre": 239,
+      "dif": 0
     },
     {
       "producto": "Pepsi Black",
@@ -1557,14 +1557,14 @@
       "invMenos7": 41,
       "compras": 0,
       "vtasIzi": 0,
-      "vtasExt": 22,
+      "vtasExt": 25,
       "vtasPY": 0,
       "vtasAnc": 1,
       "salidas": 0,
-      "vtasTot": 23,
-      "inv": null,
-      "cierre": 18,
-      "dif": null
+      "vtasTot": 26,
+      "inv": 38,
+      "cierre": 15,
+      "dif": 23
     },
     {
       "producto": "Sprite Zero",
@@ -1572,14 +1572,14 @@
       "invMenos7": 31,
       "compras": 24,
       "vtasIzi": 3,
-      "vtasExt": 10,
+      "vtasExt": 15,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 13,
-      "inv": null,
-      "cierre": 42,
-      "dif": null
+      "vtasTot": 18,
+      "inv": 36,
+      "cierre": 37,
+      "dif": -1
     },
     {
       "producto": "UYUNI",
@@ -8641,6 +8641,34 @@
       "dif": null
     },
     {
+      "producto": "Agua",
+      "fecha": "2026-11-29",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 7,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 44,
+      "invIniFin": 44,
+      "dif": 0
+    },
+    {
+      "producto": "Agua con gas",
+      "fecha": "2026-11-29",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 2,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 58,
+      "invIniFin": 58,
+      "dif": 0
+    },
+    {
       "producto": "Cerveza Bendita Hoppy Lager",
       "fecha": "2026-11-29",
       "dia": "dom",
@@ -8651,22 +8679,22 @@
       "vtasAnc": 0,
       "salidas": 0,
       "invEsperado": 25,
-      "invIniFin": null,
-      "dif": null
+      "invIniFin": 25,
+      "dif": 0
     },
     {
       "producto": "Cerveza Huari",
       "fecha": "2026-11-29",
       "dia": "dom",
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 129,
-      "invIniFin": null,
-      "dif": null
+      "invEsperado": 128,
+      "invIniFin": 124,
+      "dif": -4
     },
     {
       "producto": "Coca Cola",
@@ -8683,18 +8711,32 @@
       "dif": null
     },
     {
+      "producto": "COCA COLA",
+      "fecha": "2026-11-29",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 14,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 57,
+      "invIniFin": 156,
+      "dif": 99
+    },
+    {
       "producto": "Coca Zero",
       "fecha": "2026-11-29",
       "dia": "dom",
       "compras": 0,
       "vtas": 2,
-      "vtasExt": 0,
+      "vtasExt": 13,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 68,
-      "invIniFin": null,
-      "dif": null
+      "invEsperado": 55,
+      "invIniFin": 53,
+      "dif": -2
     },
     {
       "producto": "Curandero",
@@ -8707,8 +8749,50 @@
       "vtasAnc": 0,
       "salidas": 0,
       "invEsperado": 1,
-      "invIniFin": null,
-      "dif": null
+      "invIniFin": 13,
+      "dif": 12
+    },
+    {
+      "producto": "FANTA",
+      "fecha": "2026-11-29",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 2,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 68,
+      "invIniFin": 91,
+      "dif": 23
+    },
+    {
+      "producto": "Fanta Papaya",
+      "fecha": "2026-11-29",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 1,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 29,
+      "invIniFin": 29,
+      "dif": 0
+    },
+    {
+      "producto": "Guaraná Antártica",
+      "fecha": "2026-11-29",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 2,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 35,
+      "invIniFin": 35,
+      "dif": 0
     },
     {
       "producto": "Mandala Frambuesa",
@@ -8721,8 +8805,22 @@
       "vtasAnc": 0,
       "salidas": 0,
       "invEsperado": 7,
-      "invIniFin": null,
-      "dif": null
+      "invIniFin": 19,
+      "dif": 12
+    },
+    {
+      "producto": "Pepsi",
+      "fecha": "2026-11-29",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 1,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 239,
+      "invIniFin": 239,
+      "dif": 0
     },
     {
       "producto": "Refresco Artesanal",
@@ -8753,18 +8851,32 @@
       "dif": null
     },
     {
+      "producto": "SPRITE",
+      "fecha": "2026-11-29",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 3,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 15,
+      "invIniFin": 38,
+      "dif": 23
+    },
+    {
       "producto": "Sprite Zero",
       "fecha": "2026-11-29",
       "dia": "dom",
       "compras": 0,
       "vtas": 1,
-      "vtasExt": 0,
+      "vtasExt": 5,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 42,
-      "invIniFin": null,
-      "dif": null
+      "invEsperado": 37,
+      "invIniFin": 36,
+      "dif": -1
     }
   ],
   "serieSemanal": {
@@ -8787,7 +8899,7 @@
       },
       {
         "weekYear": "202648",
-        "valor": 105
+        "valor": 106
       },
       {
         "weekYear": "202649",
@@ -8813,7 +8925,7 @@
       },
       {
         "weekYear": "202648",
-        "valor": 217
+        "valor": 267
       },
       {
         "weekYear": "202649",
@@ -8865,7 +8977,7 @@
       },
       {
         "weekYear": "202648",
-        "valor": 348
+        "valor": 399
       },
       {
         "weekYear": "202649",
@@ -8902,13 +9014,13 @@
   "meta": {
     "ventasIziDisponibles": true,
     "filasDimProducto": 464,
-    "filasInventariosOmuh": 526,
+    "filasInventariosOmuh": 542,
     "filasCompras": 1654,
     "filasSalidas": 127,
-    "filasVentasIzi": 6788,
-    "filasVentasPY": 11790,
-    "filasExtras": 20366,
-    "filasMovInv": 316,
+    "filasVentasIzi": 6815,
+    "filasVentasPY": 11816,
+    "filasExtras": 20480,
+    "filasMovInv": 319,
     "filasVentasAncIzi": 5058,
     "warnings": []
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:51:51.008Z",
+  "generatedAt": "2026-11-30T21:51:12.741Z",
   "rangoFechas": {
     "desde": "2026-09-28",
     "hasta": "2026-11-30"
@@ -356,12 +356,12 @@
       "weekYear": "202649",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 0,
+      "vtasIzi": 1,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1165,7 +1165,7 @@
       "producto": "Curandero",
       "weekYear": "202648",
       "invMenos7": 6,
-      "compras": 0,
+      "compras": 12,
       "vtasIzi": 5,
       "vtasExt": 0,
       "vtasPY": 0,
@@ -1173,8 +1173,8 @@
       "salidas": 0,
       "vtasTot": 5,
       "inv": 13,
-      "cierre": 1,
-      "dif": 12
+      "cierre": 13,
+      "dif": 0
     },
     {
       "producto": "Fanta",
@@ -1360,7 +1360,7 @@
       "producto": "Mandala Frambuesa",
       "weekYear": "202648",
       "invMenos7": 12,
-      "compras": 0,
+      "compras": 12,
       "vtasIzi": 5,
       "vtasExt": 0,
       "vtasPY": 0,
@@ -1368,8 +1368,8 @@
       "salidas": 0,
       "vtasTot": 5,
       "inv": 19,
-      "cierre": 7,
-      "dif": 12
+      "cierre": 19,
+      "dif": 0
     },
     {
       "producto": "Pepsi",
@@ -7479,6 +7479,20 @@
   ],
   "detalleDiario": [
     {
+      "producto": "Coca Cola",
+      "fecha": "2026-11-30",
+      "dia": "lun",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "Agua",
       "fecha": "2026-11-23",
       "dia": "lun",
@@ -8140,13 +8154,13 @@
       "producto": "Curandero",
       "fecha": "2026-11-26",
       "dia": "jue",
-      "compras": 0,
+      "compras": 12,
       "vtas": 2,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 4,
+      "invEsperado": 16,
       "invIniFin": null,
       "dif": null
     },
@@ -8356,7 +8370,7 @@
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 2,
+      "invEsperado": 14,
       "invIniFin": null,
       "dif": null
     },
@@ -8599,6 +8613,20 @@
       "dif": null
     },
     {
+      "producto": "Mandala Frambuesa",
+      "fecha": "2026-11-28",
+      "dia": "sáb",
+      "compras": 12,
+      "vtas": 0,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 20,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "Refresco Artesanal",
       "fecha": "2026-11-28",
       "dia": "sáb",
@@ -8748,9 +8776,9 @@
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 1,
+      "invEsperado": 13,
       "invIniFin": 13,
-      "dif": 12
+      "dif": 0
     },
     {
       "producto": "FANTA",
@@ -8804,9 +8832,9 @@
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 7,
+      "invEsperado": 19,
       "invIniFin": 19,
-      "dif": 12
+      "dif": 0
     },
     {
       "producto": "Pepsi",
@@ -8903,7 +8931,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 0
+        "valor": 1
       }
     ],
     "Vtas Ext.": [
@@ -8981,7 +9009,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 0
+        "valor": 1
       }
     ],
     "Compras": [
@@ -9003,7 +9031,7 @@
       },
       {
         "weekYear": "202648",
-        "valor": 346
+        "valor": 370
       },
       {
         "weekYear": "202649",
@@ -9015,12 +9043,12 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 464,
     "filasInventariosOmuh": 542,
-    "filasCompras": 1654,
+    "filasCompras": 1658,
     "filasSalidas": 127,
-    "filasVentasIzi": 6815,
+    "filasVentasIzi": 6826,
     "filasVentasPY": 11816,
     "filasExtras": 20480,
-    "filasMovInv": 319,
+    "filasMovInv": 320,
     "filasVentasAncIzi": 5058,
     "warnings": []
   }

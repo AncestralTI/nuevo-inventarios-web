@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:51:37.856Z",
+  "generatedAt": "2026-11-30T21:50:54.634Z",
   "rangoFechas": {
     "desde": "2026-09-28",
     "hasta": "2026-11-30"
@@ -79,14 +79,14 @@
       "weekYear": "202649",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 0,
+      "vtasIzi": 7.5,
       "vtasAnc": 0,
       "vtasPY": 0,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 7.5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -129,7 +129,7 @@
       "insumo": "Carne Molida 130g",
       "weekYear": "202648",
       "invMenos7": null,
-      "compras": 0,
+      "compras": 341,
       "vtasIzi": 499.5,
       "vtasAnc": 1,
       "vtasPY": 57,
@@ -588,6 +588,17 @@
   "detalleDiario": [
     {
       "insumo": "Carne Molida 130g",
+      "fecha": "2026-11-30",
+      "dia": "lun",
+      "compras": 0,
+      "vtas": 7.5,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Carne Molida 130g",
       "fecha": "2026-11-23",
       "dia": "lun",
       "compras": 0,
@@ -656,10 +667,10 @@
       "insumo": "Carne Molida 130g",
       "fecha": "2026-11-25",
       "dia": "mié",
-      "compras": 0,
+      "compras": 341,
       "vtas": 131.5,
       "salidas": 91,
-      "invEsperado": 0,
+      "invEsperado": 55,
       "invFin": null,
       "dif": null
     },
@@ -681,7 +692,7 @@
       "compras": 0,
       "vtas": 48.5,
       "salidas": 0,
-      "invEsperado": 0,
+      "invEsperado": 6.5,
       "invFin": null,
       "dif": null
     },
@@ -831,7 +842,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 0
+        "valor": 7.5
       }
     ],
     "Vtas Anc": [
@@ -987,7 +998,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 0
+        "valor": 7.5
       }
     ],
     "Compras": [
@@ -1009,7 +1020,7 @@
       },
       {
         "weekYear": "202648",
-        "valor": 89
+        "valor": 430
       },
       {
         "weekYear": "202649",
@@ -1021,12 +1032,12 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 464,
     "filasInventariosUnitarios": 0,
-    "filasCompras": 1654,
+    "filasCompras": 1658,
     "filasSalidas": 127,
-    "filasVentasIzi": 6815,
+    "filasVentasIzi": 6826,
     "filasVentasPY": 11816,
     "filasExtras": 20480,
-    "filasMovInv": 319,
+    "filasMovInv": 320,
     "filasVentasAncIzi": 5058,
     "warnings": []
   }

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T21:50:37.643Z",
+  "generatedAt": "2026-12-01T10:15:43.218Z",
   "rangoFechas": {
     "desde": "2026-09-28",
-    "hasta": "2026-11-30"
+    "hasta": "2026-12-01"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -3905,14 +3905,14 @@
       "weekYear": "202640",
       "invMenos7": 8,
       "compras": 12,
-      "vtas": 3,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 1,
       "inv": 17,
-      "cierre": 17,
-      "dif": 0
+      "cierre": 19,
+      "dif": -2
     },
     {
       "producto": "BENDITA PILS",
@@ -4073,28 +4073,28 @@
       "weekYear": "202640",
       "invMenos7": 36,
       "compras": 0,
-      "vtas": 10,
+      "vtas": 9,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 9,
       "inv": 25,
-      "cierre": 26,
-      "dif": -1
+      "cierre": 27,
+      "dif": -2
     },
     {
       "producto": "COCA COLA SIN AZUCAR",
       "weekYear": "202640",
       "invMenos7": 41,
       "compras": 0,
-      "vtas": 11,
+      "vtas": 10,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 11,
+      "vtasTot": 10,
       "inv": 29,
-      "cierre": 30,
-      "dif": -1
+      "cierre": 31,
+      "dif": -2
     },
     {
       "producto": "FANTA",
@@ -4603,8 +4603,8 @@
     "filasInventariosGs": 4552,
     "filasCompras": 2561,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5058,
-    "filasMovInv": 320,
+    "filasVentasIzi": 4996,
+    "filasMovInv": 288,
     "filasDimProducto": 464,
     "warnings": []
   }

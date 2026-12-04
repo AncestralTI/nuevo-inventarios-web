@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:08:12.025Z",
+  "generatedAt": "2026-12-04T15:52:41.513Z",
   "rangoFechas": {
     "desde": "2026-09-28",
     "hasta": "2026-12-04"
@@ -537,14 +537,14 @@
       "producto": "CAMPOS DE SOLANA / \"ESTHER ORTIZ\"",
       "weekYear": "202649",
       "invMenos7": 1,
-      "compras": 0,
+      "compras": 2,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 1,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -17400,6 +17400,19 @@
       "dif": null
     },
     {
+      "producto": "CAMPOS DE SOLANA / \"ESTHER ORTIZ\"",
+      "fecha": "2026-12-03",
+      "dia": "jue",
+      "compras": 2,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "CAÑON ESCONDIDO - RED BLEND",
       "fecha": "2026-12-03",
       "dia": "jue",
@@ -17957,7 +17970,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 12
+        "valor": 14
       }
     ]
   },
@@ -17965,7 +17978,7 @@
     "ventasIziDisponibles": true,
     "filasApertura": 1534,
     "filasInventariosGs": 4552,
-    "filasCompras": 2576,
+    "filasCompras": 2579,
     "filasMatrizChuleton": 1,
     "filasVentasIzi": 4893,
     "filasMovInv": 288,

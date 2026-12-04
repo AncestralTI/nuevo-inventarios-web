@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:52:24.883Z",
+  "generatedAt": "2026-12-04T22:55:56.646Z",
   "rangoFechas": {
     "desde": "2026-09-28",
     "hasta": "2026-12-04"
@@ -114,11 +114,11 @@
       "weekYear": "202649",
       "invMenos7": 24,
       "compras": 18,
-      "vtas": 4,
+      "vtas": 5,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 5,
       "inv": null,
-      "cierre": 38,
+      "cierre": 37,
       "dif": null
     },
     {
@@ -126,11 +126,11 @@
       "weekYear": "202649",
       "invMenos7": 59,
       "compras": 22,
-      "vtas": 18,
+      "vtas": 22,
       "salidas": 11,
-      "vtasTot": 29,
+      "vtasTot": 33,
       "inv": null,
-      "cierre": 52,
+      "cierre": 48,
       "dif": null
     },
     {
@@ -138,11 +138,11 @@
       "weekYear": "202649",
       "invMenos7": 7,
       "compras": 29,
-      "vtas": 11,
+      "vtas": 12,
       "salidas": 1.6,
-      "vtasTot": 12.6,
+      "vtasTot": 13.6,
       "inv": null,
-      "cierre": 23.4,
+      "cierre": 22.4,
       "dif": null
     },
     {
@@ -161,12 +161,12 @@
       "insumo": "Ojo de bife",
       "weekYear": "202649",
       "invMenos7": 37,
-      "compras": 35,
-      "vtas": 32,
+      "compras": 70,
+      "vtas": 34,
       "salidas": 4.43,
-      "vtasTot": 36.43,
+      "vtasTot": 38.43,
       "inv": null,
-      "cierre": 35.57,
+      "cierre": 68.57,
       "dif": null
     },
     {
@@ -186,11 +186,11 @@
       "weekYear": "202649",
       "invMenos7": 30,
       "compras": 19,
-      "vtas": 6,
+      "vtas": 8,
       "salidas": 4,
-      "vtasTot": 10,
+      "vtasTot": 12,
       "inv": null,
-      "cierre": 39,
+      "cierre": 37,
       "dif": null
     },
     {
@@ -221,12 +221,12 @@
       "insumo": "Pechuga de pollo",
       "weekYear": "202649",
       "invMenos7": 25,
-      "compras": 0,
+      "compras": 7,
       "vtas": 7,
       "salidas": 0,
       "vtasTot": 7,
       "inv": null,
-      "cierre": 18,
+      "cierre": 25,
       "dif": null
     },
     {
@@ -246,11 +246,11 @@
       "weekYear": "202649",
       "invMenos7": 60,
       "compras": 0,
-      "vtas": 13,
+      "vtas": 14,
       "salidas": 6,
-      "vtasTot": 19,
+      "vtasTot": 20,
       "inv": null,
-      "cierre": 41,
+      "cierre": 40,
       "dif": null
     },
     {
@@ -2224,6 +2224,90 @@
       "dif": null
     },
     {
+      "insumo": "Cordero",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "salidas": 0,
+      "invEsperado": 13,
+      "invIni": null,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Keperi",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 4,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIni": null,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Llama",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "salidas": 0,
+      "invEsperado": 15.4,
+      "invIni": null,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Ojo de bife",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 35,
+      "vtas": 2,
+      "salidas": 0,
+      "invEsperado": 31.57,
+      "invIni": null,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Ossobuco",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 2,
+      "salidas": 0,
+      "invEsperado": 7,
+      "invIni": null,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Pechuga de pollo",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 7,
+      "vtas": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIni": null,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Trucha",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIni": null,
+      "invFin": null,
+      "dif": null
+    },
+    {
       "insumo": "Pato",
       "fecha": "2026-11-23",
       "dia": "lun",
@@ -2920,7 +3004,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 120
+        "valor": 131
       }
     ],
     "Salidas": [
@@ -2972,7 +3056,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 155.26
+        "valor": 166.26
       }
     ],
     "Compras (Un)": [
@@ -2998,16 +3082,16 @@
       },
       {
         "weekYear": "202649",
-        "valor": 176
+        "valor": 218
       }
     ]
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasCompras": 2579,
+    "filasCompras": 2594,
     "filasSalidas": 1151,
     "filasMatriz": 23,
     "filasInventarios": 527,
-    "filasVentasIzi": 4893
+    "filasVentasIzi": 4915
   }
 }

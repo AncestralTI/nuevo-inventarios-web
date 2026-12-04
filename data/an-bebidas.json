@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:52:51.713Z",
+  "generatedAt": "2026-12-04T22:56:25.528Z",
   "rangoFechas": {
     "desde": "2026-09-28",
     "hasta": "2026-12-04"
@@ -307,13 +307,13 @@
       "weekYear": "202649",
       "invMenos7": 28,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 27,
+      "cierre": 26,
       "dif": null
     },
     {
@@ -432,14 +432,14 @@
       "producto": "POTOSINA PILSNER",
       "weekYear": "202649",
       "invMenos7": 4,
-      "compras": 0,
-      "vtas": 1,
+      "compras": 24,
+      "vtas": 9,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 3,
+      "cierre": 19,
       "dif": null
     },
     {
@@ -4479,6 +4479,32 @@
     },
     {
       "producto": "COCA COLA SIN AZUCAR",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 26,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "POTOSINA PILSNER",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 24,
+      "vtas": 8,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 19,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA SIN AZUCAR",
       "fecha": "2026-11-24",
       "dia": "mar",
       "compras": 18,
@@ -4645,7 +4671,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 19
+        "valor": 28
       }
     ],
     "Vtas Ext": [
@@ -4723,7 +4749,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 19
+        "valor": 28
       }
     ],
     "Salidas": [
@@ -4775,7 +4801,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 0
+        "valor": 24
       }
     ]
   },
@@ -4783,10 +4809,10 @@
     "ventasIziDisponibles": true,
     "filasApertura": 1534,
     "filasInventariosGs": 4552,
-    "filasCompras": 2579,
+    "filasCompras": 2594,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4893,
-    "filasMovInv": 288,
+    "filasVentasIzi": 4915,
+    "filasMovInv": 292,
     "filasDimProducto": 464,
     "warnings": []
   }

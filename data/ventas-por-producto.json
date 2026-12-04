@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:53:23.045Z",
+  "generatedAt": "2026-12-04T22:57:03.566Z",
   "fuente": "API iZi Soluciones (facturas + items-inventarios), sucursal Ancestral (79344)",
   "rango": {
     "desde": "2026-11-04",
@@ -9517,6 +9517,142 @@
       "fecha": "2026-12-03",
       "cantidad": 2,
       "monto": 80
+    },
+    {
+      "codProducto": "ANC00078",
+      "producto": "MENU 3 TIEMPOS",
+      "categoria": "EVENTOS",
+      "fecha": "2026-12-04",
+      "cantidad": 25,
+      "monto": 5500
+    },
+    {
+      "codProducto": "ANC00366",
+      "producto": "SERVICIO DE BEBIDAS SIN ALCOHOL",
+      "categoria": "BEBIDAS SIN ALCOHOL",
+      "fecha": "2026-12-04",
+      "cantidad": 25,
+      "monto": 1125
+    },
+    {
+      "codProducto": "ANC00320",
+      "producto": "SERVICIO DE BRINDIS",
+      "categoria": "VINOS",
+      "fecha": "2026-12-04",
+      "cantidad": 25,
+      "monto": 625
+    },
+    {
+      "codProducto": "ANC00099",
+      "producto": "PARRILLA OJO DE BIFE",
+      "categoria": "FUERTES",
+      "fecha": "2026-12-04",
+      "cantidad": 2,
+      "monto": 320
+    },
+    {
+      "codProducto": "ANC00207",
+      "producto": "BERRIES TONIC",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-04",
+      "cantidad": 1,
+      "monto": 50
+    },
+    {
+      "codProducto": "ANC00023",
+      "producto": "COCTELITO DE TUMBO",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-04",
+      "cantidad": 3,
+      "monto": 120
+    },
+    {
+      "codProducto": "ANC00046",
+      "producto": "CHOCOLATE",
+      "categoria": "DULCES",
+      "fecha": "2026-12-04",
+      "cantidad": 4,
+      "monto": 200
+    },
+    {
+      "codProducto": "ANC00105",
+      "producto": "COCA COLA SIN AZUCAR",
+      "categoria": "GASEOSA",
+      "fecha": "2026-12-04",
+      "cantidad": 1,
+      "monto": 15
+    },
+    {
+      "codProducto": "ANC00001",
+      "producto": "AGUA C/G",
+      "categoria": "AGUAS",
+      "fecha": "2026-12-04",
+      "cantidad": 1,
+      "monto": 15
+    },
+    {
+      "codProducto": "ANC00095",
+      "producto": "OSSOBUCO A LA BOLIVIANA",
+      "categoria": "FUERTES",
+      "fecha": "2026-12-04",
+      "cantidad": 2,
+      "monto": 320
+    },
+    {
+      "codProducto": "ANC00331",
+      "producto": "CORDERO A LA CRUZ",
+      "categoria": "COMIDAS",
+      "fecha": "2026-12-04",
+      "cantidad": 1,
+      "monto": 150
+    },
+    {
+      "codProducto": "ANC00182",
+      "producto": "POTOSINA PILSNER",
+      "categoria": "CERVEZA",
+      "fecha": "2026-12-04",
+      "cantidad": 8,
+      "monto": 240
+    },
+    {
+      "codProducto": "ANC00093",
+      "producto": "KEPERI AHUMADO",
+      "categoria": "FUERTES",
+      "fecha": "2026-12-04",
+      "cantidad": 4,
+      "monto": 560
+    },
+    {
+      "codProducto": "ANC00002",
+      "producto": "AGUA S/G",
+      "categoria": "AGUAS",
+      "fecha": "2026-12-04",
+      "cantidad": 1,
+      "monto": 12
+    },
+    {
+      "codProducto": "ANC00065",
+      "producto": "TATAKI DE LLAMA",
+      "categoria": "ENTRADAS",
+      "fecha": "2026-12-04",
+      "cantidad": 1,
+      "monto": 75
+    },
+    {
+      "codProducto": "ANC00324",
+      "producto": "TRUCHA CURADA EN PATACÓN",
+      "categoria": "COMIDAS",
+      "fecha": "2026-12-04",
+      "cantidad": 1,
+      "monto": 70
+    },
+    {
+      "codProducto": "ANC00115",
+      "producto": "NARANJA-TUMBO (BOTELLA)",
+      "categoria": "JUGOS",
+      "fecha": "2026-12-04",
+      "cantidad": 1,
+      "monto": 40
     }
   ]
 }

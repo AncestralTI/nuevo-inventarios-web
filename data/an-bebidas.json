@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:01:48.947Z",
+  "generatedAt": "2026-12-05T13:13:09.929Z",
   "rangoFechas": {
     "desde": "2026-09-28",
     "hasta": "2026-12-05"
@@ -310,10 +310,10 @@
       "vtas": 4,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 4,
+      "salidas": 1,
+      "vtasTot": 5,
       "inv": null,
-      "cierre": 24,
+      "cierre": 23,
       "dif": null
     },
     {
@@ -4426,6 +4426,19 @@
       "dif": null
     },
     {
+      "producto": "COCA COLA SIN AZUCAR",
+      "fecha": "2026-12-02",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 27,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "HUARI",
       "fecha": "2026-12-02",
       "dia": "mié",
@@ -4447,7 +4460,7 @@
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 27,
+      "invEsperado": 26,
       "invIniFin": null,
       "dif": null
     },
@@ -4499,7 +4512,7 @@
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 24,
+      "invEsperado": 23,
       "invIniFin": null,
       "dif": null
     },
@@ -4788,7 +4801,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 33
+        "valor": 34
       }
     ],
     "Salidas": [
@@ -4814,7 +4827,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 0
+        "valor": 1
       }
     ],
     "Compras": [
@@ -4846,7 +4859,7 @@
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasApertura": 1534,
+    "filasApertura": 1537,
     "filasInventariosGs": 4552,
     "filasCompras": 2594,
     "filasMatrizChuleton": 1,

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T22:56:25.528Z",
+  "generatedAt": "2026-12-05T04:01:48.947Z",
   "rangoFechas": {
     "desde": "2026-09-28",
-    "hasta": "2026-12-04"
+    "hasta": "2026-12-05"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -293,13 +293,13 @@
       "weekYear": "202649",
       "invMenos7": 28,
       "compras": 0,
-      "vtas": 3,
+      "vtas": 4,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 4,
       "inv": null,
-      "cierre": 25,
+      "cierre": 24,
       "dif": null
     },
     {
@@ -307,13 +307,13 @@
       "weekYear": "202649",
       "invMenos7": 28,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 4,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 4,
       "inv": null,
-      "cierre": 26,
+      "cierre": 24,
       "dif": null
     },
     {
@@ -364,12 +364,12 @@
       "invMenos7": 39,
       "compras": 0,
       "vtas": 7,
-      "vtasExt": 0,
+      "vtasExt": 1,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 8,
       "inv": null,
-      "cierre": 32,
+      "cierre": 31,
       "dif": null
     },
     {
@@ -503,13 +503,13 @@
       "weekYear": "202649",
       "invMenos7": 18,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 17,
+      "cierre": 16,
       "dif": null
     },
     {
@@ -4478,7 +4478,7 @@
       "dif": null
     },
     {
-      "producto": "COCA COLA SIN AZUCAR",
+      "producto": "COCA COLA",
       "fecha": "2026-12-04",
       "dia": "vie",
       "compras": 0,
@@ -4486,7 +4486,33 @@
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 26,
+      "invEsperado": 24,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA SIN AZUCAR",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 24,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "HUARI",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 1,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 31,
       "invIniFin": null,
       "dif": null
     },
@@ -4500,6 +4526,19 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 19,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SPRITE",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 16,
       "invIniFin": null,
       "dif": null
     },
@@ -4671,7 +4710,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 28
+        "valor": 32
       }
     ],
     "Vtas Ext": [
@@ -4697,7 +4736,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 0
+        "valor": 1
       }
     ],
     "Cortesias": [
@@ -4749,7 +4788,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 28
+        "valor": 33
       }
     ],
     "Salidas": [
@@ -4811,8 +4850,8 @@
     "filasInventariosGs": 4552,
     "filasCompras": 2594,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4915,
-    "filasMovInv": 292,
+    "filasVentasIzi": 5023,
+    "filasMovInv": 296,
     "filasDimProducto": 464,
     "warnings": []
   }

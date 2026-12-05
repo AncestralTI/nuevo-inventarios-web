@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:13:27.153Z",
+  "generatedAt": "2026-12-05T21:19:18.242Z",
   "rangoFechas": {
     "desde": "2026-09-28",
     "hasta": "2026-12-05"
@@ -79,16 +79,16 @@
       "weekYear": "202649",
       "invMenos7": null,
       "compras": 470,
-      "vtasIzi": 344.5,
+      "vtasIzi": 383.5,
       "vtasAnc": 2,
       "vtasPY": 31,
       "vtasExt": 11,
       "vtasVegg": -2,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 386.5,
+      "vtasTot": 425.5,
       "inv": null,
-      "cierre": 83.5,
+      "cierre": 44.5,
       "dif": null
     },
     {
@@ -96,16 +96,16 @@
       "weekYear": "202649",
       "invMenos7": null,
       "compras": 92,
-      "vtasIzi": 51,
+      "vtasIzi": 56,
       "vtasAnc": 0,
       "vtasPY": 14,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 65,
+      "vtasTot": 70,
       "inv": null,
-      "cierre": 27,
+      "cierre": 22,
       "dif": null
     },
     {
@@ -113,16 +113,16 @@
       "weekYear": "202649",
       "invMenos7": null,
       "compras": 32,
-      "vtasIzi": 12,
+      "vtasIzi": 13,
       "vtasAnc": 0,
       "vtasPY": 0,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 12,
+      "vtasTot": 13,
       "inv": null,
-      "cierre": 20,
+      "cierre": 19,
       "dif": null
     },
     {
@@ -742,6 +742,39 @@
     },
     {
       "insumo": "Carne Molida 130g",
+      "fecha": "2026-12-05",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 39,
+      "salidas": 0,
+      "invEsperado": 86.5,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Pechuga de Pollo",
+      "fecha": "2026-12-05",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 5,
+      "salidas": 0,
+      "invEsperado": 36,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Pesca Amazonica",
+      "fecha": "2026-12-05",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "salidas": 0,
+      "invEsperado": 19,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Carne Molida 130g",
       "fecha": "2026-11-23",
       "dia": "lun",
       "compras": 0,
@@ -985,7 +1018,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 407.5
+        "valor": 452.5
       }
     ],
     "Vtas Anc": [
@@ -1141,7 +1174,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 463.5
+        "valor": 508.5
       }
     ],
     "Compras": [
@@ -1177,11 +1210,11 @@
     "filasInventariosUnitarios": 0,
     "filasCompras": 1675,
     "filasSalidas": 129,
-    "filasVentasIzi": 6845,
+    "filasVentasIzi": 6916,
     "filasVentasPY": 11901,
     "filasExtras": 20862,
-    "filasMovInv": 303,
-    "filasVentasAncIzi": 5023,
+    "filasMovInv": 312,
+    "filasVentasAncIzi": 5093,
     "warnings": []
   }
 }

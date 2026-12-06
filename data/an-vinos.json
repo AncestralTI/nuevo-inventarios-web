@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:26:58.017Z",
+  "generatedAt": "2026-12-06T10:41:15.814Z",
   "rangoFechas": {
     "desde": "2026-09-28",
     "hasta": "2026-12-06"
@@ -118,6 +118,8 @@
     "SOLUM - CARMENERE",
     "SOLUM PET-NAT",
     "STELAR - KOHLBERG",
+    "SUMMUM  CABERNET SAUVIGNON 2026 - BARBACANA",
+    "SUMMUN MALBEC 2026 - BARBACANA",
     "SYRAH - CEPAS DE FUEGO",
     "SYRAH - KHOLBERG",
     "SYRAH - TERRA ANCESTRAL",
@@ -303,10 +305,10 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 1,
-      "vtasTot": 1,
+      "salidas": 6,
+      "vtasTot": 6,
       "inv": null,
-      "cierre": 5,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -1675,10 +1677,10 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
+      "salidas": 5,
+      "vtasTot": 5,
       "inv": null,
-      "cierre": 6,
+      "cierre": 1,
       "dif": null
     },
     {
@@ -1707,6 +1709,34 @@
       "vtasTot": 0,
       "inv": null,
       "cierre": 8,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUM  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "weekYear": "202649",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN MALBEC 2026 - BARBACANA",
+      "weekYear": "202649",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -3404,6 +3434,34 @@
       "dif": 0
     },
     {
+      "producto": "SUMMUM  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "weekYear": "202648",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN MALBEC 2026 - BARBACANA",
+      "weekYear": "202648",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "SYRAH - CEPAS DE FUEGO",
       "weekYear": "202648",
       "invMenos7": 0,
@@ -5096,6 +5154,34 @@
       "inv": 8,
       "cierre": 8,
       "dif": 0
+    },
+    {
+      "producto": "SUMMUM  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "weekYear": "202647",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN MALBEC 2026 - BARBACANA",
+      "weekYear": "202647",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
     },
     {
       "producto": "SYRAH - CEPAS DE FUEGO",
@@ -6792,6 +6878,34 @@
       "dif": 0
     },
     {
+      "producto": "SUMMUM  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "weekYear": "202646",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN MALBEC 2026 - BARBACANA",
+      "weekYear": "202646",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "SYRAH - CEPAS DE FUEGO",
       "weekYear": "202646",
       "invMenos7": 1,
@@ -8484,6 +8598,34 @@
       "inv": 3,
       "cierre": 3,
       "dif": 0
+    },
+    {
+      "producto": "SUMMUM  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "weekYear": "202645",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN MALBEC 2026 - BARBACANA",
+      "weekYear": "202645",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
     },
     {
       "producto": "SYRAH - CEPAS DE FUEGO",
@@ -10180,6 +10322,34 @@
       "dif": 0
     },
     {
+      "producto": "SUMMUM  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "weekYear": "202644",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN MALBEC 2026 - BARBACANA",
+      "weekYear": "202644",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "SYRAH - CEPAS DE FUEGO",
       "weekYear": "202644",
       "invMenos7": 1,
@@ -11872,6 +12042,34 @@
       "inv": 4,
       "cierre": 4,
       "dif": 0
+    },
+    {
+      "producto": "SUMMUM  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "weekYear": "202643",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN MALBEC 2026 - BARBACANA",
+      "weekYear": "202643",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
     },
     {
       "producto": "SYRAH - CEPAS DE FUEGO",
@@ -13568,6 +13766,34 @@
       "dif": 0
     },
     {
+      "producto": "SUMMUM  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "weekYear": "202642",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN MALBEC 2026 - BARBACANA",
+      "weekYear": "202642",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "SYRAH - CEPAS DE FUEGO",
       "weekYear": "202642",
       "invMenos7": 1,
@@ -15260,6 +15486,34 @@
       "inv": 5,
       "cierre": 5,
       "dif": 0
+    },
+    {
+      "producto": "SUMMUM  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "weekYear": "202641",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN MALBEC 2026 - BARBACANA",
+      "weekYear": "202641",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
     },
     {
       "producto": "SYRAH - CEPAS DE FUEGO",
@@ -16956,6 +17210,34 @@
       "dif": 0
     },
     {
+      "producto": "SUMMUM  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "weekYear": "202640",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN MALBEC 2026 - BARBACANA",
+      "weekYear": "202640",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "SYRAH - CEPAS DE FUEGO",
       "weekYear": "202640",
       "invMenos7": 5,
@@ -17634,6 +17916,19 @@
       "dif": null
     },
     {
+      "producto": "ALTOSAMA - BRUT",
+      "fecha": "2026-12-05",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 5,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "BENDITA HOPPY",
       "fecha": "2026-12-05",
       "dia": "sáb",
@@ -17708,6 +18003,19 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 15,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SOLUM - CARMENERE",
+      "fecha": "2026-12-05",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 5,
+      "invEsperado": 1,
       "invIniFin": null,
       "dif": null
     },
@@ -18139,7 +18447,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 96
+        "valor": 106
       }
     ],
     "Salidas": [
@@ -18165,7 +18473,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 8
+        "valor": 18
       }
     ],
     "Compras": [
@@ -18197,13 +18505,13 @@
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasApertura": 1537,
+    "filasApertura": 1540,
     "filasInventariosGs": 4552,
     "filasCompras": 2594,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4965,
+    "filasVentasIzi": 4966,
     "filasMovInv": 295,
-    "filasDimProducto": 464,
+    "filasDimProducto": 467,
     "warnings": []
   }
 }

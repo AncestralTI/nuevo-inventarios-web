@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:27:42.092Z",
+  "generatedAt": "2026-12-06T10:41:53.359Z",
   "rangoFechas": {
     "desde": "2026-09-28",
     "hasta": "2026-12-06"
@@ -10329,15 +10329,15 @@
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasDimProducto": 464,
+    "filasDimProducto": 467,
     "filasInventariosOmuh": 542,
     "filasCompras": 1676,
     "filasSalidas": 130,
     "filasVentasIzi": 6937,
-    "filasVentasPY": 11901,
-    "filasExtras": 20862,
+    "filasVentasPY": 11924,
+    "filasExtras": 20974,
     "filasMovInv": 306,
-    "filasVentasAncIzi": 4965,
+    "filasVentasAncIzi": 4966,
     "warnings": []
   }
 }

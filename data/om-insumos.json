@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:49:52.809Z",
+  "generatedAt": "2026-12-07T09:04:18.944Z",
   "rangoFechas": {
     "desde": "2026-10-05",
     "hasta": "2026-12-07"
@@ -130,14 +130,14 @@
       "weekYear": "202649",
       "invMenos7": null,
       "compras": 470,
-      "vtasIzi": 497.5,
+      "vtasIzi": 507,
       "vtasAnc": 2,
-      "vtasPY": 46,
-      "vtasExt": 12,
+      "vtasPY": 62,
+      "vtasExt": 22,
       "vtasVegg": -6,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 551.5,
+      "vtasTot": 587,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -147,16 +147,16 @@
       "weekYear": "202649",
       "invMenos7": null,
       "compras": 92,
-      "vtasIzi": 71,
+      "vtasIzi": 72,
       "vtasAnc": 0,
-      "vtasPY": 17,
+      "vtasPY": 22,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 88,
+      "vtasTot": 94,
       "inv": null,
-      "cierre": 4,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -778,7 +778,7 @@
       "fecha": "2026-12-06",
       "dia": "dom",
       "compras": 0,
-      "vtas": 65,
+      "vtas": 74.5,
       "salidas": 0,
       "invEsperado": 0,
       "invFin": null,
@@ -789,9 +789,9 @@
       "fecha": "2026-12-06",
       "dia": "dom",
       "compras": 0,
-      "vtas": 5,
+      "vtas": 6,
       "salidas": 0,
-      "invEsperado": 21,
+      "invEsperado": 20,
       "invFin": null,
       "dif": null
     },
@@ -827,7 +827,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 583.5
+        "valor": 594
       },
       {
         "weekYear": "202650",
@@ -879,7 +879,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 63
+        "valor": 84
       },
       {
         "weekYear": "202650",
@@ -905,7 +905,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 12
+        "valor": 22
       },
       {
         "weekYear": "202650",
@@ -983,7 +983,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 654.5
+        "valor": 696
       },
       {
         "weekYear": "202650",
@@ -1023,9 +1023,9 @@
     "filasInventariosUnitarios": 0,
     "filasCompras": 1676,
     "filasSalidas": 130,
-    "filasVentasIzi": 6966,
-    "filasVentasPY": 11924,
-    "filasExtras": 20974,
+    "filasVentasIzi": 6985,
+    "filasVentasPY": 11955,
+    "filasExtras": 21082,
     "filasMovInv": 308,
     "filasVentasAncIzi": 5034,
     "warnings": []

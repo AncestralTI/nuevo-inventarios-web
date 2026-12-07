@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:49:25.571Z",
+  "generatedAt": "2026-12-07T09:03:51.381Z",
   "rangoFechas": {
     "desde": "2026-10-05",
     "hasta": "2026-12-07"
@@ -1198,7 +1198,7 @@
     {
       "producto": "IMPOREÑA - CEPA DE ORO",
       "weekYear": "202650",
-      "invMenos7": 3,
+      "invMenos7": 4,
       "compras": 0,
       "vtas": 0,
       "vtasExt": 0,
@@ -1206,7 +1206,7 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 3,
+      "cierre": 4,
       "dif": null
     },
     {
@@ -2955,9 +2955,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": 3,
+      "inv": 4,
       "cierre": 4,
-      "dif": -1
+      "dif": 0
     },
     {
       "producto": "IMPOREÑA - YOKICH",

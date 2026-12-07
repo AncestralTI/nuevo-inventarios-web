@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:03:51.381Z",
+  "generatedAt": "2026-12-07T22:44:55.847Z",
   "rangoFechas": {
     "desde": "2026-10-05",
     "hasta": "2026-12-07"
@@ -3523,15 +3523,15 @@
       "producto": "SYRAH - CEPAS DE FUEGO",
       "weekYear": "202649",
       "invMenos7": 0,
-      "compras": 0,
+      "compras": 6,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": 6,
-      "cierre": 0,
-      "dif": 6
+      "cierre": 6,
+      "dif": 0
     },
     {
       "producto": "SYRAH - KHOLBERG",
@@ -18185,6 +18185,19 @@
       "dif": null
     },
     {
+      "producto": "SYRAH - CEPAS DE FUEGO",
+      "fecha": "2026-12-04",
+      "dia": "vie",
+      "compras": 6,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 6,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "TRIVARIETAL TINTO - MAGNUS",
       "fecha": "2026-12-04",
       "dia": "vie",
@@ -18582,7 +18595,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 57
+        "valor": 63
       },
       {
         "weekYear": "202650",
@@ -18594,7 +18607,7 @@
     "ventasIziDisponibles": true,
     "filasApertura": 1545,
     "filasInventariosGs": 4637,
-    "filasCompras": 2594,
+    "filasCompras": 2603,
     "filasMatrizChuleton": 1,
     "filasVentasIzi": 5034,
     "filasMovInv": 300,

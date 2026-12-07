@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:04:02.711Z",
+  "generatedAt": "2026-12-07T22:45:07.151Z",
   "rangoFechas": {
     "desde": "2026-10-05",
     "hasta": "2026-12-07"
@@ -712,29 +712,29 @@
       "producto": "COCA COLA",
       "weekYear": "202649",
       "invMenos7": 28,
-      "compras": 0,
+      "compras": 36,
       "vtas": 11,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 4,
       "vtasTot": 15,
       "inv": 39,
-      "cierre": 13,
-      "dif": 26
+      "cierre": 49,
+      "dif": -10
     },
     {
       "producto": "COCA COLA SIN AZUCAR",
       "weekYear": "202649",
       "invMenos7": 28,
-      "compras": 0,
+      "compras": 30,
       "vtas": 9,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
       "vtasTot": 10,
       "inv": 44,
-      "cierre": 18,
-      "dif": 26
+      "cierre": 48,
+      "dif": -4
     },
     {
       "producto": "FANTA",
@@ -4494,12 +4494,12 @@
       "producto": "COCA COLA",
       "fecha": "2026-12-04",
       "dia": "vie",
-      "compras": 0,
+      "compras": 36,
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 24,
+      "invEsperado": 60,
       "invIniFin": null,
       "dif": null
     },
@@ -4507,12 +4507,12 @@
       "producto": "COCA COLA SIN AZUCAR",
       "fecha": "2026-12-04",
       "dia": "vie",
-      "compras": 0,
+      "compras": 30,
       "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 23,
+      "invEsperado": 53,
       "invIniFin": null,
       "dif": null
     },
@@ -4577,7 +4577,7 @@
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 4,
-      "invEsperado": 18,
+      "invEsperado": 54,
       "invIniFin": null,
       "dif": null
     },
@@ -4590,7 +4590,7 @@
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 22,
+      "invEsperado": 52,
       "invIniFin": null,
       "dif": null
     },
@@ -4655,9 +4655,9 @@
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 13,
+      "invEsperado": 49,
       "invIniFin": 39,
-      "dif": 26
+      "dif": -10
     },
     {
       "producto": "COCA COLA SIN AZUCAR",
@@ -4668,9 +4668,9 @@
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 18,
+      "invEsperado": 48,
       "invIniFin": 44,
-      "dif": 26
+      "dif": -4
     },
     {
       "producto": "FANTA",
@@ -4862,7 +4862,7 @@
       },
       {
         "weekYear": "202649",
-        "valor": 24
+        "valor": 90
       },
       {
         "weekYear": "202650",
@@ -4874,7 +4874,7 @@
     "ventasIziDisponibles": true,
     "filasApertura": 1545,
     "filasInventariosGs": 4637,
-    "filasCompras": 2594,
+    "filasCompras": 2603,
     "filasMatrizChuleton": 1,
     "filasVentasIzi": 5034,
     "filasMovInv": 300,

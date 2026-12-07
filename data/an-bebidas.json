@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T18:53:40.436Z",
+  "generatedAt": "2026-12-07T00:49:36.197Z",
   "rangoFechas": {
-    "desde": "2026-09-28",
-    "hasta": "2026-12-06"
+    "desde": "2026-10-05",
+    "hasta": "2026-12-07"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -42,6 +42,7 @@
     "UYUNI"
   ],
   "semanas": [
+    "202650",
     "202649",
     "202648",
     "202647",
@@ -50,10 +51,14 @@
     "202644",
     "202643",
     "202642",
-    "202641",
-    "202640"
+    "202641"
   ],
   "semanasInfo": [
+    {
+      "weekYear": "202650",
+      "desde": "2026-12-07",
+      "hasta": "2026-12-13"
+    },
     {
       "weekYear": "202649",
       "desde": "2026-11-30",
@@ -98,14 +103,429 @@
       "weekYear": "202641",
       "desde": "2026-10-05",
       "hasta": "2026-10-11"
-    },
-    {
-      "weekYear": "202640",
-      "desde": "2026-09-28",
-      "hasta": "2026-10-04"
     }
   ],
   "resumenSemanal": [
+    {
+      "producto": "BENDITA HOPPY",
+      "weekYear": "202650",
+      "invMenos7": 16,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 16,
+      "dif": null
+    },
+    {
+      "producto": "BENDITA IPA",
+      "weekYear": "202650",
+      "invMenos7": 15,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 15,
+      "dif": null
+    },
+    {
+      "producto": "BENDITA PILS",
+      "weekYear": "202650",
+      "invMenos7": 8,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 8,
+      "dif": null
+    },
+    {
+      "producto": "Cerveza",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "Cerveza Amstel 269 ml (pequeña)",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "Cerveza Amstel 473 ml (grande)",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "Cerveza Bendita Hoppy Lager",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "Cerveza Bendita IPA",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "Cerveza Huari",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "Cerveza Uyuni",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "Chop Bendita",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "Chop Cerveza",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "Chop Cerveza 2X1",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA",
+      "weekYear": "202650",
+      "invMenos7": 39,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 39,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA SIN AZUCAR",
+      "weekYear": "202650",
+      "invMenos7": 44,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 44,
+      "dif": null
+    },
+    {
+      "producto": "FANTA",
+      "weekYear": "202650",
+      "invMenos7": 8,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 8,
+      "dif": null
+    },
+    {
+      "producto": "Glühwein",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "HOPPY BARRIL",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "HUARI",
+      "weekYear": "202650",
+      "invMenos7": 30,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 30,
+      "dif": null
+    },
+    {
+      "producto": "MADERA \"LA KALOR\" GOSE",
+      "weekYear": "202650",
+      "invMenos7": 11,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 11,
+      "dif": null
+    },
+    {
+      "producto": "MADERA DOMINGA",
+      "weekYear": "202650",
+      "invMenos7": 14,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 14,
+      "dif": null
+    },
+    {
+      "producto": "POTOSINA 4000",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "POTOSINA DUNKELBERG",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "POTOSINA PILSNER",
+      "weekYear": "202650",
+      "invMenos7": 12,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 12,
+      "dif": null
+    },
+    {
+      "producto": "REBELION ALBA WEIZEN",
+      "weekYear": "202650",
+      "invMenos7": 6,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 6,
+      "dif": null
+    },
+    {
+      "producto": "REBELION OBSESSION IPA",
+      "weekYear": "202650",
+      "invMenos7": 15,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 15,
+      "dif": null
+    },
+    {
+      "producto": "SAN MIGUEL MATILDA PALE ALE",
+      "weekYear": "202650",
+      "invMenos7": 10,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 10,
+      "dif": null
+    },
+    {
+      "producto": "SAN MIGUEL SOLSTICIO",
+      "weekYear": "202650",
+      "invMenos7": 15,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 15,
+      "dif": null
+    },
+    {
+      "producto": "SPRITE",
+      "weekYear": "202650",
+      "invMenos7": 13,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 13,
+      "dif": null
+    },
+    {
+      "producto": "UYUNI",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
     {
       "producto": "BENDITA HOPPY",
       "weekYear": "202649",
@@ -116,9 +536,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
-      "inv": null,
+      "inv": 16,
       "cierre": 16,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "BENDITA IPA",
@@ -130,23 +550,23 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
-      "inv": null,
+      "inv": 15,
       "cierre": 15,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "BENDITA PILS",
       "weekYear": "202649",
       "invMenos7": 9,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 9,
-      "dif": null
+      "vtasTot": 1,
+      "inv": 8,
+      "cierre": 8,
+      "dif": 0
     },
     {
       "producto": "Cerveza",
@@ -293,42 +713,42 @@
       "weekYear": "202649",
       "invMenos7": 28,
       "compras": 0,
-      "vtas": 8,
+      "vtas": 11,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 8,
-      "inv": null,
-      "cierre": 20,
-      "dif": null
+      "salidas": 4,
+      "vtasTot": 15,
+      "inv": 39,
+      "cierre": 13,
+      "dif": 26
     },
     {
       "producto": "COCA COLA SIN AZUCAR",
       "weekYear": "202649",
       "invMenos7": 28,
       "compras": 0,
-      "vtas": 6,
+      "vtas": 9,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "vtasTot": 7,
-      "inv": null,
-      "cierre": 21,
-      "dif": null
+      "vtasTot": 10,
+      "inv": 44,
+      "cierre": 18,
+      "dif": 26
     },
     {
       "producto": "FANTA",
       "weekYear": "202649",
       "invMenos7": 12,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
-      "inv": null,
-      "cierre": 11,
-      "dif": null
+      "vtasTot": 3,
+      "inv": 8,
+      "cierre": 9,
+      "dif": -1
     },
     {
       "producto": "Glühwein",
@@ -368,9 +788,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 9,
-      "inv": null,
+      "inv": 30,
       "cierre": 30,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MADERA \"LA KALOR\" GOSE",
@@ -382,9 +802,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 2,
-      "inv": null,
+      "inv": 11,
       "cierre": 11,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MADERA DOMINGA",
@@ -396,9 +816,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 14,
       "cierre": 14,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "POTOSINA 4000",
@@ -438,9 +858,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 13,
-      "inv": null,
+      "inv": 12,
       "cierre": 15,
-      "dif": null
+      "dif": -3
     },
     {
       "producto": "REBELION ALBA WEIZEN",
@@ -452,9 +872,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 6,
       "cierre": 6,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "REBELION OBSESSION IPA",
@@ -466,9 +886,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 3,
-      "inv": null,
+      "inv": 15,
       "cierre": 15,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "SAN MIGUEL MATILDA PALE ALE",
@@ -480,9 +900,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 10,
       "cierre": 10,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "SAN MIGUEL SOLSTICIO",
@@ -494,23 +914,23 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 15,
       "cierre": 15,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "SPRITE",
       "weekYear": "202649",
       "invMenos7": 18,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 2,
-      "inv": null,
-      "cierre": 16,
-      "dif": null
+      "salidas": 1,
+      "vtasTot": 4,
+      "inv": 13,
+      "cierre": 14,
+      "dif": -1
     },
     {
       "producto": "UYUNI",
@@ -3667,14 +4087,14 @@
       "weekYear": "202641",
       "invMenos7": 29,
       "compras": 0,
-      "vtas": 14,
+      "vtas": 11,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 14,
+      "vtasTot": 11,
       "inv": 8,
-      "cierre": 15,
-      "dif": -7
+      "cierre": 18,
+      "dif": -10
     },
     {
       "producto": "FANTA",
@@ -3883,426 +4303,6 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "BENDITA HOPPY",
-      "weekYear": "202640",
-      "invMenos7": 26,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 23,
-      "cierre": 26,
-      "dif": -3
-    },
-    {
-      "producto": "BENDITA IPA",
-      "weekYear": "202640",
-      "invMenos7": 8,
-      "compras": 12,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 17,
-      "cierre": 20,
-      "dif": -3
-    },
-    {
-      "producto": "BENDITA PILS",
-      "weekYear": "202640",
-      "invMenos7": 9,
-      "compras": 12,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 21,
-      "cierre": 21,
-      "dif": 0
-    },
-    {
-      "producto": "Cerveza",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "Cerveza Amstel 269 ml (pequeña)",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "Cerveza Amstel 473 ml (grande)",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "Cerveza Bendita Hoppy Lager",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "Cerveza Bendita IPA",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "Cerveza Huari",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "Cerveza Uyuni",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "Chop Bendita",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "Chop Cerveza",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "Chop Cerveza 2X1",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "COCA COLA",
-      "weekYear": "202640",
-      "invMenos7": 36,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 25,
-      "cierre": 36,
-      "dif": -11
-    },
-    {
-      "producto": "COCA COLA SIN AZUCAR",
-      "weekYear": "202640",
-      "invMenos7": 41,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 29,
-      "cierre": 41,
-      "dif": -12
-    },
-    {
-      "producto": "FANTA",
-      "weekYear": "202640",
-      "invMenos7": 17,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 17,
-      "cierre": 17,
-      "dif": 0
-    },
-    {
-      "producto": "Glühwein",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "HOPPY BARRIL",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "HUARI",
-      "weekYear": "202640",
-      "invMenos7": 32,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 26,
-      "cierre": 32,
-      "dif": -6
-    },
-    {
-      "producto": "MADERA \"LA KALOR\" GOSE",
-      "weekYear": "202640",
-      "invMenos7": 24,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 22,
-      "cierre": 24,
-      "dif": -2
-    },
-    {
-      "producto": "MADERA DOMINGA",
-      "weekYear": "202640",
-      "invMenos7": 23,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 23,
-      "cierre": 23,
-      "dif": 0
-    },
-    {
-      "producto": "POTOSINA 4000",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "POTOSINA DUNKELBERG",
-      "weekYear": "202640",
-      "invMenos7": null,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 0,
-      "dif": null
-    },
-    {
-      "producto": "POTOSINA PILSNER",
-      "weekYear": "202640",
-      "invMenos7": 31,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 30,
-      "cierre": 31,
-      "dif": -1
-    },
-    {
-      "producto": "REBELION ALBA WEIZEN",
-      "weekYear": "202640",
-      "invMenos7": 8,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 8,
-      "cierre": 8,
-      "dif": 0
-    },
-    {
-      "producto": "REBELION OBSESSION IPA",
-      "weekYear": "202640",
-      "invMenos7": 18,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 18,
-      "cierre": 18,
-      "dif": 0
-    },
-    {
-      "producto": "SAN MIGUEL MATILDA PALE ALE",
-      "weekYear": "202640",
-      "invMenos7": 26,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 25,
-      "cierre": 26,
-      "dif": -1
-    },
-    {
-      "producto": "SAN MIGUEL SOLSTICIO",
-      "weekYear": "202640",
-      "invMenos7": 20,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 20,
-      "cierre": 20,
-      "dif": 0
-    },
-    {
-      "producto": "SPRITE",
-      "weekYear": "202640",
-      "invMenos7": 23,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 1,
-      "vtasTot": 1,
-      "inv": 22,
-      "cierre": 22,
-      "dif": 0
-    },
-    {
-      "producto": "UYUNI",
-      "weekYear": "202640",
-      "invMenos7": 0,
-      "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": 0,
       "cierre": 0,
       "dif": null
     }
@@ -4576,8 +4576,8 @@
       "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 22,
+      "salidas": 4,
+      "invEsperado": 18,
       "invIniFin": null,
       "dif": null
     },
@@ -4621,194 +4621,99 @@
       "dif": null
     },
     {
-      "producto": "COCA COLA",
-      "fecha": "2026-12-06",
-      "dia": "dom",
-      "compras": 0,
-      "vtas": 2,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 20,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
-      "producto": "COCA COLA SIN AZUCAR",
-      "fecha": "2026-12-06",
-      "dia": "dom",
-      "compras": 0,
-      "vtas": 1,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 21,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
-      "producto": "REBELION OBSESSION IPA",
-      "fecha": "2026-12-06",
-      "dia": "dom",
-      "compras": 0,
-      "vtas": 1,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 15,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
-      "producto": "COCA COLA SIN AZUCAR",
-      "fecha": "2026-11-24",
-      "dia": "mar",
-      "compras": 18,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 43,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
-      "producto": "COCA COLA",
-      "fecha": "2026-11-25",
-      "dia": "mié",
-      "compras": 0,
-      "vtas": 3,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 39,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
-      "producto": "COCA COLA SIN AZUCAR",
-      "fecha": "2026-11-25",
-      "dia": "mié",
-      "compras": 0,
-      "vtas": 2,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 41,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
-      "producto": "SAN MIGUEL SOLSTICIO",
-      "fecha": "2026-11-25",
-      "dia": "mié",
-      "compras": 0,
-      "vtas": 4,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 15,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
       "producto": "SPRITE",
-      "fecha": "2026-11-25",
-      "dia": "mié",
-      "compras": 0,
-      "vtas": 1,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 18,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
-      "producto": "COCA COLA SIN AZUCAR",
-      "fecha": "2026-11-26",
-      "dia": "jue",
-      "compras": 0,
-      "vtas": 2,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 39,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
-      "producto": "MADERA \"LA KALOR\" GOSE",
-      "fecha": "2026-11-26",
-      "dia": "jue",
-      "compras": 0,
-      "vtas": 1,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 13,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
-      "producto": "COCA COLA",
-      "fecha": "2026-11-27",
-      "dia": "vie",
-      "compras": 0,
-      "vtas": 5,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 34,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
-      "producto": "COCA COLA SIN AZUCAR",
-      "fecha": "2026-11-27",
-      "dia": "vie",
-      "compras": 0,
-      "vtas": 7,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 32,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
-      "producto": "REBELION OBSESSION IPA",
-      "fecha": "2026-11-27",
-      "dia": "vie",
-      "compras": 18,
-      "vtas": 0,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 18,
-      "invIniFin": null,
-      "dif": null
-    },
-    {
-      "producto": "COCA COLA SIN AZUCAR",
-      "fecha": "2026-11-28",
+      "fecha": "2026-12-05",
       "dia": "sáb",
       "compras": 0,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 3,
-      "invEsperado": 29,
+      "salidas": 1,
+      "invEsperado": 15,
       "invIniFin": null,
       "dif": null
+    },
+    {
+      "producto": "BENDITA PILS",
+      "fecha": "2026-12-06",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 8,
+      "invIniFin": 8,
+      "dif": 0
+    },
+    {
+      "producto": "COCA COLA",
+      "fecha": "2026-12-06",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 5,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 13,
+      "invIniFin": 39,
+      "dif": 26
+    },
+    {
+      "producto": "COCA COLA SIN AZUCAR",
+      "fecha": "2026-12-06",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 4,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 18,
+      "invIniFin": 44,
+      "dif": 26
+    },
+    {
+      "producto": "FANTA",
+      "fecha": "2026-12-06",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 9,
+      "invIniFin": 8,
+      "dif": -1
+    },
+    {
+      "producto": "REBELION OBSESSION IPA",
+      "fecha": "2026-12-06",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 15,
+      "invIniFin": 15,
+      "dif": 0
+    },
+    {
+      "producto": "SPRITE",
+      "fecha": "2026-12-06",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 14,
+      "invIniFin": 13,
+      "dif": -1
     }
   ],
   "serieSemanal": {
     "Vtas": [
-      {
-        "weekYear": "202644",
-        "valor": 55
-      },
       {
         "weekYear": "202645",
         "valor": 40
@@ -4827,14 +4732,14 @@
       },
       {
         "weekYear": "202649",
-        "valor": 45
+        "valor": 55
+      },
+      {
+        "weekYear": "202650",
+        "valor": 0
       }
     ],
     "Vtas Ext": [
-      {
-        "weekYear": "202644",
-        "valor": 0
-      },
       {
         "weekYear": "202645",
         "valor": 1
@@ -4854,13 +4759,13 @@
       {
         "weekYear": "202649",
         "valor": 1
+      },
+      {
+        "weekYear": "202650",
+        "valor": 0
       }
     ],
     "Cortesias": [
-      {
-        "weekYear": "202644",
-        "valor": 0
-      },
       {
         "weekYear": "202645",
         "valor": 0
@@ -4880,13 +4785,13 @@
       {
         "weekYear": "202649",
         "valor": 0
+      },
+      {
+        "weekYear": "202650",
+        "valor": 0
       }
     ],
     "Vtas Tot": [
-      {
-        "weekYear": "202644",
-        "valor": 61
-      },
       {
         "weekYear": "202645",
         "valor": 52
@@ -4905,14 +4810,14 @@
       },
       {
         "weekYear": "202649",
-        "valor": 47
+        "valor": 62
+      },
+      {
+        "weekYear": "202650",
+        "valor": 0
       }
     ],
     "Salidas": [
-      {
-        "weekYear": "202644",
-        "valor": 6
-      },
       {
         "weekYear": "202645",
         "valor": 11
@@ -4931,14 +4836,14 @@
       },
       {
         "weekYear": "202649",
-        "valor": 1
+        "valor": 6
+      },
+      {
+        "weekYear": "202650",
+        "valor": 0
       }
     ],
     "Compras": [
-      {
-        "weekYear": "202644",
-        "valor": 120
-      },
       {
         "weekYear": "202645",
         "valor": 48
@@ -4958,17 +4863,21 @@
       {
         "weekYear": "202649",
         "valor": 24
+      },
+      {
+        "weekYear": "202650",
+        "valor": 0
       }
     ]
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasApertura": 1540,
-    "filasInventariosGs": 4552,
+    "filasApertura": 1545,
+    "filasInventariosGs": 4637,
     "filasCompras": 2594,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5031,
-    "filasMovInv": 297,
+    "filasVentasIzi": 5034,
+    "filasMovInv": 300,
     "filasDimProducto": 469,
     "warnings": []
   }

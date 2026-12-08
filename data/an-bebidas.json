@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T22:45:07.151Z",
+  "generatedAt": "2026-12-08T07:53:58.121Z",
   "rangoFechas": {
     "desde": "2026-10-05",
-    "hasta": "2026-12-07"
+    "hasta": "2026-12-08"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -4073,28 +4073,28 @@
       "weekYear": "202641",
       "invMenos7": 25,
       "compras": 24,
-      "vtas": 7,
+      "vtas": 6,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 6,
       "inv": 31,
-      "cierre": 42,
-      "dif": -11
+      "cierre": 43,
+      "dif": -12
     },
     {
       "producto": "COCA COLA SIN AZUCAR",
       "weekYear": "202641",
       "invMenos7": 29,
       "compras": 0,
-      "vtas": 11,
+      "vtas": 10,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 11,
+      "vtasTot": 10,
       "inv": 8,
-      "cierre": 18,
-      "dif": -10
+      "cierre": 19,
+      "dif": -11
     },
     {
       "producto": "FANTA",
@@ -4255,42 +4255,42 @@
       "weekYear": "202641",
       "invMenos7": 25,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": 22,
-      "cierre": 23,
-      "dif": -1
+      "cierre": 24,
+      "dif": -2
     },
     {
       "producto": "SAN MIGUEL SOLSTICIO",
       "weekYear": "202641",
       "invMenos7": 20,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 18,
-      "cierre": 19,
-      "dif": -1
+      "cierre": 20,
+      "dif": -2
     },
     {
       "producto": "SPRITE",
       "weekYear": "202641",
       "invMenos7": 22,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 0,
       "inv": 20,
-      "cierre": 20,
-      "dif": 0
+      "cierre": 22,
+      "dif": -2
     },
     {
       "producto": "UYUNI",
@@ -4876,8 +4876,8 @@
     "filasInventariosGs": 4637,
     "filasCompras": 2603,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5034,
-    "filasMovInv": 300,
+    "filasVentasIzi": 4952,
+    "filasMovInv": 287,
     "filasDimProducto": 469,
     "warnings": []
   }

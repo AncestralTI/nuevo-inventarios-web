@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T22:45:24.120Z",
+  "generatedAt": "2026-12-08T07:54:12.700Z",
   "rangoFechas": {
     "desde": "2026-10-05",
-    "hasta": "2026-12-07"
+    "hasta": "2026-12-08"
   },
   "insumos": [
     "Carne Molida 130g",
@@ -79,14 +79,14 @@
       "weekYear": "202650",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 11,
+      "vtasIzi": 38,
       "vtasAnc": 0,
-      "vtasPY": 0,
+      "vtasPY": 14,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 11,
+      "vtasTot": 52,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -96,14 +96,14 @@
       "weekYear": "202650",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 2,
+      "vtasIzi": 3,
       "vtasAnc": 0,
-      "vtasPY": 0,
+      "vtasPY": 2,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -113,14 +113,14 @@
       "weekYear": "202650",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 3,
+      "vtasIzi": 4,
       "vtasAnc": 0,
       "vtasPY": 0,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 4,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -538,16 +538,16 @@
       "weekYear": "202641",
       "invMenos7": null,
       "compras": 515,
-      "vtasIzi": 333,
+      "vtasIzi": 284.5,
       "vtasAnc": 4,
       "vtasPY": 60,
       "vtasExt": 19,
       "vtasVegg": -6,
       "cortesias": 0,
       "salidas": 4,
-      "vtasTot": 414,
+      "vtasTot": 365.5,
       "inv": null,
-      "cierre": 101,
+      "cierre": 149.5,
       "dif": null
     },
     {
@@ -555,16 +555,16 @@
       "weekYear": "202641",
       "invMenos7": null,
       "compras": 87,
-      "vtasIzi": 33,
+      "vtasIzi": 29,
       "vtasAnc": 0,
       "vtasPY": 20,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 3,
-      "vtasTot": 56,
+      "vtasTot": 52,
       "inv": null,
-      "cierre": 31,
+      "cierre": 35,
       "dif": null
     },
     {
@@ -572,16 +572,16 @@
       "weekYear": "202641",
       "invMenos7": null,
       "compras": 30,
-      "vtasIzi": 15,
+      "vtasIzi": 11,
       "vtasAnc": 0,
       "vtasPY": 0,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 15,
+      "vtasTot": 11,
       "inv": null,
-      "cierre": 15,
+      "cierre": 19,
       "dif": null
     }
   ],
@@ -591,7 +591,7 @@
       "fecha": "2026-12-07",
       "dia": "lun",
       "compras": 0,
-      "vtas": 11,
+      "vtas": 38,
       "salidas": 0,
       "invEsperado": 0,
       "invFin": null,
@@ -602,7 +602,7 @@
       "fecha": "2026-12-07",
       "dia": "lun",
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "salidas": 0,
       "invEsperado": 0,
       "invFin": null,
@@ -613,7 +613,7 @@
       "fecha": "2026-12-07",
       "dia": "lun",
       "compras": 0,
-      "vtas": 3,
+      "vtas": 4,
       "salidas": 0,
       "invEsperado": 0,
       "invFin": null,
@@ -864,7 +864,7 @@
       },
       {
         "weekYear": "202650",
-        "valor": 16
+        "valor": 45
       }
     ],
     "Vtas Anc": [
@@ -916,7 +916,7 @@
       },
       {
         "weekYear": "202650",
-        "valor": 0
+        "valor": 16
       }
     ],
     "Vtas Ext.": [
@@ -1020,7 +1020,7 @@
       },
       {
         "weekYear": "202650",
-        "valor": 16
+        "valor": 61
       }
     ],
     "Compras": [
@@ -1056,11 +1056,11 @@
     "filasInventariosUnitarios": 0,
     "filasCompras": 1678,
     "filasSalidas": 130,
-    "filasVentasIzi": 7023,
-    "filasVentasPY": 11955,
-    "filasExtras": 21082,
-    "filasMovInv": 308,
-    "filasVentasAncIzi": 5034,
+    "filasVentasIzi": 6993,
+    "filasVentasPY": 11989,
+    "filasExtras": 21135,
+    "filasMovInv": 303,
+    "filasVentasAncIzi": 4952,
     "warnings": []
   }
 }

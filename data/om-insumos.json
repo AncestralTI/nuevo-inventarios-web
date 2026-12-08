@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:54:12.700Z",
+  "generatedAt": "2026-12-08T19:56:10.338Z",
   "rangoFechas": {
     "desde": "2026-10-05",
     "hasta": "2026-12-08"
@@ -79,14 +79,14 @@
       "weekYear": "202650",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 38,
+      "vtasIzi": 52,
       "vtasAnc": 0,
       "vtasPY": 14,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 52,
+      "vtasTot": 66,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -96,14 +96,14 @@
       "weekYear": "202650",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 3,
+      "vtasIzi": 5,
       "vtasAnc": 0,
       "vtasPY": 2,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 5,
+      "vtasTot": 7,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -113,14 +113,14 @@
       "weekYear": "202650",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 4,
+      "vtasIzi": 7,
       "vtasAnc": 0,
       "vtasPY": 0,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 7,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -621,6 +621,39 @@
     },
     {
       "insumo": "Carne Molida 130g",
+      "fecha": "2026-12-08",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 14,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Pechuga de Pollo",
+      "fecha": "2026-12-08",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 2,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Pesca Amazonica",
+      "fecha": "2026-12-08",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 3,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Carne Molida 130g",
       "fecha": "2026-11-30",
       "dia": "lun",
       "compras": 0,
@@ -864,7 +897,7 @@
       },
       {
         "weekYear": "202650",
-        "valor": 45
+        "valor": 64
       }
     ],
     "Vtas Anc": [
@@ -1020,7 +1053,7 @@
       },
       {
         "weekYear": "202650",
-        "valor": 61
+        "valor": 80
       }
     ],
     "Compras": [
@@ -1054,9 +1087,9 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 469,
     "filasInventariosUnitarios": 0,
-    "filasCompras": 1678,
+    "filasCompras": 1691,
     "filasSalidas": 130,
-    "filasVentasIzi": 6993,
+    "filasVentasIzi": 7034,
     "filasVentasPY": 11989,
     "filasExtras": 21135,
     "filasMovInv": 303,

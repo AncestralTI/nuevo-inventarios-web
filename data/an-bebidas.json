@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:44:03.312Z",
+  "generatedAt": "2026-12-11T15:51:17.935Z",
   "rangoFechas": {
     "desde": "2026-10-05",
     "hasta": "2026-12-11"
@@ -5028,12 +5028,12 @@
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasApertura": 1552,
+    "filasApertura": 1555,
     "filasInventariosGs": 4637,
-    "filasCompras": 2620,
+    "filasCompras": 2622,
     "filasMatrizChuleton": 1,
     "filasVentasIzi": 4808,
-    "filasMovInv": 301,
+    "filasMovInv": 302,
     "filasDimProducto": 469,
     "warnings": []
   }

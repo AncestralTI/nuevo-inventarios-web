@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:43:53.810Z",
+  "generatedAt": "2026-12-11T15:51:02.891Z",
   "rangoFechas": {
     "desde": "2026-10-05",
     "hasta": "2026-12-11"
@@ -307,8 +307,8 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
+      "salidas": 9,
+      "vtasTot": 9,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1749,10 +1749,10 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 1,
-      "vtasTot": 1,
+      "salidas": 6,
+      "vtasTot": 6,
       "inv": null,
-      "cierre": 5,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -1763,10 +1763,10 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
+      "salidas": 5,
+      "vtasTot": 5,
       "inv": null,
-      "cierre": 7,
+      "cierre": 2,
       "dif": null
     },
     {
@@ -18068,6 +18068,19 @@
       "dif": null
     },
     {
+      "producto": "ALTOSAMA - BRUT",
+      "fecha": "2026-12-10",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 9,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "MUGA - RESERVA",
       "fecha": "2026-12-10",
       "dia": "jue",
@@ -18077,6 +18090,32 @@
       "cortesias": 1,
       "salidas": 0,
       "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "fecha": "2026-12-10",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 5,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN MALBEC 2026 - BARBACANA",
+      "fecha": "2026-12-10",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 5,
+      "invEsperado": 2,
       "invIniFin": null,
       "dif": null
     },
@@ -18924,7 +18963,7 @@
       },
       {
         "weekYear": "202650",
-        "valor": 38
+        "valor": 57
       }
     ],
     "Salidas": [
@@ -18950,7 +18989,7 @@
       },
       {
         "weekYear": "202650",
-        "valor": 7
+        "valor": 26
       }
     ],
     "Compras": [
@@ -18982,12 +19021,12 @@
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasApertura": 1552,
+    "filasApertura": 1555,
     "filasInventariosGs": 4637,
-    "filasCompras": 2620,
+    "filasCompras": 2622,
     "filasMatrizChuleton": 1,
     "filasVentasIzi": 4808,
-    "filasMovInv": 301,
+    "filasMovInv": 302,
     "filasDimProducto": 469,
     "warnings": []
   }

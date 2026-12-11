@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:43:41.006Z",
+  "generatedAt": "2026-12-11T15:50:40.871Z",
   "rangoFechas": {
     "desde": "2026-10-05",
     "hasta": "2026-12-11"
@@ -161,12 +161,12 @@
       "insumo": "Ojo de bife",
       "weekYear": "202650",
       "invMenos7": 14,
-      "compras": 60,
+      "compras": 134,
       "vtas": 23,
       "salidas": 7.04,
       "vtasTot": 30.04,
       "inv": null,
-      "cierre": 43.96,
+      "cierre": 117.96,
       "dif": null
     },
     {
@@ -2080,6 +2080,18 @@
       "dif": null
     },
     {
+      "insumo": "Ojo de bife",
+      "fecha": "2026-12-10",
+      "dia": "jue",
+      "compras": 74,
+      "vtas": 0,
+      "salidas": 0,
+      "invEsperado": 103.96,
+      "invIni": null,
+      "invFin": null,
+      "dif": null
+    },
+    {
       "insumo": "Corazon de pollo",
       "fecha": "2026-11-30",
       "dia": "lun",
@@ -3106,13 +3118,13 @@
       },
       {
         "weekYear": "202650",
-        "valor": 290
+        "valor": 364
       }
     ]
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasCompras": 2620,
+    "filasCompras": 2622,
     "filasSalidas": 1194,
     "filasMatriz": 23,
     "filasInventarios": 540,

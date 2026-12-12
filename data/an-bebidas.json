@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T15:51:17.935Z",
+  "generatedAt": "2026-12-12T07:58:02.371Z",
   "rangoFechas": {
     "desde": "2026-10-05",
-    "hasta": "2026-12-11"
+    "hasta": "2026-12-12"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -293,13 +293,13 @@
       "weekYear": "202650",
       "invMenos7": 39,
       "compras": 24,
-      "vtas": 6,
+      "vtas": 9,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 6,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 57,
+      "cierre": 54,
       "dif": null
     },
     {
@@ -307,13 +307,13 @@
       "weekYear": "202650",
       "invMenos7": 44,
       "compras": 30,
-      "vtas": 7,
+      "vtas": 11,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 11,
       "inv": null,
-      "cierre": 67,
+      "cierre": 63,
       "dif": null
     },
     {
@@ -363,13 +363,13 @@
       "weekYear": "202650",
       "invMenos7": 30,
       "compras": 0,
-      "vtas": 7,
+      "vtas": 9,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 23,
+      "cierre": 21,
       "dif": null
     },
     {
@@ -489,13 +489,13 @@
       "weekYear": "202650",
       "invMenos7": 15,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "vtasTot": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 14,
+      "cierre": 13,
       "dif": null
     },
     {
@@ -4465,6 +4465,58 @@
       "dif": null
     },
     {
+      "producto": "COCA COLA",
+      "fecha": "2026-12-11",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 54,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA SIN AZUCAR",
+      "fecha": "2026-12-11",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 4,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 63,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "HUARI",
+      "fecha": "2026-12-11",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 21,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SAN MIGUEL SOLSTICIO",
+      "fecha": "2026-12-11",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 13,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "BENDITA IPA",
       "fecha": "2026-12-01",
       "dia": "mar",
@@ -4892,7 +4944,7 @@
       },
       {
         "weekYear": "202650",
-        "valor": 25
+        "valor": 35
       }
     ],
     "Vtas Ext": [
@@ -4970,7 +5022,7 @@
       },
       {
         "weekYear": "202650",
-        "valor": 26
+        "valor": 36
       }
     ],
     "Salidas": [
@@ -5028,13 +5080,13 @@
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasApertura": 1555,
+    "filasApertura": 1556,
     "filasInventariosGs": 4637,
-    "filasCompras": 2622,
+    "filasCompras": 2625,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4808,
-    "filasMovInv": 302,
-    "filasDimProducto": 469,
+    "filasVentasIzi": 4945,
+    "filasMovInv": 314,
+    "filasDimProducto": 470,
     "warnings": []
   }
 }

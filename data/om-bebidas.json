@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T23:42:37.642Z",
+  "generatedAt": "2026-12-13T10:19:40.932Z",
   "rangoFechas": {
     "desde": "2026-10-05",
-    "hasta": "2026-12-12"
+    "hasta": "2026-12-13"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -146,14 +146,14 @@
       "weekYear": "202650",
       "invMenos7": 60,
       "compras": 12,
-      "vtasIzi": 23,
+      "vtasIzi": 24,
       "vtasExt": 0,
       "vtasPY": 1,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 24,
+      "vtasTot": 25,
       "inv": null,
-      "cierre": 48,
+      "cierre": 47,
       "dif": null
     },
     {
@@ -356,14 +356,14 @@
       "weekYear": "202650",
       "invMenos7": null,
       "compras": 90,
-      "vtasIzi": 73,
+      "vtasIzi": 80,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 73,
+      "vtasTot": 80,
       "inv": null,
-      "cierre": 17,
+      "cierre": 10,
       "dif": null
     },
     {
@@ -416,14 +416,14 @@
       "weekYear": "202650",
       "invMenos7": 68,
       "compras": 72,
-      "vtasIzi": 47,
+      "vtasIzi": 48,
       "vtasExt": 0,
       "vtasPY": 2,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 49,
+      "vtasTot": 50,
       "inv": null,
-      "cierre": 91,
+      "cierre": 90,
       "dif": null
     },
     {
@@ -491,14 +491,14 @@
       "weekYear": "202650",
       "invMenos7": 20,
       "compras": 0,
-      "vtasIzi": 12,
+      "vtasIzi": 13,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 12,
+      "vtasTot": 13,
       "inv": null,
-      "cierre": 8,
+      "cierre": 7,
       "dif": null
     },
     {
@@ -626,14 +626,14 @@
       "weekYear": "202650",
       "invMenos7": 8,
       "compras": 26,
-      "vtasIzi": 13,
+      "vtasIzi": 16,
       "vtasExt": 0,
       "vtasPY": 1,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 14,
+      "vtasTot": 17,
       "inv": null,
-      "cierre": 20,
+      "cierre": 17,
       "dif": null
     },
     {
@@ -745,15 +745,15 @@
       "producto": "Refresco Artesanal",
       "weekYear": "202650",
       "invMenos7": null,
-      "compras": 30,
-      "vtasIzi": 44,
+      "compras": 63,
+      "vtasIzi": 46,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 44,
+      "vtasTot": 46,
       "inv": null,
-      "cierre": 0,
+      "cierre": 17,
       "dif": null
     },
     {
@@ -806,14 +806,14 @@
       "weekYear": "202650",
       "invMenos7": null,
       "compras": 42,
-      "vtasIzi": 14,
+      "vtasIzi": 15,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 14,
+      "vtasTot": 15,
       "inv": null,
-      "cierre": 28,
+      "cierre": 27,
       "dif": null
     },
     {
@@ -6059,9 +6059,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 2,
+      "vtasAnc": 1,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -6161,15 +6161,15 @@
       "weekYear": "202642",
       "invMenos7": 180,
       "compras": 0,
-      "vtasIzi": 15,
+      "vtasIzi": 12,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 24,
-      "vtasTot": 39,
+      "vtasTot": 36,
       "inv": 141,
-      "cierre": 141,
-      "dif": 0
+      "cierre": 144,
+      "dif": -3
     },
     {
       "producto": "Cerveza Uyuni",
@@ -6284,9 +6284,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 26,
+      "vtasAnc": 25,
       "salidas": 0,
-      "vtasTot": 26,
+      "vtasTot": 25,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -6296,30 +6296,30 @@
       "weekYear": "202642",
       "invMenos7": 120,
       "compras": 12,
-      "vtasIzi": 17,
+      "vtasIzi": 16,
       "vtasExt": 69,
       "vtasPY": 7,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 93,
+      "vtasTot": 92,
       "inv": 36,
-      "cierre": 39,
-      "dif": -3
+      "cierre": 40,
+      "dif": -4
     },
     {
       "producto": "Curandero",
       "weekYear": "202642",
       "invMenos7": 27,
       "compras": 0,
-      "vtasIzi": 8,
+      "vtasIzi": 7,
       "vtasExt": 0,
       "vtasPY": 2,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 9,
       "inv": 17,
-      "cierre": 17,
-      "dif": 0
+      "cierre": 18,
+      "dif": -1
     },
     {
       "producto": "Fanta",
@@ -6449,9 +6449,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 11,
+      "vtasAnc": 9,
       "salidas": 0,
-      "vtasTot": 11,
+      "vtasTot": 9,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -6521,15 +6521,15 @@
       "weekYear": "202642",
       "invMenos7": 111,
       "compras": 0,
-      "vtasIzi": 1,
+      "vtasIzi": 0,
       "vtasExt": 1,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": 109,
-      "cierre": 109,
-      "dif": 0
+      "cierre": 110,
+      "dif": -1
     },
     {
       "producto": "Pepsi Black",
@@ -6584,9 +6584,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 10,
+      "vtasAnc": 2,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 2,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -6626,12 +6626,12 @@
       "weekYear": "202642",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 23,
+      "vtasIzi": 22,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 23,
+      "vtasTot": 22,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -6644,9 +6644,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 2,
+      "vtasAnc": 1,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -8533,12 +8533,12 @@
       "fecha": "2026-12-12",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 5,
+      "vtas": 6,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 48,
+      "invEsperado": 47,
       "invIniFin": null,
       "dif": null
     },
@@ -8589,12 +8589,12 @@
       "fecha": "2026-12-12",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 7,
+      "vtas": 14,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 17,
+      "invEsperado": 10,
       "invIniFin": null,
       "dif": null
     },
@@ -8631,12 +8631,12 @@
       "fecha": "2026-12-12",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 4,
+      "vtas": 5,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 91,
+      "invEsperado": 90,
       "invIniFin": null,
       "dif": null
     },
@@ -8673,12 +8673,12 @@
       "fecha": "2026-12-12",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 8,
+      "invEsperado": 7,
       "invIniFin": null,
       "dif": null
     },
@@ -8725,6 +8725,20 @@
       "dif": null
     },
     {
+      "producto": "Mandala Frambuesa",
+      "fecha": "2026-12-12",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 17,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "POTOSINA PILSNER",
       "fecha": "2026-12-12",
       "dia": "sáb",
@@ -8742,13 +8756,27 @@
       "producto": "Refresco Artesanal",
       "fecha": "2026-12-12",
       "dia": "sáb",
-      "compras": 0,
-      "vtas": 5,
+      "compras": 33,
+      "vtas": 7,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 0,
+      "invEsperado": 17,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Sprite",
+      "fecha": "2026-12-12",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 27,
       "invIniFin": null,
       "dif": null
     },
@@ -10317,7 +10345,7 @@
       },
       {
         "weekYear": "202650",
-        "valor": 316
+        "valor": 332
       }
     ],
     "Vtas Ext.": [
@@ -10395,7 +10423,7 @@
       },
       {
         "weekYear": "202650",
-        "valor": 388
+        "valor": 404
       }
     ],
     "Compras": [
@@ -10421,7 +10449,7 @@
       },
       {
         "weekYear": "202650",
-        "valor": 344
+        "valor": 377
       }
     ]
   },
@@ -10429,13 +10457,13 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 470,
     "filasInventariosOmuh": 558,
-    "filasCompras": 1701,
+    "filasCompras": 1702,
     "filasSalidas": 135,
-    "filasVentasIzi": 7178,
-    "filasVentasPY": 12071,
-    "filasExtras": 21536,
-    "filasMovInv": 328,
-    "filasVentasAncIzi": 5088,
+    "filasVentasIzi": 7172,
+    "filasVentasPY": 12086,
+    "filasExtras": 21683,
+    "filasMovInv": 325,
+    "filasVentasAncIzi": 4983,
     "warnings": []
   }
 }

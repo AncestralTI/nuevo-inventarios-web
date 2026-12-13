@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T23:42:00.470Z",
+  "generatedAt": "2026-12-13T10:19:10.780Z",
   "rangoFechas": {
     "desde": "2026-10-05",
-    "hasta": "2026-12-12"
+    "hasta": "2026-12-13"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -3485,14 +3485,14 @@
       "weekYear": "202642",
       "invMenos7": 10,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": 8,
-      "cierre": 8,
-      "dif": 0
+      "cierre": 9,
+      "dif": -1
     },
     {
       "producto": "BENDITA PILS",
@@ -3667,14 +3667,14 @@
       "weekYear": "202642",
       "invMenos7": 8,
       "compras": 36,
-      "vtas": 26,
+      "vtas": 25,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "vtasTot": 27,
+      "vtasTot": 26,
       "inv": 17,
-      "cierre": 17,
-      "dif": 0
+      "cierre": 18,
+      "dif": -1
     },
     {
       "producto": "FANTA",
@@ -3723,14 +3723,14 @@
       "weekYear": "202642",
       "invMenos7": 18,
       "compras": 24,
-      "vtas": 11,
+      "vtas": 9,
       "vtasExt": 1,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 12,
+      "vtasTot": 10,
       "inv": 30,
-      "cierre": 30,
-      "dif": 0
+      "cierre": 32,
+      "dif": -2
     },
     {
       "producto": "MADERA \"LA KALOR\" GOSE",
@@ -3793,14 +3793,14 @@
       "weekYear": "202642",
       "invMenos7": 22,
       "compras": 0,
-      "vtas": 10,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 2,
       "inv": 12,
-      "cierre": 12,
-      "dif": 0
+      "cierre": 20,
+      "dif": -8
     },
     {
       "producto": "REBELION ALBA WEIZEN",
@@ -3835,14 +3835,14 @@
       "weekYear": "202642",
       "invMenos7": 22,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": 20,
-      "cierre": 20,
-      "dif": 0
+      "cierre": 21,
+      "dif": -1
     },
     {
       "producto": "SAN MIGUEL SOLSTICIO",
@@ -5184,12 +5184,12 @@
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasApertura": 1556,
+    "filasApertura": 1559,
     "filasInventariosGs": 4637,
     "filasCompras": 2625,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5088,
-    "filasMovInv": 323,
+    "filasVentasIzi": 4983,
+    "filasMovInv": 316,
     "filasDimProducto": 470,
     "warnings": []
   }

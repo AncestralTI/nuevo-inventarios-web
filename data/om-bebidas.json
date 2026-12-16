@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:37:48.947Z",
+  "generatedAt": "2026-12-16T17:33:24.673Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-16"
@@ -130,7 +130,7 @@
       "producto": "Agua",
       "weekYear": "202651",
       "invMenos7": 47,
-      "compras": 0,
+      "compras": 24,
       "vtasIzi": 4,
       "vtasExt": 0,
       "vtasPY": 0,
@@ -138,7 +138,7 @@
       "salidas": 0,
       "vtasTot": 4,
       "inv": null,
-      "cierre": 43,
+      "cierre": 67,
       "dif": null
     },
     {
@@ -7636,13 +7636,13 @@
       "producto": "Agua",
       "fecha": "2026-12-15",
       "dia": "mar",
-      "compras": 0,
+      "compras": 24,
       "vtas": 3,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 43,
+      "invEsperado": 67,
       "invIniFin": null,
       "dif": null
     },
@@ -9539,7 +9539,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 306
+        "valor": 330
       }
     ]
   },
@@ -9547,7 +9547,7 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 479,
     "filasInventariosOmuh": 574,
-    "filasCompras": 1721,
+    "filasCompras": 1722,
     "filasSalidas": 136,
     "filasVentasIzi": 7293,
     "filasVentasPY": 12170,

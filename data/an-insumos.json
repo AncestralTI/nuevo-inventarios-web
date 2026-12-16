@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:36:57.988Z",
+  "generatedAt": "2026-12-16T17:32:29.003Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-16"
@@ -2764,7 +2764,7 @@
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasCompras": 2644,
+    "filasCompras": 2658,
     "filasSalidas": 1201,
     "filasMatriz": 23,
     "filasInventarios": 553,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:37:11.765Z",
+  "generatedAt": "2026-12-16T17:32:41.574Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-16"
@@ -1237,14 +1237,14 @@
       "producto": "GRAN RESERVA CARMENERE - CASA SOLUM",
       "weekYear": "202651",
       "invMenos7": 1,
-      "compras": 0,
+      "compras": 6,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 1,
+      "cierre": 7,
       "dif": null
     },
     {
@@ -1363,28 +1363,28 @@
       "producto": "KOHLBERG - FLAMANT ROSE",
       "weekYear": "202651",
       "invMenos7": 1,
-      "compras": 0,
+      "compras": 6,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 1,
+      "cierre": 7,
       "dif": null
     },
     {
       "producto": "KOHLBERG - ICONO",
       "weekYear": "202651",
       "invMenos7": 1,
-      "compras": 0,
+      "compras": 2,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 1,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -1601,14 +1601,14 @@
       "producto": "MOSCATEL PINOT BLANC - CASA SOLUM",
       "weekYear": "202651",
       "invMenos7": 5,
-      "compras": 0,
+      "compras": 6,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 5,
+      "cierre": 11,
       "dif": null
     },
     {
@@ -1951,14 +1951,14 @@
       "producto": "TANNAT RAIZ - KOHLBERG",
       "weekYear": "202651",
       "invMenos7": 4,
-      "compras": 0,
+      "compras": 5,
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
       "inv": null,
-      "cierre": 3,
+      "cierre": 8,
       "dif": null
     },
     {
@@ -19192,6 +19192,45 @@
       "dif": null
     },
     {
+      "producto": "GRAN RESERVA CARMENERE - CASA SOLUM",
+      "fecha": "2026-12-15",
+      "dia": "mar",
+      "compras": 6,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 7,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "KOHLBERG - FLAMANT ROSE",
+      "fecha": "2026-12-15",
+      "dia": "mar",
+      "compras": 6,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 7,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "KOHLBERG - ICONO",
+      "fecha": "2026-12-15",
+      "dia": "mar",
+      "compras": 2,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "MALBEC CALADOC - KUHLMANN",
       "fecha": "2026-12-15",
       "dia": "mar",
@@ -19201,6 +19240,19 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 4,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "MOSCATEL PINOT BLANC - CASA SOLUM",
+      "fecha": "2026-12-15",
+      "dia": "mar",
+      "compras": 6,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 11,
       "invIniFin": null,
       "dif": null
     },
@@ -19221,12 +19273,12 @@
       "producto": "TANNAT RAIZ - KOHLBERG",
       "fecha": "2026-12-15",
       "dia": "mar",
-      "compras": 0,
+      "compras": 5,
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 3,
+      "invEsperado": 8,
       "invIniFin": null,
       "dif": null
     },
@@ -20204,7 +20256,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 29
+        "valor": 54
       }
     ]
   },
@@ -20212,7 +20264,7 @@
     "ventasIziDisponibles": true,
     "filasApertura": 1566,
     "filasInventariosGs": 4722,
-    "filasCompras": 2644,
+    "filasCompras": 2658,
     "filasMatrizChuleton": 1,
     "filasVentasIzi": 4926,
     "filasMovInv": 281,

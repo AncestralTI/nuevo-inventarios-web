@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:37:34.378Z",
+  "generatedAt": "2026-12-16T17:33:09.721Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-16"
@@ -95,7 +95,7 @@
       "insumo": "Pechuga de Pollo",
       "weekYear": "202651",
       "invMenos7": null,
-      "compras": 0,
+      "compras": 84,
       "vtasIzi": 17,
       "vtasAnc": 0,
       "vtasPY": 6,
@@ -105,7 +105,7 @@
       "salidas": 0,
       "vtasTot": 23,
       "inv": null,
-      "cierre": 0,
+      "cierre": 61,
       "dif": null
     },
     {
@@ -634,10 +634,10 @@
       "insumo": "Pechuga de Pollo",
       "fecha": "2026-12-15",
       "dia": "mar",
-      "compras": 0,
+      "compras": 84,
       "vtas": 8,
       "salidas": 0,
-      "invEsperado": 0,
+      "invEsperado": 67,
       "invFin": null,
       "dif": null
     },
@@ -1090,7 +1090,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 0
+        "valor": 84
       }
     ]
   },
@@ -1098,7 +1098,7 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 479,
     "filasInventariosUnitarios": 0,
-    "filasCompras": 1721,
+    "filasCompras": 1722,
     "filasSalidas": 136,
     "filasVentasIzi": 7293,
     "filasVentasPY": 12170,

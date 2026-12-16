@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:33:09.721Z",
+  "generatedAt": "2026-12-16T23:32:49.418Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-16"
@@ -79,14 +79,14 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 119.5,
+      "vtasIzi": 134.5,
       "vtasAnc": 0,
       "vtasPY": 18,
       "vtasExt": 3,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 140.5,
+      "vtasTot": 155.5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -96,16 +96,16 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 84,
-      "vtasIzi": 17,
+      "vtasIzi": 20,
       "vtasAnc": 0,
       "vtasPY": 6,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 23,
+      "vtasTot": 26,
       "inv": null,
-      "cierre": 61,
+      "cierre": 58,
       "dif": null
     },
     {
@@ -654,6 +654,28 @@
     },
     {
       "insumo": "Carne Molida 130g",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 15,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Pechuga de Pollo",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 3,
+      "salidas": 0,
+      "invEsperado": 64,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Carne Molida 130g",
       "fecha": "2026-12-07",
       "dia": "lun",
       "compras": 0,
@@ -908,7 +930,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 143.5
+        "valor": 161.5
       }
     ],
     "Vtas Anc": [
@@ -1064,7 +1086,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 170.5
+        "valor": 188.5
       }
     ],
     "Compras": [
@@ -1098,13 +1120,13 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 479,
     "filasInventariosUnitarios": 0,
-    "filasCompras": 1722,
+    "filasCompras": 1723,
     "filasSalidas": 136,
-    "filasVentasIzi": 7293,
+    "filasVentasIzi": 7316,
     "filasVentasPY": 12170,
     "filasExtras": 21989,
-    "filasMovInv": 302,
-    "filasVentasAncIzi": 4926,
+    "filasMovInv": 303,
+    "filasVentasAncIzi": 4932,
     "warnings": []
   }
 }

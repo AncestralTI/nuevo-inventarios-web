@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:33:26.797Z",
+  "generatedAt": "2026-12-16T23:33:08.827Z",
   "fuente": "API iZi Soluciones (facturas + items-inventarios), sucursal Ancestral (79344)",
   "rango": {
     "desde": "2026-11-16",
@@ -7,6 +7,7 @@
   },
   "categorias": [
     "(Sin categoría / código de prueba)",
+    "6. Extra",
     "AGUAS",
     "BEBIDAS ALCOHOLICAS",
     "BEBIDAS CALIENTES",
@@ -9189,6 +9190,54 @@
       "fecha": "2026-12-15",
       "cantidad": 1,
       "monto": 12
+    },
+    {
+      "codProducto": "ANC00047",
+      "producto": "ESPRESSO",
+      "categoria": "BEBIDAS CALIENTES",
+      "fecha": "2026-12-16",
+      "cantidad": 3,
+      "monto": 45
+    },
+    {
+      "codProducto": "ANC00079",
+      "producto": "MENU 5 TIEMPOS",
+      "categoria": "EVENTOS",
+      "fecha": "2026-12-16",
+      "cantidad": 25,
+      "monto": 8750
+    },
+    {
+      "codProducto": "ANC00366",
+      "producto": "SERVICIO DE BEBIDAS SIN ALCOHOL",
+      "categoria": "BEBIDAS SIN ALCOHOL",
+      "fecha": "2026-12-16",
+      "cantidad": 25,
+      "monto": 1125
+    },
+    {
+      "codProducto": "ANC00372",
+      "producto": "SERVICIO DE ATENCIÓN EN HORARIO EXTRAORDINARIO",
+      "categoria": "6. Extra",
+      "fecha": "2026-12-16",
+      "cantidad": 1,
+      "monto": 1400
+    },
+    {
+      "codProducto": "ANC00390",
+      "producto": "ALICE MOSCATEL DE ALEJANDRÍA 2023 - COLECCIÓN DE AUTOR",
+      "categoria": "VINOS",
+      "fecha": "2026-12-16",
+      "cantidad": 2,
+      "monto": 2200
+    },
+    {
+      "codProducto": "ANC00396",
+      "producto": "MUNDO CUADRADO CABERNET SAUVIGNON 2023 - COLECCIÓN DE AUTOR",
+      "categoria": "VINOS",
+      "fecha": "2026-12-16",
+      "cantidad": 2,
+      "monto": 2200
     }
   ]
 }

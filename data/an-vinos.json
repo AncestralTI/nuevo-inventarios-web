@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:32:41.574Z",
+  "generatedAt": "2026-12-16T23:32:22.878Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-16"
@@ -286,11 +286,11 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 2,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1644,11 +1644,11 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 2,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -19296,6 +19296,32 @@
       "dif": null
     },
     {
+      "producto": "ALICE MOSCATEL DE ALEJANDRÍA 2023 - COLECCIÓN DE AUTOR",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "MUNDO CUADRADO CABERNET SAUVIGNON 2023 - COLECCIÓN DE AUTOR",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "ALAYA - TELLUS",
       "fecha": "2026-12-08",
       "dia": "mar",
@@ -20126,7 +20152,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 9
+        "valor": 13
       }
     ],
     "Vtas Ext": [
@@ -20204,7 +20230,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 9
+        "valor": 13
       }
     ],
     "Salidas": [
@@ -20264,10 +20290,10 @@
     "ventasIziDisponibles": true,
     "filasApertura": 1566,
     "filasInventariosGs": 4722,
-    "filasCompras": 2658,
+    "filasCompras": 2665,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4926,
-    "filasMovInv": 281,
+    "filasVentasIzi": 4932,
+    "filasMovInv": 282,
     "filasDimProducto": 479,
     "warnings": []
   }

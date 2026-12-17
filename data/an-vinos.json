@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T23:32:22.878Z",
+  "generatedAt": "2026-12-17T03:29:27.965Z",
   "rangoFechas": {
     "desde": "2026-10-12",
-    "hasta": "2026-12-16"
+    "hasta": "2026-12-17"
   },
   "categorias": [
     "CERVEZA",
@@ -328,13 +328,13 @@
       "weekYear": "202651",
       "invMenos7": 6,
       "compras": 2,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 8,
+      "cierre": 7,
       "dif": null
     },
     {
@@ -426,13 +426,13 @@
       "weekYear": "202651",
       "invMenos7": 14,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 14,
+      "cierre": 11,
       "dif": null
     },
     {
@@ -440,13 +440,13 @@
       "weekYear": "202651",
       "invMenos7": 14,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 4,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 4,
       "inv": null,
-      "cierre": 14,
+      "cierre": 10,
       "dif": null
     },
     {
@@ -622,13 +622,13 @@
       "weekYear": "202651",
       "invMenos7": 16,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 16,
+      "cierre": 15,
       "dif": null
     },
     {
@@ -972,11 +972,11 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 4,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 4,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1182,13 +1182,13 @@
       "weekYear": "202651",
       "invMenos7": 4,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 3,
+      "cierre": 1,
       "dif": null
     },
     {
@@ -1266,13 +1266,13 @@
       "weekYear": "202651",
       "invMenos7": 10,
       "compras": 0,
-      "vtas": 0,
-      "vtasExt": 0,
+      "vtas": 3,
+      "vtasExt": 2,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 5,
       "inv": null,
-      "cierre": 10,
+      "cierre": 5,
       "dif": null
     },
     {
@@ -1518,13 +1518,13 @@
       "weekYear": "202651",
       "invMenos7": 5,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 4,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -1602,13 +1602,13 @@
       "weekYear": "202651",
       "invMenos7": 5,
       "compras": 6,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 11,
+      "cierre": 10,
       "dif": null
     },
     {
@@ -1728,13 +1728,13 @@
       "weekYear": "202651",
       "invMenos7": 11,
       "compras": 24,
-      "vtas": 0,
+      "vtas": 8,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 8,
       "inv": null,
-      "cierre": 35,
+      "cierre": 27,
       "dif": null
     },
     {
@@ -1756,13 +1756,13 @@
       "weekYear": "202651",
       "invMenos7": 15,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 15,
+      "cierre": 13,
       "dif": null
     },
     {
@@ -1896,13 +1896,13 @@
       "weekYear": "202651",
       "invMenos7": 6,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 6,
+      "cierre": 5,
       "dif": null
     },
     {
@@ -17464,14 +17464,14 @@
       "weekYear": "202642",
       "invMenos7": 20,
       "compras": 0,
-      "vtas": 3,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 0,
       "inv": 15,
-      "cierre": 17,
-      "dif": -2
+      "cierre": 20,
+      "dif": -5
     },
     {
       "producto": "BLANC DE NOIR - CEPA DE ORO",
@@ -17506,14 +17506,14 @@
       "weekYear": "202642",
       "invMenos7": 12,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 11,
-      "cierre": 11,
-      "dif": 0
+      "cierre": 12,
+      "dif": -1
     },
     {
       "producto": "BRUT NATURE - ALTO SAMA",
@@ -17884,11 +17884,11 @@
       "weekYear": "202642",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 0,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -18010,11 +18010,11 @@
       "weekYear": "202642",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -18024,11 +18024,11 @@
       "weekYear": "202642",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -18276,14 +18276,14 @@
       "weekYear": "202642",
       "invMenos7": 18,
       "compras": 24,
-      "vtas": 6,
+      "vtas": 5,
       "vtasExt": 1,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 6,
       "inv": 30,
-      "cierre": 35,
-      "dif": -5
+      "cierre": 36,
+      "dif": -6
     },
     {
       "producto": "IMPOREÑA - CEPA DE ORO",
@@ -18472,14 +18472,14 @@
       "weekYear": "202642",
       "invMenos7": 22,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 0,
       "inv": 18,
-      "cierre": 20,
-      "dif": -2
+      "cierre": 22,
+      "dif": -4
     },
     {
       "producto": "MADERA DOMINGA",
@@ -18752,56 +18752,56 @@
       "weekYear": "202642",
       "invMenos7": 8,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 7,
-      "cierre": 7,
-      "dif": 0
+      "cierre": 8,
+      "dif": -1
     },
     {
       "producto": "REBELION OBSESSION IPA",
       "weekYear": "202642",
       "invMenos7": 18,
       "compras": 0,
-      "vtas": 9,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 9,
+      "vtasTot": 0,
       "inv": 8,
-      "cierre": 9,
-      "dif": -1
+      "cierre": 18,
+      "dif": -10
     },
     {
       "producto": "SAN MIGUEL MATILDA PALE ALE",
       "weekYear": "202642",
       "invMenos7": 22,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 20,
-      "cierre": 21,
-      "dif": -1
+      "cierre": 22,
+      "dif": -2
     },
     {
       "producto": "SAN MIGUEL SOLSTICIO",
       "weekYear": "202642",
       "invMenos7": 18,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": 15,
-      "cierre": 16,
-      "dif": -1
+      "cierre": 17,
+      "dif": -2
     },
     {
       "producto": "SAV BLANC - 1750",
@@ -19074,14 +19074,14 @@
       "weekYear": "202642",
       "invMenos7": 6,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 5,
-      "cierre": 5,
-      "dif": 0
+      "cierre": 6,
+      "dif": -1
     },
     {
       "producto": "VISCHOQUEÑA - YOKICH",
@@ -19309,6 +19309,123 @@
       "dif": null
     },
     {
+      "producto": "ALTOSAMA - BRUT",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 7,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "BENDITA HOPPY",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 11,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "BENDITA IPA",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 4,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 10,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "CAÑON ESCONDIDO - TANNAT",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 15,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COPA SUMMUN MALBEC 2026 - BARBACANA",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "EL ENEMIGO-CABERNET FRANC",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 1,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "HUARI",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 2,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 5,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "MALBEC CALADOC - KUHLMANN",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "MOSCATEL PINOT BLANC - CASA SOLUM",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 10,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "MUNDO CUADRADO CABERNET SAUVIGNON 2023 - COLECCIÓN DE AUTOR",
       "fecha": "2026-12-16",
       "dia": "mié",
@@ -19318,6 +19435,45 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "POTOSINA PILSNER",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 8,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 27,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "REBELION OBSESSION IPA",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 13,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SYRAH - CEPAS DE FUEGO",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 5,
       "invIniFin": null,
       "dif": null
     },
@@ -20152,7 +20308,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 13
+        "valor": 43
       }
     ],
     "Vtas Ext": [
@@ -20178,7 +20334,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 0
+        "valor": 2
       }
     ],
     "Cortesias": [
@@ -20230,7 +20386,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 13
+        "valor": 45
       }
     ],
     "Salidas": [
@@ -20292,8 +20448,8 @@
     "filasInventariosGs": 4722,
     "filasCompras": 2665,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4932,
-    "filasMovInv": 282,
+    "filasVentasIzi": 4859,
+    "filasMovInv": 294,
     "filasDimProducto": 479,
     "warnings": []
   }

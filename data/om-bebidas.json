@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:50:53.712Z",
+  "generatedAt": "2026-12-17T23:57:46.239Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-17"
@@ -135,10 +135,10 @@
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
-      "salidas": 0,
-      "vtasTot": 5,
+      "salidas": 2,
+      "vtasTot": 7,
       "inv": null,
-      "cierre": 66,
+      "cierre": 64,
       "dif": null
     },
     {
@@ -150,10 +150,10 @@
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
-      "salidas": 0,
-      "vtasTot": 8,
+      "salidas": 1,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 61,
+      "cierre": 60,
       "dif": null
     },
     {
@@ -356,14 +356,14 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 102,
-      "vtasIzi": 30,
+      "vtasIzi": 38,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 30,
+      "vtasTot": 38,
       "inv": null,
-      "cierre": 72,
+      "cierre": 64,
       "dif": null
     },
     {
@@ -416,14 +416,14 @@
       "weekYear": "202651",
       "invMenos7": 74,
       "compras": 72,
-      "vtasIzi": 22,
+      "vtasIzi": 24,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 22,
+      "vtasTot": 24,
       "inv": null,
-      "cierre": 124,
+      "cierre": 122,
       "dif": null
     },
     {
@@ -446,14 +446,14 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 18,
-      "vtasIzi": 8,
+      "vtasIzi": 9,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 8,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 10,
+      "cierre": 9,
       "dif": null
     },
     {
@@ -626,14 +626,14 @@
       "weekYear": "202651",
       "invMenos7": 15,
       "compras": 0,
-      "vtasIzi": 1,
+      "vtasIzi": 3,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 14,
+      "cierre": 12,
       "dif": null
     },
     {
@@ -746,14 +746,14 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 68,
-      "vtasIzi": 23,
+      "vtasIzi": 24,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 23,
+      "vtasTot": 24,
       "inv": null,
-      "cierre": 45,
+      "cierre": 44,
       "dif": null
     },
     {
@@ -806,14 +806,14 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 30,
-      "vtasIzi": 8,
+      "vtasIzi": 10,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 8,
+      "vtasTot": 10,
       "inv": null,
-      "cierre": 22,
+      "cierre": 20,
       "dif": null
     },
     {
@@ -8095,6 +8095,20 @@
       "dif": null
     },
     {
+      "producto": "Agua",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 2,
+      "invEsperado": 64,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "Agua con gas",
       "fecha": "2026-12-17",
       "dia": "jue",
@@ -8103,8 +8117,8 @@
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
-      "salidas": 0,
-      "invEsperado": 61,
+      "salidas": 1,
+      "invEsperado": 60,
       "invIniFin": null,
       "dif": null
     },
@@ -8113,12 +8127,12 @@
       "fecha": "2026-12-17",
       "dia": "jue",
       "compras": 0,
-      "vtas": 3,
+      "vtas": 11,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 72,
+      "invEsperado": 64,
       "invIniFin": null,
       "dif": null
     },
@@ -8127,12 +8141,26 @@
       "fecha": "2026-12-17",
       "dia": "jue",
       "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 122,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Fanta",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
       "vtas": 1,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 124,
+      "invEsperado": 9,
       "invIniFin": null,
       "dif": null
     },
@@ -8151,16 +8179,30 @@
       "dif": null
     },
     {
-      "producto": "Refresco Artesanal",
+      "producto": "Mandala Frambuesa",
       "fecha": "2026-12-17",
       "dia": "jue",
       "compras": 0,
-      "vtas": 3,
+      "vtas": 2,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 45,
+      "invEsperado": 12,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Refresco Artesanal",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 4,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 44,
       "invIniFin": null,
       "dif": null
     },
@@ -8169,12 +8211,12 @@
       "fecha": "2026-12-17",
       "dia": "jue",
       "compras": 0,
-      "vtas": 1,
+      "vtas": 3,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 22,
+      "invEsperado": 20,
       "invIniFin": null,
       "dif": null
     },
@@ -9771,7 +9813,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 137
+        "valor": 153
       }
     ],
     "Vtas Ext.": [
@@ -9849,7 +9891,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 167
+        "valor": 186
       }
     ],
     "Compras": [
@@ -9884,11 +9926,11 @@
     "filasDimProducto": 479,
     "filasInventariosOmuh": 574,
     "filasCompras": 1723,
-    "filasSalidas": 136,
-    "filasVentasIzi": 7225,
+    "filasSalidas": 141,
+    "filasVentasIzi": 7259,
     "filasVentasPY": 12176,
     "filasExtras": 22053,
-    "filasMovInv": 295,
+    "filasMovInv": 296,
     "filasVentasAncIzi": 4859,
     "warnings": []
   }

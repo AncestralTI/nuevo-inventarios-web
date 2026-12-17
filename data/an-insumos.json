@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:49:50.113Z",
+  "generatedAt": "2026-12-17T23:56:43.664Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-17"
@@ -127,10 +127,10 @@
       "invMenos7": 25,
       "compras": 43,
       "vtas": 17,
-      "salidas": 0,
-      "vtasTot": 17,
+      "salidas": 6,
+      "vtasTot": 23,
       "inv": null,
-      "cierre": 51,
+      "cierre": 45,
       "dif": null
     },
     {
@@ -163,10 +163,10 @@
       "invMenos7": 34,
       "compras": 71,
       "vtas": 16,
-      "salidas": 11.48,
-      "vtasTot": 27.48,
+      "salidas": 20.18,
+      "vtasTot": 36.18,
       "inv": null,
-      "cierre": 77.52,
+      "cierre": 68.82,
       "dif": null
     },
     {
@@ -185,12 +185,12 @@
       "insumo": "Ossobuco",
       "weekYear": "202651",
       "invMenos7": 16,
-      "compras": 40,
+      "compras": 38,
       "vtas": 8,
-      "salidas": 0,
-      "vtasTot": 8,
+      "salidas": 11,
+      "vtasTot": 19,
       "inv": null,
-      "cierre": 48,
+      "cierre": 35,
       "dif": null
     },
     {
@@ -223,10 +223,10 @@
       "invMenos7": 14,
       "compras": 22,
       "vtas": 1,
-      "salidas": 0,
-      "vtasTot": 1,
+      "salidas": 7,
+      "vtasTot": 8,
       "inv": null,
-      "cierre": 35,
+      "cierre": 28,
       "dif": null
     },
     {
@@ -235,10 +235,10 @@
       "invMenos7": 28,
       "compras": 14,
       "vtas": 8,
-      "salidas": 0,
-      "vtasTot": 8,
+      "salidas": 4,
+      "vtasTot": 12,
       "inv": null,
-      "cierre": 34,
+      "cierre": 30,
       "dif": null
     },
     {
@@ -246,11 +246,11 @@
       "weekYear": "202651",
       "invMenos7": 61,
       "compras": 0,
-      "vtas": 11,
+      "vtas": 1,
       "salidas": 2,
-      "vtasTot": 13,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 48,
+      "cierre": 58,
       "dif": null
     },
     {
@@ -414,12 +414,12 @@
       "weekYear": "202650",
       "invMenos7": 28,
       "compras": 59,
-      "vtas": 44,
+      "vtas": 15,
       "salidas": 6,
-      "vtasTot": 50,
+      "vtasTot": 21,
       "inv": 61,
-      "cierre": 37,
-      "dif": 24
+      "cierre": 66,
+      "dif": -5
     },
     {
       "insumo": "Chuleton",
@@ -582,12 +582,12 @@
       "weekYear": "202649",
       "invMenos7": 60,
       "compras": 0,
-      "vtas": 33,
+      "vtas": 7,
       "salidas": 19,
-      "vtasTot": 52,
+      "vtasTot": 26,
       "inv": 28,
-      "cierre": 8,
-      "dif": 20
+      "cierre": 34,
+      "dif": -6
     },
     {
       "insumo": "Chuleton",
@@ -750,12 +750,12 @@
       "weekYear": "202648",
       "invMenos7": 41,
       "compras": 33,
-      "vtas": 15,
+      "vtas": 3,
       "salidas": 6,
-      "vtasTot": 21,
+      "vtasTot": 9,
       "inv": 60,
-      "cierre": 53,
-      "dif": 7
+      "cierre": 65,
+      "dif": -5
     },
     {
       "insumo": "Chuleton",
@@ -918,12 +918,12 @@
       "weekYear": "202647",
       "invMenos7": 46,
       "compras": 31,
-      "vtas": 55,
+      "vtas": 15,
       "salidas": 18,
-      "vtasTot": 73,
+      "vtasTot": 33,
       "inv": 41,
-      "cierre": 4,
-      "dif": 37
+      "cierre": 44,
+      "dif": -3
     },
     {
       "insumo": "Chuleton",
@@ -1086,12 +1086,12 @@
       "weekYear": "202646",
       "invMenos7": 68,
       "compras": 0,
-      "vtas": 36,
+      "vtas": 9,
       "salidas": 19.14,
-      "vtasTot": 55.14,
+      "vtasTot": 28.14,
       "inv": 46,
-      "cierre": 12.86,
-      "dif": 33.14
+      "cierre": 39.86,
+      "dif": 6.14
     },
     {
       "insumo": "Chuleton",
@@ -1254,12 +1254,12 @@
       "weekYear": "202645",
       "invMenos7": 51,
       "compras": 48,
-      "vtas": 35,
+      "vtas": 11,
       "salidas": 20.27,
-      "vtasTot": 55.27,
+      "vtasTot": 31.27,
       "inv": 68,
-      "cierre": 43.73,
-      "dif": 24.27
+      "cierre": 67.73,
+      "dif": 0.27
     },
     {
       "insumo": "Chuleton",
@@ -1422,12 +1422,12 @@
       "weekYear": "202644",
       "invMenos7": 24,
       "compras": 60,
-      "vtas": 36,
+      "vtas": 11,
       "salidas": 15,
-      "vtasTot": 51,
+      "vtasTot": 26,
       "inv": 51,
-      "cierre": 33,
-      "dif": 18
+      "cierre": 58,
+      "dif": -7
     },
     {
       "insumo": "Chuleton",
@@ -1590,12 +1590,12 @@
       "weekYear": "202643",
       "invMenos7": 71,
       "compras": 0,
-      "vtas": 43,
+      "vtas": 15,
       "salidas": 14,
-      "vtasTot": 57,
+      "vtasTot": 29,
       "inv": 24,
-      "cierre": 14,
-      "dif": 10
+      "cierre": 42,
+      "dif": -18
     },
     {
       "insumo": "Chuleton",
@@ -1758,12 +1758,12 @@
       "weekYear": "202642",
       "invMenos7": 55,
       "compras": 30,
-      "vtas": 4,
+      "vtas": 0,
       "salidas": 14,
-      "vtasTot": 18,
+      "vtasTot": 14,
       "inv": 71,
-      "cierre": 67,
-      "dif": 4
+      "cierre": 71,
+      "dif": 0
     }
   ],
   "detalleDiario": [
@@ -1785,8 +1785,8 @@
       "dia": "mar",
       "compras": 43,
       "vtas": 4,
-      "salidas": 0,
-      "invEsperado": 39,
+      "salidas": 6,
+      "invEsperado": 33,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -1809,8 +1809,8 @@
       "dia": "mar",
       "compras": 71,
       "vtas": 4,
-      "salidas": 0,
-      "invEsperado": 67,
+      "salidas": 8.70443297226975,
+      "invEsperado": 58.3,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -1819,10 +1819,10 @@
       "insumo": "Ossobuco",
       "fecha": "2026-12-15",
       "dia": "mar",
-      "compras": 40,
+      "compras": 38,
       "vtas": 2,
-      "salidas": 0,
-      "invEsperado": 38,
+      "salidas": 11,
+      "invEsperado": 25,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -1845,8 +1845,8 @@
       "dia": "mar",
       "compras": 22,
       "vtas": 0,
-      "salidas": 0,
-      "invEsperado": 22,
+      "salidas": 7,
+      "invEsperado": 15,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -1857,19 +1857,7 @@
       "dia": "mar",
       "compras": 0,
       "vtas": 2,
-      "salidas": 0,
-      "invEsperado": 0,
-      "invIni": null,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Trucha",
-      "fecha": "2026-12-15",
-      "dia": "mar",
-      "compras": 0,
-      "vtas": 5,
-      "salidas": 0,
+      "salidas": 4,
       "invEsperado": 0,
       "invIni": null,
       "invFin": null,
@@ -1918,7 +1906,7 @@
       "compras": 0,
       "vtas": 13,
       "salidas": 0,
-      "invEsperado": 26,
+      "invEsperado": 20,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -1942,7 +1930,7 @@
       "compras": 0,
       "vtas": 12,
       "salidas": 11.476956067140854,
-      "invEsperado": 43.52,
+      "invEsperado": 34.82,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -1966,7 +1954,7 @@
       "compras": 0,
       "vtas": 6,
       "salidas": 0,
-      "invEsperado": 32,
+      "invEsperado": 19,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -2002,7 +1990,7 @@
       "compras": 0,
       "vtas": 1,
       "salidas": 0,
-      "invEsperado": 21,
+      "invEsperado": 14,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -2014,7 +2002,7 @@
       "compras": 14,
       "vtas": 6,
       "salidas": 0,
-      "invEsperado": 6,
+      "invEsperado": 2,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -2024,7 +2012,7 @@
       "fecha": "2026-12-16",
       "dia": "mié",
       "compras": 0,
-      "vtas": 6,
+      "vtas": 1,
       "salidas": 2,
       "invEsperado": 0,
       "invIni": null,
@@ -2180,9 +2168,9 @@
       "fecha": "2026-12-08",
       "dia": "mar",
       "compras": 0,
-      "vtas": 5,
+      "vtas": 0,
       "salidas": 4,
-      "invEsperado": 52,
+      "invEsperado": 57,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -2336,9 +2324,9 @@
       "fecha": "2026-12-09",
       "dia": "mié",
       "compras": 59,
-      "vtas": 8,
+      "vtas": 3,
       "salidas": 1,
-      "invEsperado": 102,
+      "invEsperado": 112,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -2504,9 +2492,9 @@
       "fecha": "2026-12-11",
       "dia": "vie",
       "compras": 0,
-      "vtas": 2,
+      "vtas": 1,
       "salidas": 1,
-      "invEsperado": 99,
+      "invEsperado": 110,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -2648,9 +2636,9 @@
       "fecha": "2026-12-12",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 19,
+      "vtas": 6,
       "salidas": 0,
-      "invEsperado": 80,
+      "invEsperado": 104,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -2804,39 +2792,39 @@
       "fecha": "2026-12-13",
       "dia": "dom",
       "compras": 0,
-      "vtas": 10,
+      "vtas": 5,
       "salidas": 0,
-      "invEsperado": 70,
+      "invEsperado": 99,
       "invIni": 61,
       "invFin": 61,
-      "dif": -9
+      "dif": -38
     }
   ],
   "serieSemanal": {
     "Vtas": [
       {
         "weekYear": "202646",
-        "valor": 274
+        "valor": 247
       },
       {
         "weekYear": "202647",
-        "valor": 294
+        "valor": 254
       },
       {
         "weekYear": "202648",
-        "valor": 96
+        "valor": 84
       },
       {
         "weekYear": "202649",
-        "valor": 277
+        "valor": 251
       },
       {
         "weekYear": "202650",
-        "valor": 267
+        "valor": 238
       },
       {
         "weekYear": "202651",
-        "valor": 79
+        "valor": 69
       }
     ],
     "Salidas": [
@@ -2862,33 +2850,33 @@
       },
       {
         "weekYear": "202651",
-        "valor": 15.84
+        "valor": 52.54
       }
     ],
     "Vtas Tot": [
       {
         "weekYear": "202646",
-        "valor": 356.67
+        "valor": 329.67
       },
       {
         "weekYear": "202647",
-        "valor": 353.46
+        "valor": 313.46
       },
       {
         "weekYear": "202648",
-        "valor": 118.93
+        "valor": 106.93
       },
       {
         "weekYear": "202649",
-        "valor": 413.12
+        "valor": 387.12
       },
       {
         "weekYear": "202650",
-        "valor": 384.88
+        "valor": 355.88
       },
       {
         "weekYear": "202651",
-        "valor": 94.84
+        "valor": 121.54
       }
     ],
     "Compras (Un)": [
@@ -2914,15 +2902,15 @@
       },
       {
         "weekYear": "202651",
-        "valor": 201
+        "valor": 199
       }
     ]
   },
   "meta": {
     "ventasIziDisponibles": true,
     "filasCompras": 2667,
-    "filasSalidas": 1222,
-    "filasMatriz": 23,
+    "filasSalidas": 1226,
+    "filasMatriz": 20,
     "filasInventarios": 553,
     "filasVentasIzi": 4859
   }

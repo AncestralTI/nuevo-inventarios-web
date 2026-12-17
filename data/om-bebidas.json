@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:22:02.013Z",
+  "generatedAt": "2026-12-17T16:46:58.492Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-17"
@@ -146,14 +146,14 @@
       "weekYear": "202651",
       "invMenos7": 45,
       "compras": 24,
-      "vtasIzi": 6,
+      "vtasIzi": 7,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 6,
+      "vtasTot": 7,
       "inv": null,
-      "cierre": 63,
+      "cierre": 62,
       "dif": null
     },
     {
@@ -8095,6 +8095,20 @@
       "dif": null
     },
     {
+      "producto": "Agua con gas",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 62,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "Agua",
       "fecha": "2026-12-07",
       "dia": "lun",
@@ -9673,7 +9687,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 122
+        "valor": 123
       }
     ],
     "Vtas Ext.": [
@@ -9751,7 +9765,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 152
+        "valor": 153
       }
     ],
     "Compras": [
@@ -9787,7 +9801,7 @@
     "filasInventariosOmuh": 574,
     "filasCompras": 1723,
     "filasSalidas": 136,
-    "filasVentasIzi": 7198,
+    "filasVentasIzi": 7200,
     "filasVentasPY": 12176,
     "filasExtras": 22053,
     "filasMovInv": 294,

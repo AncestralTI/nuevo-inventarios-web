@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T23:57:09.425Z",
+  "generatedAt": "2026-12-18T03:49:08.662Z",
   "rangoFechas": {
     "desde": "2026-10-12",
-    "hasta": "2026-12-17"
+    "hasta": "2026-12-18"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -111,20 +111,6 @@
       "weekYear": "202651",
       "invMenos7": 14,
       "compras": 0,
-      "vtas": 3,
-      "vtasExt": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 3,
-      "inv": null,
-      "cierre": 11,
-      "dif": null
-    },
-    {
-      "producto": "BENDITA IPA",
-      "weekYear": "202651",
-      "invMenos7": 14,
-      "compras": 0,
       "vtas": 4,
       "vtasExt": 0,
       "cortesias": 0,
@@ -135,17 +121,31 @@
       "dif": null
     },
     {
+      "producto": "BENDITA IPA",
+      "weekYear": "202651",
+      "invMenos7": 14,
+      "compras": 0,
+      "vtas": 7,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 7,
+      "inv": null,
+      "cierre": 7,
+      "dif": null
+    },
+    {
       "producto": "BENDITA PILS",
       "weekYear": "202651",
       "invMenos7": 2,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 2,
+      "cierre": 1,
       "dif": null
     },
     {
@@ -293,13 +293,13 @@
       "weekYear": "202651",
       "invMenos7": 31,
       "compras": 12,
-      "vtas": 6,
+      "vtas": 7,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 6,
+      "vtasTot": 7,
       "inv": null,
-      "cierre": 37,
+      "cierre": 36,
       "dif": null
     },
     {
@@ -307,13 +307,13 @@
       "weekYear": "202651",
       "invMenos7": 48,
       "compras": 0,
-      "vtas": 3,
+      "vtas": 7,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 7,
       "inv": null,
-      "cierre": 45,
+      "cierre": 41,
       "dif": null
     },
     {
@@ -363,13 +363,13 @@
       "weekYear": "202651",
       "invMenos7": 10,
       "compras": 0,
-      "vtas": 3,
+      "vtas": 4,
       "vtasExt": 2,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 5,
+      "vtasTot": 6,
       "inv": null,
-      "cierre": 5,
+      "cierre": 4,
       "dif": null
     },
     {
@@ -433,13 +433,13 @@
       "weekYear": "202651",
       "invMenos7": 11,
       "compras": 24,
-      "vtas": 8,
+      "vtas": 9,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 8,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 27,
+      "cierre": 26,
       "dif": null
     },
     {
@@ -4073,42 +4073,42 @@
       "weekYear": "202642",
       "invMenos7": 31,
       "compras": 24,
-      "vtas": 3,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 0,
       "inv": 46,
-      "cierre": 52,
-      "dif": -6
+      "cierre": 55,
+      "dif": -9
     },
     {
       "producto": "COCA COLA SIN AZUCAR",
       "weekYear": "202642",
       "invMenos7": 8,
       "compras": 36,
-      "vtas": 6,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "vtasTot": 7,
+      "vtasTot": 1,
       "inv": 17,
-      "cierre": 37,
-      "dif": -20
+      "cierre": 43,
+      "dif": -26
     },
     {
       "producto": "FANTA",
       "weekYear": "202642",
       "invMenos7": 16,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 12,
-      "cierre": 15,
-      "dif": -3
+      "cierre": 16,
+      "dif": -4
     },
     {
       "producto": "Glühwein",
@@ -4143,14 +4143,14 @@
       "weekYear": "202642",
       "invMenos7": 18,
       "compras": 24,
-      "vtas": 5,
-      "vtasExt": 1,
+      "vtas": 0,
+      "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 6,
+      "vtasTot": 0,
       "inv": 30,
-      "cierre": 36,
-      "dif": -6
+      "cierre": 42,
+      "dif": -12
     },
     {
       "producto": "MADERA \"LA KALOR\" GOSE",
@@ -4448,6 +4448,97 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 13,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "BENDITA HOPPY",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 10,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "BENDITA IPA",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 7,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "BENDITA PILS",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 1,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 36,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA SIN AZUCAR",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 4,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 41,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "HUARI",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 4,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "POTOSINA PILSNER",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 26,
       "invIniFin": null,
       "dif": null
     },
@@ -4853,7 +4944,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 30
+        "valor": 42
       }
     ],
     "Vtas Ext": [
@@ -4931,7 +5022,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 32
+        "valor": 44
       }
     ],
     "Salidas": [
@@ -4993,8 +5084,8 @@
     "filasInventariosGs": 4722,
     "filasCompras": 2667,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4859,
-    "filasMovInv": 296,
+    "filasVentasIzi": 4884,
+    "filasMovInv": 302,
     "filasDimProducto": 479,
     "warnings": []
   }

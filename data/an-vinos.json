@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:10:30.787Z",
+  "generatedAt": "2026-12-18T20:29:29.881Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-18"
@@ -53,6 +53,7 @@
     "COPA CAB. FRANC ROSE - CASA SOLUM",
     "COPA CAB. ZINFANDDEL - ALMA OCULTA",
     "COPA DE CEPA DE ORO - VISCHOQUEÑA",
+    "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
     "COPA GRAN RESERVA  CARMENERE - CASA SOLUM",
     "COPA IMPOREÑA - CEPA DE ORO",
     "COPA IMPOREÑA - YOCKICH",
@@ -81,6 +82,7 @@
     "DESCORCHE",
     "EL ENEMIGO-CABERNET FRANC",
     "EL ENEMIGO-MALBEC",
+    "FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
     "GONZALO DE BERCEO",
     "GRAN PATRONO MARSELAN - KUHLMANN",
     "GRAN RESERVA CARMENERE - CASA SOLUM",
@@ -331,10 +333,10 @@
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 1,
+      "salidas": 3,
+      "vtasTot": 4,
       "inv": null,
-      "cierre": 7,
+      "cierre": 4,
       "dif": null
     },
     {
@@ -370,13 +372,13 @@
       "weekYear": "202651",
       "invMenos7": 3,
       "compras": 3,
-      "vtas": 0,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 6,
+      "cierre": 4,
       "dif": null
     },
     {
@@ -454,13 +456,13 @@
       "weekYear": "202651",
       "invMenos7": 2,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 1,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -580,13 +582,13 @@
       "weekYear": "202651",
       "invMenos7": 2,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 2,
+      "cierre": 1,
       "dif": null
     },
     {
@@ -625,10 +627,10 @@
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 1,
+      "salidas": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 15,
+      "cierre": 14,
       "dif": null
     },
     {
@@ -801,6 +803,20 @@
     },
     {
       "producto": "COPA DE CEPA DE ORO - VISCHOQUEÑA",
+      "weekYear": "202651",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
@@ -1140,13 +1156,13 @@
       "weekYear": "202651",
       "invMenos7": 1,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 1,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -1195,6 +1211,20 @@
       "producto": "EL ENEMIGO-MALBEC",
       "weekYear": "202651",
       "invMenos7": 0,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202651",
+      "invMenos7": null,
       "compras": 0,
       "vtas": 0,
       "vtasExt": 0,
@@ -1325,8 +1355,8 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
+      "salidas": 1,
+      "vtasTot": 1,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1339,10 +1369,10 @@
       "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 2,
+      "salidas": 1,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 5,
+      "cierre": 4,
       "dif": null
     },
     {
@@ -1451,10 +1481,10 @@
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 1,
+      "salidas": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 9,
+      "cierre": 8,
       "dif": null
     },
     {
@@ -1784,13 +1814,13 @@
       "weekYear": "202651",
       "invMenos7": 12,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 4,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
+      "salidas": 1,
+      "vtasTot": 5,
       "inv": null,
-      "cierre": 12,
+      "cierre": 7,
       "dif": null
     },
     {
@@ -1801,10 +1831,10 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
+      "salidas": 1,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 6,
+      "cierre": 5,
       "dif": null
     },
     {
@@ -2704,6 +2734,20 @@
       "dif": null
     },
     {
+      "producto": "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA GRAN RESERVA  CARMENERE - CASA SOLUM",
       "weekYear": "202650",
       "invMenos7": null,
@@ -3092,6 +3136,20 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": 0,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
       "cierre": 0,
       "dif": null
     },
@@ -4594,6 +4652,20 @@
       "dif": null
     },
     {
+      "producto": "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202649",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA GRAN RESERVA  CARMENERE - CASA SOLUM",
       "weekYear": "202649",
       "invMenos7": null,
@@ -4982,6 +5054,20 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": 0,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202649",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
       "cierre": 0,
       "dif": null
     },
@@ -6484,6 +6570,20 @@
       "dif": null
     },
     {
+      "producto": "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202648",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA GRAN RESERVA  CARMENERE - CASA SOLUM",
       "weekYear": "202648",
       "invMenos7": null,
@@ -6872,6 +6972,20 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": 0,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202648",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
       "cierre": 0,
       "dif": null
     },
@@ -8374,6 +8488,20 @@
       "dif": null
     },
     {
+      "producto": "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202647",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA GRAN RESERVA  CARMENERE - CASA SOLUM",
       "weekYear": "202647",
       "invMenos7": null,
@@ -8762,6 +8890,20 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": 0,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202647",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
       "cierre": 0,
       "dif": null
     },
@@ -10264,6 +10406,20 @@
       "dif": null
     },
     {
+      "producto": "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202646",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA GRAN RESERVA  CARMENERE - CASA SOLUM",
       "weekYear": "202646",
       "invMenos7": null,
@@ -10652,6 +10808,20 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": 0,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202646",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
       "cierre": 0,
       "dif": null
     },
@@ -12154,6 +12324,20 @@
       "dif": null
     },
     {
+      "producto": "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202645",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA GRAN RESERVA  CARMENERE - CASA SOLUM",
       "weekYear": "202645",
       "invMenos7": null,
@@ -12542,6 +12726,20 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": 0,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202645",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
       "cierre": 0,
       "dif": null
     },
@@ -14044,6 +14242,20 @@
       "dif": null
     },
     {
+      "producto": "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202644",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA GRAN RESERVA  CARMENERE - CASA SOLUM",
       "weekYear": "202644",
       "invMenos7": null,
@@ -14432,6 +14644,20 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": 0,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202644",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
       "cierre": 0,
       "dif": null
     },
@@ -15934,6 +16160,20 @@
       "dif": null
     },
     {
+      "producto": "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202643",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA GRAN RESERVA  CARMENERE - CASA SOLUM",
       "weekYear": "202643",
       "invMenos7": null,
@@ -16322,6 +16562,20 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": 0,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202643",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
       "cierre": 0,
       "dif": null
     },
@@ -17824,6 +18078,20 @@
       "dif": null
     },
     {
+      "producto": "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202642",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA GRAN RESERVA  CARMENERE - CASA SOLUM",
       "weekYear": "202642",
       "invMenos7": null,
@@ -18212,6 +18480,20 @@
       "salidas": 0,
       "vtasTot": 0,
       "inv": 0,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "weekYear": "202642",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
       "cierre": 0,
       "dif": null
     },
@@ -19355,8 +19637,8 @@
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 15,
+      "salidas": 1,
+      "invEsperado": 14,
       "invIniFin": null,
       "dif": null
     },
@@ -19396,6 +19678,19 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 5,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "LOCURA 5.1.1. - MAGNUS",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 9,
       "invIniFin": null,
       "dif": null
     },
@@ -19465,6 +19760,19 @@
       "dif": null
     },
     {
+      "producto": "SAN MIGUEL SOLSTICIO",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 11,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "SYRAH - CEPAS DE FUEGO",
       "fecha": "2026-12-16",
       "dia": "mié",
@@ -19474,6 +19782,19 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 5,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "ALTOSAMA - BRUT",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 3,
+      "invEsperado": 4,
       "invIniFin": null,
       "dif": null
     },
@@ -19569,6 +19890,19 @@
       "dif": null
     },
     {
+      "producto": "JARDIN OCULTO - MOSCATEL",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "JARDIN OCULTO - NEGRA CRIOLLA",
       "fecha": "2026-12-17",
       "dia": "jue",
@@ -19576,8 +19910,8 @@
       "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 5,
+      "salidas": 1,
+      "invEsperado": 4,
       "invIniFin": null,
       "dif": null
     },
@@ -19603,7 +19937,7 @@
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 9,
+      "invEsperado": 8,
       "invIniFin": null,
       "dif": null
     },
@@ -19647,6 +19981,19 @@
       "dif": null
     },
     {
+      "producto": "SAV BLANC - 1750",
+      "fecha": "2026-12-17",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 5,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "STELAR - KOHLBERG",
       "fecha": "2026-12-17",
       "dia": "jue",
@@ -19656,6 +20003,71 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "ARANJUEZ / TANNAT \"ORIGEN\"",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 4,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "BENDITA PILS",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "CAMPOS DE SOLANA / \"ESTHER ORTIZ\"",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 1,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "CRUCE DEL ZORRO-PETIT VERDOT",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SAN MIGUEL SOLSTICIO",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 4,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 7,
       "invIniFin": null,
       "dif": null
     },
@@ -20490,7 +20902,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 62
+        "valor": 71
       }
     ],
     "Vtas Ext": [
@@ -20568,7 +20980,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 64
+        "valor": 82
       }
     ],
     "Salidas": [
@@ -20594,7 +21006,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 0
+        "valor": 9
       }
     ],
     "Compras": [
@@ -20626,13 +21038,13 @@
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasApertura": 1566,
-    "filasInventariosGs": 4722,
+    "filasApertura": 1573,
+    "filasInventariosGs": 4723,
     "filasCompras": 2667,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4884,
-    "filasMovInv": 302,
-    "filasDimProducto": 479,
+    "filasVentasIzi": 4935,
+    "filasMovInv": 308,
+    "filasDimProducto": 481,
     "warnings": []
   }
 }

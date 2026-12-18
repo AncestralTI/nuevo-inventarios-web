@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:10:41.437Z",
+  "generatedAt": "2026-12-18T20:29:42.242Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-18"
@@ -139,13 +139,13 @@
       "weekYear": "202651",
       "invMenos7": 2,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 1,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -293,13 +293,13 @@
       "weekYear": "202651",
       "invMenos7": 31,
       "compras": 12,
-      "vtas": 7,
+      "vtas": 8,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 8,
       "inv": null,
-      "cierre": 36,
+      "cierre": 35,
       "dif": null
     },
     {
@@ -307,13 +307,13 @@
       "weekYear": "202651",
       "invMenos7": 48,
       "compras": 0,
-      "vtas": 7,
+      "vtas": 9,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 41,
+      "cierre": 39,
       "dif": null
     },
     {
@@ -489,13 +489,13 @@
       "weekYear": "202651",
       "invMenos7": 12,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 4,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
+      "salidas": 1,
+      "vtasTot": 5,
       "inv": null,
-      "cierre": 12,
+      "cierre": 7,
       "dif": null
     },
     {
@@ -4452,6 +4452,19 @@
       "dif": null
     },
     {
+      "producto": "SAN MIGUEL SOLSTICIO",
+      "fecha": "2026-12-16",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 11,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "BENDITA HOPPY",
       "fecha": "2026-12-17",
       "dia": "jue",
@@ -4539,6 +4552,58 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 26,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "BENDITA PILS",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 35,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA SIN AZUCAR",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 39,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SAN MIGUEL SOLSTICIO",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 4,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 7,
       "invIniFin": null,
       "dif": null
     },
@@ -4944,7 +5009,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 42
+        "valor": 50
       }
     ],
     "Vtas Ext": [
@@ -5022,7 +5087,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 44
+        "valor": 53
       }
     ],
     "Salidas": [
@@ -5048,7 +5113,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 0
+        "valor": 1
       }
     ],
     "Compras": [
@@ -5080,13 +5145,13 @@
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasApertura": 1566,
-    "filasInventariosGs": 4722,
+    "filasApertura": 1573,
+    "filasInventariosGs": 4723,
     "filasCompras": 2667,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4884,
-    "filasMovInv": 302,
-    "filasDimProducto": 479,
+    "filasVentasIzi": 4935,
+    "filasMovInv": 308,
+    "filasDimProducto": 481,
     "warnings": []
   }
 }

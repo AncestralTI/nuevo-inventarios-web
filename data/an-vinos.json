@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T23:49:50.141Z",
+  "generatedAt": "2026-12-19T02:44:29.735Z",
   "rangoFechas": {
     "desde": "2026-10-12",
-    "hasta": "2026-12-18"
+    "hasta": "2026-12-19"
   },
   "categorias": [
     "CERVEZA",
@@ -372,13 +372,13 @@
       "weekYear": "202651",
       "invMenos7": 3,
       "compras": 3,
-      "vtas": 2,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 4,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -820,11 +820,11 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 3,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -890,11 +890,11 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -904,11 +904,11 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 3,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1030,11 +1030,11 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 2,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1296,13 +1296,13 @@
       "weekYear": "202651",
       "invMenos7": 10,
       "compras": 0,
-      "vtas": 4,
+      "vtas": 5,
       "vtasExt": 2,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 6,
+      "vtasTot": 7,
       "inv": null,
-      "cierre": 4,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -1394,13 +1394,13 @@
       "weekYear": "202651",
       "invMenos7": 1,
       "compras": 6,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 7,
+      "cierre": 6,
       "dif": null
     },
     {
@@ -1982,13 +1982,13 @@
       "weekYear": "202651",
       "invMenos7": 4,
       "compras": 5,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 8,
+      "cierre": 7,
       "dif": null
     },
     {
@@ -20011,11 +20011,11 @@
       "fecha": "2026-12-18",
       "dia": "vie",
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 4,
+      "invEsperado": 3,
       "invIniFin": null,
       "dif": null
     },
@@ -20046,6 +20046,58 @@
       "dif": null
     },
     {
+      "producto": "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COPA LOCURA 5.1.1. - MAGNUS",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COPA MARSELAN - ARSAL",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COPA TANNAT - CAÑON ESCONDIDO",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "CRUCE DEL ZORRO-PETIT VERDOT",
       "fecha": "2026-12-18",
       "dia": "vie",
@@ -20059,11 +20111,50 @@
       "dif": null
     },
     {
+      "producto": "HUARI",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "KOHLBERG - FLAMANT ROSE",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 6,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "SAN MIGUEL SOLSTICIO",
       "fecha": "2026-12-18",
       "dia": "vie",
       "compras": 0,
       "vtas": 4,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 7,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "TANNAT RAIZ - KOHLBERG",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
@@ -20902,7 +20993,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 71
+        "valor": 82
       }
     ],
     "Vtas Ext": [
@@ -20980,7 +21071,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 82
+        "valor": 93
       }
     ],
     "Salidas": [
@@ -21042,8 +21133,8 @@
     "filasInventariosGs": 4723,
     "filasCompras": 2667,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4935,
-    "filasMovInv": 310,
+    "filasVentasIzi": 5043,
+    "filasMovInv": 311,
     "filasDimProducto": 481,
     "warnings": []
   }

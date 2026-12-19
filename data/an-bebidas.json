@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T23:50:05.139Z",
+  "generatedAt": "2026-12-19T02:44:43.802Z",
   "rangoFechas": {
     "desde": "2026-10-12",
-    "hasta": "2026-12-18"
+    "hasta": "2026-12-19"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -293,13 +293,13 @@
       "weekYear": "202651",
       "invMenos7": 31,
       "compras": 12,
-      "vtas": 8,
+      "vtas": 10,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 8,
+      "vtasTot": 10,
       "inv": null,
-      "cierre": 35,
+      "cierre": 33,
       "dif": null
     },
     {
@@ -307,13 +307,13 @@
       "weekYear": "202651",
       "invMenos7": 48,
       "compras": 0,
-      "vtas": 9,
+      "vtas": 12,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 9,
+      "vtasTot": 12,
       "inv": null,
-      "cierre": 39,
+      "cierre": 36,
       "dif": null
     },
     {
@@ -321,13 +321,13 @@
       "weekYear": "202651",
       "invMenos7": 13,
       "compras": 12,
-      "vtas": 0,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 25,
+      "cierre": 23,
       "dif": null
     },
     {
@@ -363,13 +363,13 @@
       "weekYear": "202651",
       "invMenos7": 10,
       "compras": 0,
-      "vtas": 4,
+      "vtas": 5,
       "vtasExt": 2,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 6,
+      "vtasTot": 7,
       "inv": null,
-      "cierre": 4,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -4573,11 +4573,11 @@
       "fecha": "2026-12-18",
       "dia": "vie",
       "compras": 0,
-      "vtas": 1,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 35,
+      "invEsperado": 33,
       "invIniFin": null,
       "dif": null
     },
@@ -4586,11 +4586,37 @@
       "fecha": "2026-12-18",
       "dia": "vie",
       "compras": 0,
+      "vtas": 5,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 36,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "FANTA",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
       "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 39,
+      "invEsperado": 23,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "HUARI",
+      "fecha": "2026-12-18",
+      "dia": "vie",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
       "invIniFin": null,
       "dif": null
     },
@@ -5009,7 +5035,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 50
+        "valor": 58
       }
     ],
     "Vtas Ext": [
@@ -5087,7 +5113,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 53
+        "valor": 61
       }
     ],
     "Salidas": [
@@ -5149,8 +5175,8 @@
     "filasInventariosGs": 4723,
     "filasCompras": 2667,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4935,
-    "filasMovInv": 310,
+    "filasVentasIzi": 5043,
+    "filasMovInv": 311,
     "filasDimProducto": 481,
     "warnings": []
   }

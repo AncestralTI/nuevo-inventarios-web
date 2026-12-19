@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:38:14.921Z",
+  "generatedAt": "2026-12-19T18:47:18.684Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-19"
@@ -1030,11 +1030,11 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 3,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -20163,6 +20163,19 @@
       "dif": null
     },
     {
+      "producto": "COPA TANNAT - CAÑON ESCONDIDO",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "ALAYA - TELLUS",
       "fecha": "2026-12-08",
       "dia": "mar",
@@ -20993,7 +21006,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 86
+        "valor": 87
       }
     ],
     "Vtas Ext": [
@@ -21071,7 +21084,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 97
+        "valor": 98
       }
     ],
     "Salidas": [
@@ -21133,8 +21146,8 @@
     "filasInventariosGs": 4723,
     "filasCompras": 2667,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5086,
-    "filasMovInv": 313,
+    "filasVentasIzi": 5104,
+    "filasMovInv": 314,
     "filasDimProducto": 481,
     "warnings": []
   }

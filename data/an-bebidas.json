@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:47:31.261Z",
+  "generatedAt": "2026-12-19T21:44:47.028Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-19"
@@ -293,13 +293,13 @@
       "weekYear": "202651",
       "invMenos7": 31,
       "compras": 12,
-      "vtas": 11,
+      "vtas": 13,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 11,
+      "vtasTot": 13,
       "inv": null,
-      "cierre": 32,
+      "cierre": 30,
       "dif": null
     },
     {
@@ -307,13 +307,13 @@
       "weekYear": "202651",
       "invMenos7": 48,
       "compras": 0,
-      "vtas": 14,
+      "vtas": 17,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 14,
+      "vtasTot": 17,
       "inv": null,
-      "cierre": 34,
+      "cierre": 31,
       "dif": null
     },
     {
@@ -363,13 +363,13 @@
       "weekYear": "202651",
       "invMenos7": 10,
       "compras": 0,
-      "vtas": 5,
+      "vtas": 7,
       "vtasExt": 2,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 3,
+      "cierre": 1,
       "dif": null
     },
     {
@@ -433,13 +433,13 @@
       "weekYear": "202651",
       "invMenos7": 11,
       "compras": 24,
-      "vtas": 9,
+      "vtas": 10,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 9,
+      "vtasTot": 10,
       "inv": null,
-      "cierre": 26,
+      "cierre": 25,
       "dif": null
     },
     {
@@ -4634,6 +4634,58 @@
       "dif": null
     },
     {
+      "producto": "COCA COLA",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 30,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA SIN AZUCAR",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 31,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "HUARI",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 1,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "POTOSINA PILSNER",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 25,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "BENDITA HOPPY",
       "fecha": "2026-12-08",
       "dia": "mar",
@@ -5035,7 +5087,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 61
+        "valor": 69
       }
     ],
     "Vtas Ext": [
@@ -5113,7 +5165,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 64
+        "valor": 72
       }
     ],
     "Salidas": [
@@ -5175,8 +5227,8 @@
     "filasInventariosGs": 4723,
     "filasCompras": 2667,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5104,
-    "filasMovInv": 314,
+    "filasVentasIzi": 5163,
+    "filasMovInv": 318,
     "filasDimProducto": 481,
     "warnings": []
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:47:18.684Z",
+  "generatedAt": "2026-12-19T21:44:35.914Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-19"
@@ -1296,13 +1296,13 @@
       "weekYear": "202651",
       "invMenos7": 10,
       "compras": 0,
-      "vtas": 5,
+      "vtas": 7,
       "vtasExt": 2,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 3,
+      "cierre": 1,
       "dif": null
     },
     {
@@ -1758,13 +1758,13 @@
       "weekYear": "202651",
       "invMenos7": 11,
       "compras": 24,
-      "vtas": 9,
+      "vtas": 10,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 9,
+      "vtasTot": 10,
       "inv": null,
-      "cierre": 26,
+      "cierre": 25,
       "dif": null
     },
     {
@@ -20176,6 +20176,32 @@
       "dif": null
     },
     {
+      "producto": "HUARI",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 1,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "POTOSINA PILSNER",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 25,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "ALAYA - TELLUS",
       "fecha": "2026-12-08",
       "dia": "mar",
@@ -21006,7 +21032,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 87
+        "valor": 90
       }
     ],
     "Vtas Ext": [
@@ -21084,7 +21110,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 98
+        "valor": 101
       }
     ],
     "Salidas": [
@@ -21146,8 +21172,8 @@
     "filasInventariosGs": 4723,
     "filasCompras": 2667,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5104,
-    "filasMovInv": 314,
+    "filasVentasIzi": 5163,
+    "filasMovInv": 318,
     "filasDimProducto": 481,
     "warnings": []
   }

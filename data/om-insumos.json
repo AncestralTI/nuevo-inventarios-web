@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:45:00.237Z",
+  "generatedAt": "2026-12-19T08:40:07.487Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-19"
@@ -1202,8 +1202,8 @@
     "filasVentasIzi": 7266,
     "filasVentasPY": 12224,
     "filasExtras": 22155,
-    "filasMovInv": 320,
-    "filasVentasAncIzi": 5043,
+    "filasMovInv": 322,
+    "filasVentasAncIzi": 5086,
     "warnings": []
   }
 }

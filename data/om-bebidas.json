@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:38:24.545Z",
+  "generatedAt": "2026-12-20T22:47:53.567Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-20"
@@ -164,9 +164,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 4,
+      "vtasAnc": 5,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -179,9 +179,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 9,
+      "vtasAnc": 10,
       "salidas": 0,
-      "vtasTot": 9,
+      "vtasTot": 10,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -374,11 +374,11 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 20,
+      "vtasAnc": 21,
       "salidas": 0,
-      "vtasTot": 20,
+      "vtasTot": 21,
       "inv": null,
-      "cierre": 118,
+      "cierre": 117,
       "dif": null
     },
     {
@@ -404,9 +404,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 24,
+      "vtasAnc": 26,
       "salidas": 0,
-      "vtasTot": 24,
+      "vtasTot": 26,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -464,11 +464,11 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 2,
+      "vtasAnc": 3,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 89,
+      "cierre": 88,
       "dif": null
     },
     {
@@ -491,14 +491,14 @@
       "weekYear": "202651",
       "invMenos7": 5,
       "compras": 36,
-      "vtasIzi": 7,
+      "vtasIzi": 8,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 8,
       "inv": null,
-      "cierre": 34,
+      "cierre": 33,
       "dif": null
     },
     {
@@ -599,9 +599,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 0,
+      "vtasAnc": 1,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -704,9 +704,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 13,
+      "vtasAnc": 18,
       "salidas": 0,
-      "vtasTot": 13,
+      "vtasTot": 18,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -734,9 +734,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 4,
+      "vtasAnc": 6,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 6,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -745,15 +745,15 @@
       "producto": "Refresco Artesanal",
       "weekYear": "202651",
       "invMenos7": null,
-      "compras": 68,
-      "vtasIzi": 66,
+      "compras": 102,
+      "vtasIzi": 68,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 66,
+      "vtasTot": 68,
       "inv": null,
-      "cierre": 2,
+      "cierre": 34,
       "dif": null
     },
     {
@@ -764,9 +764,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 1,
+      "vtasAnc": 3,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 3,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -824,11 +824,11 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 1,
+      "vtasAnc": 3,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 38,
+      "cierre": 36,
       "dif": null
     },
     {
@@ -8907,6 +8907,20 @@
       "dif": null
     },
     {
+      "producto": "BENDITA HOPPY",
+      "fecha": "2026-12-20",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 1,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "BENDITA IPA",
       "fecha": "2026-12-20",
       "dia": "dom",
@@ -8914,7 +8928,7 @@
       "vtas": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 2,
+      "vtasAnc": 3,
       "salidas": 0,
       "invEsperado": 0,
       "invIniFin": null,
@@ -8942,9 +8956,9 @@
       "vtas": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 2,
+      "vtasAnc": 3,
       "salidas": 0,
-      "invEsperado": 118,
+      "invEsperado": 117,
       "invIniFin": null,
       "dif": null
     },
@@ -8956,7 +8970,7 @@
       "vtas": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 2,
+      "vtasAnc": 4,
       "salidas": 0,
       "invEsperado": 0,
       "invIniFin": null,
@@ -8991,16 +9005,44 @@
       "dif": null
     },
     {
+      "producto": "FANTA",
+      "fecha": "2026-12-20",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 1,
+      "salidas": 0,
+      "invEsperado": 88,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "Fanta Papaya",
       "fecha": "2026-12-20",
       "dia": "dom",
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 34,
+      "invEsperado": 33,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "MADERA \"LA KALOR\" GOSE",
+      "fecha": "2026-12-20",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 1,
+      "salidas": 0,
+      "invEsperado": 0,
       "invIniFin": null,
       "dif": null
     },
@@ -9026,7 +9068,7 @@
       "vtas": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 1,
+      "vtasAnc": 6,
       "salidas": 0,
       "invEsperado": 0,
       "invIniFin": null,
@@ -9040,7 +9082,7 @@
       "vtas": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 1,
+      "vtasAnc": 3,
       "salidas": 0,
       "invEsperado": 0,
       "invIniFin": null,
@@ -9050,13 +9092,27 @@
       "producto": "Refresco Artesanal",
       "fecha": "2026-12-20",
       "dia": "dom",
-      "compras": 0,
-      "vtas": 2,
+      "compras": 34,
+      "vtas": 4,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 2,
+      "invEsperado": 34,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SAN MIGUEL MATILDA PALE ALE",
+      "fecha": "2026-12-20",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 2,
+      "salidas": 0,
+      "invEsperado": 0,
       "invIniFin": null,
       "dif": null
     },
@@ -9071,6 +9127,20 @@
       "vtasAnc": 0,
       "salidas": 0,
       "invEsperado": 10,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SPRITE",
+      "fecha": "2026-12-20",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 2,
+      "salidas": 0,
+      "invEsperado": 36,
       "invIniFin": null,
       "dif": null
     },
@@ -10653,7 +10723,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 343.5
+        "valor": 346.5
       }
     ],
     "Vtas Ext.": [
@@ -10731,7 +10801,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 442.5
+        "valor": 463.5
       }
     ],
     "Compras": [
@@ -10757,7 +10827,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 398
+        "valor": 432
       }
     ]
   },
@@ -10765,13 +10835,13 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 483,
     "filasInventariosOmuh": 574,
-    "filasCompras": 1728,
+    "filasCompras": 1729,
     "filasSalidas": 142,
-    "filasVentasIzi": 7504,
+    "filasVentasIzi": 7516,
     "filasVentasPY": 12248,
     "filasExtras": 22319,
     "filasMovInv": 340,
-    "filasVentasAncIzi": 5236,
+    "filasVentasAncIzi": 5298,
     "warnings": []
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:05:09.475Z",
+  "generatedAt": "2026-12-20T04:47:48.100Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-20"
@@ -52,6 +52,7 @@
     "COPA CAB. FRANC - CRUCE DEL ZORRO",
     "COPA CAB. FRANC ROSE - CASA SOLUM",
     "COPA CAB. ZINFANDDEL - ALMA OCULTA",
+    "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
     "COPA DE CEPA DE ORO - VISCHOQUEÑA",
     "COPA FINCA ORANGE MOSCATEL 2025 - CAÑON ESCONDIDO",
     "COPA GRAN RESERVA  CARMENERE - CASA SOLUM",
@@ -72,6 +73,7 @@
     "COPA TANNAT MEMENTO MORI - TELLUS WINE",
     "COPA TRIVARIETAL TINTO - MAGNUS",
     "COPA VISCHOQUEÑA - YOKICH",
+    "CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN 2025 - CAÑON ESCONDIDO",
     "CORTE GRAN RESERVA - CASA SOLUM",
     "COTES DU RHONE- CAIRANE",
     "CREATION - GROSSET",
@@ -372,13 +374,13 @@
       "weekYear": "202651",
       "invMenos7": 3,
       "compras": 3,
-      "vtas": 3,
+      "vtas": 4,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 4,
       "inv": null,
-      "cierre": 3,
+      "cierre": 2,
       "dif": null
     },
     {
@@ -624,13 +626,13 @@
       "weekYear": "202651",
       "invMenos7": 16,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "vtasTot": 2,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 14,
+      "cierre": 13,
       "dif": null
     },
     {
@@ -802,6 +804,20 @@
       "dif": null
     },
     {
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "weekYear": "202651",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 1,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA DE CEPA DE ORO - VISCHOQUEÑA",
       "weekYear": "202651",
       "invMenos7": null,
@@ -904,11 +920,11 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 5,
+      "vtas": 6,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 5,
+      "vtasTot": 6,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -974,11 +990,11 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 3,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -988,11 +1004,11 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 4,
+      "vtas": 5,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1069,6 +1085,20 @@
     },
     {
       "producto": "COPA VISCHOQUEÑA - YOKICH",
+      "weekYear": "202651",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN 2025 - CAÑON ESCONDIDO",
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 0,
@@ -1758,13 +1788,13 @@
       "weekYear": "202651",
       "invMenos7": 11,
       "compras": 24,
-      "vtas": 10,
+      "vtas": 12,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 12,
       "inv": null,
-      "cierre": 25,
+      "cierre": 23,
       "dif": null
     },
     {
@@ -1786,13 +1816,13 @@
       "weekYear": "202651",
       "invMenos7": 15,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 13,
+      "cierre": 12,
       "dif": null
     },
     {
@@ -1800,13 +1830,13 @@
       "weekYear": "202651",
       "invMenos7": 10,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 10,
+      "cierre": 9,
       "dif": null
     },
     {
@@ -2720,6 +2750,20 @@
       "dif": null
     },
     {
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA DE CEPA DE ORO - VISCHOQUEÑA",
       "weekYear": "202650",
       "invMenos7": null,
@@ -2987,6 +3031,20 @@
     },
     {
       "producto": "COPA VISCHOQUEÑA - YOKICH",
+      "weekYear": "202650",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN 2025 - CAÑON ESCONDIDO",
       "weekYear": "202650",
       "invMenos7": null,
       "compras": 0,
@@ -4638,6 +4696,20 @@
       "dif": null
     },
     {
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "weekYear": "202649",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA DE CEPA DE ORO - VISCHOQUEÑA",
       "weekYear": "202649",
       "invMenos7": null,
@@ -4905,6 +4977,20 @@
     },
     {
       "producto": "COPA VISCHOQUEÑA - YOKICH",
+      "weekYear": "202649",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN 2025 - CAÑON ESCONDIDO",
       "weekYear": "202649",
       "invMenos7": null,
       "compras": 0,
@@ -6556,6 +6642,20 @@
       "dif": null
     },
     {
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "weekYear": "202648",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA DE CEPA DE ORO - VISCHOQUEÑA",
       "weekYear": "202648",
       "invMenos7": null,
@@ -6823,6 +6923,20 @@
     },
     {
       "producto": "COPA VISCHOQUEÑA - YOKICH",
+      "weekYear": "202648",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN 2025 - CAÑON ESCONDIDO",
       "weekYear": "202648",
       "invMenos7": null,
       "compras": 0,
@@ -8474,6 +8588,20 @@
       "dif": null
     },
     {
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "weekYear": "202647",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA DE CEPA DE ORO - VISCHOQUEÑA",
       "weekYear": "202647",
       "invMenos7": null,
@@ -8741,6 +8869,20 @@
     },
     {
       "producto": "COPA VISCHOQUEÑA - YOKICH",
+      "weekYear": "202647",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN 2025 - CAÑON ESCONDIDO",
       "weekYear": "202647",
       "invMenos7": null,
       "compras": 0,
@@ -10392,6 +10534,20 @@
       "dif": null
     },
     {
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "weekYear": "202646",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA DE CEPA DE ORO - VISCHOQUEÑA",
       "weekYear": "202646",
       "invMenos7": null,
@@ -10659,6 +10815,20 @@
     },
     {
       "producto": "COPA VISCHOQUEÑA - YOKICH",
+      "weekYear": "202646",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN 2025 - CAÑON ESCONDIDO",
       "weekYear": "202646",
       "invMenos7": null,
       "compras": 0,
@@ -12310,6 +12480,20 @@
       "dif": null
     },
     {
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "weekYear": "202645",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA DE CEPA DE ORO - VISCHOQUEÑA",
       "weekYear": "202645",
       "invMenos7": null,
@@ -12577,6 +12761,20 @@
     },
     {
       "producto": "COPA VISCHOQUEÑA - YOKICH",
+      "weekYear": "202645",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN 2025 - CAÑON ESCONDIDO",
       "weekYear": "202645",
       "invMenos7": null,
       "compras": 0,
@@ -14228,6 +14426,20 @@
       "dif": null
     },
     {
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "weekYear": "202644",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA DE CEPA DE ORO - VISCHOQUEÑA",
       "weekYear": "202644",
       "invMenos7": null,
@@ -14495,6 +14707,20 @@
     },
     {
       "producto": "COPA VISCHOQUEÑA - YOKICH",
+      "weekYear": "202644",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN 2025 - CAÑON ESCONDIDO",
       "weekYear": "202644",
       "invMenos7": null,
       "compras": 0,
@@ -16146,6 +16372,20 @@
       "dif": null
     },
     {
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "weekYear": "202643",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA DE CEPA DE ORO - VISCHOQUEÑA",
       "weekYear": "202643",
       "invMenos7": null,
@@ -16413,6 +16653,20 @@
     },
     {
       "producto": "COPA VISCHOQUEÑA - YOKICH",
+      "weekYear": "202643",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN 2025 - CAÑON ESCONDIDO",
       "weekYear": "202643",
       "invMenos7": null,
       "compras": 0,
@@ -18064,6 +18318,20 @@
       "dif": null
     },
     {
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "weekYear": "202642",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
       "producto": "COPA DE CEPA DE ORO - VISCHOQUEÑA",
       "weekYear": "202642",
       "invMenos7": null,
@@ -18331,6 +18599,20 @@
     },
     {
       "producto": "COPA VISCHOQUEÑA - YOKICH",
+      "weekYear": "202642",
+      "invMenos7": null,
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "producto": "CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN 2025 - CAÑON ESCONDIDO",
       "weekYear": "202642",
       "invMenos7": null,
       "compras": 0,
@@ -20163,6 +20445,84 @@
       "dif": null
     },
     {
+      "producto": "ARANJUEZ / TANNAT \"ORIGEN\"",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 2,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "CAÑON ESCONDIDO - TANNAT",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 13,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COPA MARSELAN - ARSAL",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COPA SUMMUN CABERNET 2026 - BARBACANA",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COPA SUMMUN MALBEC 2026 - BARBACANA",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "COPA TANNAT - CAÑON ESCONDIDO",
       "fecha": "2026-12-19",
       "dia": "sáb",
@@ -20206,11 +20566,37 @@
       "fecha": "2026-12-19",
       "dia": "sáb",
       "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 23,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "REBELION OBSESSION IPA",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 25,
+      "invEsperado": 12,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SAN MIGUEL MATILDA PALE ALE",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 9,
       "invIniFin": null,
       "dif": null
     },
@@ -21045,7 +21431,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 91
+        "valor": 103
       }
     ],
     "Vtas Ext": [
@@ -21123,7 +21509,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 102
+        "valor": 114
       }
     ],
     "Salidas": [
@@ -21185,9 +21571,9 @@
     "filasInventariosGs": 4723,
     "filasCompras": 2667,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5061,
-    "filasMovInv": 308,
-    "filasDimProducto": 481,
+    "filasVentasIzi": 5142,
+    "filasMovInv": 317,
+    "filasDimProducto": 483,
     "warnings": []
   }
 }

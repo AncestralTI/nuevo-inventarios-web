@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:05:23.093Z",
+  "generatedAt": "2026-12-20T04:48:10.052Z",
   "rangoFechas": {
     "desde": "2026-10-12",
     "hasta": "2026-12-20"
@@ -293,13 +293,13 @@
       "weekYear": "202651",
       "invMenos7": 31,
       "compras": 12,
-      "vtas": 17,
+      "vtas": 18,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 17,
+      "vtasTot": 18,
       "inv": null,
-      "cierre": 26,
+      "cierre": 25,
       "dif": null
     },
     {
@@ -307,13 +307,13 @@
       "weekYear": "202651",
       "invMenos7": 48,
       "compras": 0,
-      "vtas": 19,
+      "vtas": 22,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 19,
+      "vtasTot": 22,
       "inv": null,
-      "cierre": 29,
+      "cierre": 26,
       "dif": null
     },
     {
@@ -433,13 +433,13 @@
       "weekYear": "202651",
       "invMenos7": 11,
       "compras": 24,
-      "vtas": 10,
+      "vtas": 12,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 12,
       "inv": null,
-      "cierre": 25,
+      "cierre": 23,
       "dif": null
     },
     {
@@ -461,13 +461,13 @@
       "weekYear": "202651",
       "invMenos7": 15,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 13,
+      "cierre": 12,
       "dif": null
     },
     {
@@ -475,13 +475,13 @@
       "weekYear": "202651",
       "invMenos7": 10,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 10,
+      "cierre": 9,
       "dif": null
     },
     {
@@ -4638,11 +4638,11 @@
       "fecha": "2026-12-19",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 6,
+      "vtas": 7,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 26,
+      "invEsperado": 25,
       "invIniFin": null,
       "dif": null
     },
@@ -4651,11 +4651,11 @@
       "fecha": "2026-12-19",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 5,
+      "vtas": 8,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 29,
+      "invEsperado": 26,
       "invIniFin": null,
       "dif": null
     },
@@ -4677,11 +4677,37 @@
       "fecha": "2026-12-19",
       "dia": "sáb",
       "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 23,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "REBELION OBSESSION IPA",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 25,
+      "invEsperado": 12,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SAN MIGUEL MATILDA PALE ALE",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 9,
       "invIniFin": null,
       "dif": null
     },
@@ -5087,7 +5113,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 75
+        "valor": 83
       }
     ],
     "Vtas Ext": [
@@ -5165,7 +5191,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 78
+        "valor": 86
       }
     ],
     "Salidas": [
@@ -5227,9 +5253,9 @@
     "filasInventariosGs": 4723,
     "filasCompras": 2667,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5061,
-    "filasMovInv": 308,
-    "filasDimProducto": 481,
+    "filasVentasIzi": 5142,
+    "filasMovInv": 317,
+    "filasDimProducto": 483,
     "warnings": []
   }
 }

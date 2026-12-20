@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T21:44:35.914Z",
+  "generatedAt": "2026-12-20T00:05:09.475Z",
   "rangoFechas": {
     "desde": "2026-10-12",
-    "hasta": "2026-12-19"
+    "hasta": "2026-12-20"
   },
   "categorias": [
     "CERVEZA",
@@ -1338,13 +1338,13 @@
       "weekYear": "202651",
       "invMenos7": 1,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 1,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -15618,13 +15618,13 @@
       "weekYear": "202643",
       "invMenos7": 3,
       "compras": 0,
-      "vtas": 3,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 2,
       "inv": 0,
-      "cierre": 0,
+      "cierre": 1,
       "dif": null
     },
     {
@@ -15688,14 +15688,14 @@
       "weekYear": "202643",
       "invMenos7": 3,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 0,
       "inv": 1,
-      "cierre": 1,
-      "dif": 0
+      "cierre": 3,
+      "dif": -2
     },
     {
       "producto": "ARANJUEZ - JUAN CRUZ",
@@ -15716,14 +15716,14 @@
       "weekYear": "202643",
       "invMenos7": 9,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": 7,
-      "cierre": 7,
-      "dif": 0
+      "cierre": 8,
+      "dif": -1
     },
     {
       "producto": "BARBACANA - SYRAH",
@@ -15968,14 +15968,14 @@
       "weekYear": "202643",
       "invMenos7": 4,
       "compras": 0,
-      "vtas": 3,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 2,
       "inv": 1,
-      "cierre": 1,
-      "dif": 0
+      "cierre": 2,
+      "dif": -1
     },
     {
       "producto": "CEPA DE ORO - MISIONERA",
@@ -16234,11 +16234,11 @@
       "weekYear": "202643",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 5,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 5,
+      "vtasTot": 3,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -16374,11 +16374,11 @@
       "weekYear": "202643",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 3,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 0,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -16612,14 +16612,14 @@
       "weekYear": "202643",
       "invMenos7": 8,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "vtasTot": 3,
+      "vtasTot": 1,
       "inv": 5,
-      "cierre": 5,
-      "dif": 0
+      "cierre": 7,
+      "dif": -2
     },
     {
       "producto": "HOPPY BARRIL",
@@ -16640,14 +16640,14 @@
       "weekYear": "202643",
       "invMenos7": 30,
       "compras": 0,
-      "vtas": 18,
+      "vtas": 16,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 18,
+      "vtasTot": 16,
       "inv": 12,
-      "cierre": 12,
-      "dif": 0
+      "cierre": 14,
+      "dif": -2
     },
     {
       "producto": "IMPOREÑA - CEPA DE ORO",
@@ -16724,28 +16724,28 @@
       "weekYear": "202643",
       "invMenos7": 7,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 6,
-      "cierre": 6,
-      "dif": 0
+      "cierre": 7,
+      "dif": -1
     },
     {
       "producto": "KOHLBERG - FLAMANT ROSE",
       "weekYear": "202643",
       "invMenos7": 5,
       "compras": 0,
-      "vtas": 5,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 2,
-      "vtasTot": 7,
+      "vtasTot": 3,
       "inv": 2,
-      "cierre": 0,
-      "dif": 2
+      "cierre": 2,
+      "dif": 0
     },
     {
       "producto": "KOHLBERG - ICONO",
@@ -16836,42 +16836,42 @@
       "weekYear": "202643",
       "invMenos7": 18,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 17,
-      "cierre": 17,
-      "dif": 0
+      "cierre": 18,
+      "dif": -1
     },
     {
       "producto": "MADERA DOMINGA",
       "weekYear": "202643",
       "invMenos7": 23,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "vtasTot": 3,
+      "vtasTot": 1,
       "inv": 20,
-      "cierre": 20,
-      "dif": 0
+      "cierre": 22,
+      "dif": -2
     },
     {
       "producto": "MAGNUS - MERLOT",
       "weekYear": "202643",
       "invMenos7": 1,
       "compras": 6,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 6,
-      "cierre": 6,
-      "dif": 0
+      "cierre": 7,
+      "dif": -1
     },
     {
       "producto": "MAGNUS SANGIOVESE",
@@ -16892,14 +16892,14 @@
       "weekYear": "202643",
       "invMenos7": 7,
       "compras": 0,
-      "vtas": 5,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "vtasTot": 6,
+      "vtasTot": 4,
       "inv": 1,
-      "cierre": 1,
-      "dif": 0
+      "cierre": 3,
+      "dif": -2
     },
     {
       "producto": "MARSELAN - ARSAL",
@@ -17032,14 +17032,14 @@
       "weekYear": "202643",
       "invMenos7": 10,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 2,
-      "vtasTot": 3,
+      "vtasTot": 2,
       "inv": 7,
-      "cierre": 7,
-      "dif": 0
+      "cierre": 8,
+      "dif": -1
     },
     {
       "producto": "PEDRO XIMENEZ - LANDSÚA",
@@ -17130,14 +17130,14 @@
       "weekYear": "202643",
       "invMenos7": 8,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 7,
-      "cierre": 7,
-      "dif": 0
+      "cierre": 8,
+      "dif": -1
     },
     {
       "producto": "SAN MIGUEL MATILDA PALE ALE",
@@ -17368,14 +17368,14 @@
       "weekYear": "202643",
       "invMenos7": 1,
       "compras": 6,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 6,
-      "cierre": 6,
-      "dif": 0
+      "cierre": 7,
+      "dif": -1
     },
     {
       "producto": "UNICO - CAMPOS DE SOLANA",
@@ -20189,6 +20189,19 @@
       "dif": null
     },
     {
+      "producto": "IMPREDECIBLE - TERRA ANCESTRAL",
+      "fecha": "2026-12-19",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "POTOSINA PILSNER",
       "fecha": "2026-12-19",
       "dia": "sáb",
@@ -21032,7 +21045,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 90
+        "valor": 91
       }
     ],
     "Vtas Ext": [
@@ -21110,7 +21123,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 101
+        "valor": 102
       }
     ],
     "Salidas": [
@@ -21172,8 +21185,8 @@
     "filasInventariosGs": 4723,
     "filasCompras": 2667,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5163,
-    "filasMovInv": 318,
+    "filasVentasIzi": 5061,
+    "filasMovInv": 308,
     "filasDimProducto": 481,
     "warnings": []
   }

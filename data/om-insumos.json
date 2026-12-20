@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T21:45:06.133Z",
+  "generatedAt": "2026-12-20T00:05:53.094Z",
   "rangoFechas": {
     "desde": "2026-10-12",
-    "hasta": "2026-12-19"
+    "hasta": "2026-12-20"
   },
   "insumos": [
     "Carne Molida 130g",
@@ -79,16 +79,16 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 727.5,
-      "vtasIzi": 388,
+      "vtasIzi": 420,
       "vtasAnc": 2,
       "vtasPY": 44,
       "vtasExt": 7,
       "vtasVegg": -4,
       "cortesias": 0,
       "salidas": 1,
-      "vtasTot": 438,
+      "vtasTot": 470,
       "inv": null,
-      "cierre": 289.5,
+      "cierre": 257.5,
       "dif": null
     },
     {
@@ -113,16 +113,16 @@
       "weekYear": "202651",
       "invMenos7": null,
       "compras": 17,
-      "vtasIzi": 15,
+      "vtasIzi": 18,
       "vtasAnc": 0,
       "vtasPY": 0,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 15,
+      "vtasTot": 18,
       "inv": null,
-      "cierre": 2,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -487,16 +487,16 @@
       "weekYear": "202643",
       "invMenos7": null,
       "compras": 594,
-      "vtasIzi": 393.5,
+      "vtasIzi": 369.5,
       "vtasAnc": 0,
       "vtasPY": 40,
       "vtasExt": 22,
       "vtasVegg": -5,
       "cortesias": 0,
       "salidas": -1,
-      "vtasTot": 449.5,
+      "vtasTot": 425.5,
       "inv": null,
-      "cierre": 144.5,
+      "cierre": 168.5,
       "dif": null
     },
     {
@@ -504,16 +504,16 @@
       "weekYear": "202643",
       "invMenos7": null,
       "compras": 76,
-      "vtasIzi": 45,
+      "vtasIzi": 41,
       "vtasAnc": 0,
       "vtasPY": 10,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 55,
+      "vtasTot": 51,
       "inv": null,
-      "cierre": 21,
+      "cierre": 25,
       "dif": null
     },
     {
@@ -521,16 +521,16 @@
       "weekYear": "202643",
       "invMenos7": null,
       "compras": 16,
-      "vtasIzi": 15,
+      "vtasIzi": 12,
       "vtasAnc": 0,
       "vtasPY": 0,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 15,
+      "vtasTot": 12,
       "inv": null,
-      "cierre": 1,
+      "cierre": 4,
       "dif": null
     },
     {
@@ -756,9 +756,9 @@
       "fecha": "2026-12-19",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 54,
+      "vtas": 86,
       "salidas": 0,
-      "invEsperado": 338.5,
+      "invEsperado": 306.5,
       "invFin": null,
       "dif": null
     },
@@ -778,9 +778,9 @@
       "fecha": "2026-12-19",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 2,
+      "vtas": 5,
       "salidas": 0,
-      "invEsperado": 2,
+      "invEsperado": 0,
       "invFin": null,
       "dif": null
     },
@@ -1040,7 +1040,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 461
+        "valor": 496
       }
     ],
     "Vtas Anc": [
@@ -1196,7 +1196,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 519
+        "valor": 554
       }
     ],
     "Compras": [
@@ -1231,12 +1231,12 @@
     "filasDimProducto": 481,
     "filasInventariosUnitarios": 0,
     "filasCompras": 1728,
-    "filasSalidas": 141,
-    "filasVentasIzi": 7351,
+    "filasSalidas": 142,
+    "filasVentasIzi": 7348,
     "filasVentasPY": 12224,
     "filasExtras": 22155,
-    "filasMovInv": 327,
-    "filasVentasAncIzi": 5163,
+    "filasMovInv": 320,
+    "filasVentasAncIzi": 5061,
     "warnings": []
   }
 }

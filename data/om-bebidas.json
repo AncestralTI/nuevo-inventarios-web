@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:50:50.071Z",
+  "generatedAt": "2026-12-21T17:17:49.393Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-21"
@@ -1270,7 +1270,7 @@
       "producto": "Guaraná Antártica",
       "weekYear": "202651",
       "invMenos7": 145,
-      "compras": 0,
+      "compras": 72,
       "vtasIzi": 16,
       "vtasExt": 0,
       "vtasPY": 0,
@@ -1278,8 +1278,8 @@
       "salidas": 0,
       "vtasTot": 16,
       "inv": 131,
-      "cierre": 129,
-      "dif": 2
+      "cierre": 201,
+      "dif": -70
     },
     {
       "producto": "HOPPY BARRIL",
@@ -8770,13 +8770,13 @@
       "producto": "Guaraná Antártica",
       "fecha": "2026-12-19",
       "dia": "sáb",
-      "compras": 0,
+      "compras": 72,
       "vtas": 5,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 130,
+      "invEsperado": 202,
       "invIniFin": null,
       "dif": null
     },
@@ -9056,9 +9056,9 @@
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 129,
+      "invEsperado": 201,
       "invIniFin": 131,
-      "dif": 2
+      "dif": -70
     },
     {
       "producto": "MADERA \"LA KALOR\" GOSE",
@@ -9311,7 +9311,7 @@
       },
       {
         "weekYear": "202651",
-        "valor": 432
+        "valor": 504
       },
       {
         "weekYear": "202652",
@@ -9323,7 +9323,7 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 483,
     "filasInventariosOmuh": 590,
-    "filasCompras": 1729,
+    "filasCompras": 1730,
     "filasSalidas": 142,
     "filasVentasIzi": 7512,
     "filasVentasPY": 12271,

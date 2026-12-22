@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T23:38:51.849Z",
+  "generatedAt": "2026-12-22T04:11:29.386Z",
   "rangoFechas": {
     "desde": "2026-10-19",
-    "hasta": "2026-12-21"
+    "hasta": "2026-12-22"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -7019,9 +7019,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 14,
+      "vtasAnc": 9,
       "salidas": 0,
-      "vtasTot": 14,
+      "vtasTot": 9,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -7031,15 +7031,15 @@
       "weekYear": "202643",
       "invMenos7": 36,
       "compras": 90,
-      "vtasIzi": 5,
+      "vtasIzi": 4,
       "vtasExt": 45,
       "vtasPY": 6,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 56,
+      "vtasTot": 55,
       "inv": 68,
-      "cierre": 70,
-      "dif": -2
+      "cierre": 71,
+      "dif": -3
     },
     {
       "producto": "Curandero",
@@ -7361,12 +7361,12 @@
       "weekYear": "202643",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 17,
+      "vtasIzi": 16,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 17,
+      "vtasTot": 16,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -7394,9 +7394,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 2,
+      "vtasAnc": 1,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -7439,12 +7439,12 @@
       "vtasIzi": 0,
       "vtasExt": 16,
       "vtasPY": 0,
-      "vtasAnc": 2,
+      "vtasAnc": 1,
       "salidas": 0,
-      "vtasTot": 18,
+      "vtasTot": 17,
       "inv": 39,
-      "cierre": 1,
-      "dif": 38
+      "cierre": 2,
+      "dif": 37
     },
     {
       "producto": "Sprite Zero",
@@ -9339,11 +9339,11 @@
     "filasInventariosOmuh": 590,
     "filasCompras": 1732,
     "filasSalidas": 142,
-    "filasVentasIzi": 7512,
+    "filasVentasIzi": 7458,
     "filasVentasPY": 12271,
     "filasExtras": 22445,
-    "filasMovInv": 332,
-    "filasVentasAncIzi": 5200,
+    "filasMovInv": 319,
+    "filasVentasAncIzi": 5126,
     "warnings": []
   }
 }

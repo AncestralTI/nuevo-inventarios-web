@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:41:38.739Z",
+  "generatedAt": "2026-12-22T18:19:43.447Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-22"
@@ -356,12 +356,12 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 0,
+      "vtasIzi": 1,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -746,12 +746,12 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 0,
+      "vtasIzi": 2,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 2,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -7493,6 +7493,34 @@
       "dif": -72
     },
     {
+      "producto": "Coca Cola",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Refresco Artesanal",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "Agua",
       "fecha": "2026-12-14",
       "dia": "lun",
@@ -9225,7 +9253,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 0
+        "valor": 3
       }
     ],
     "Vtas Ext.": [
@@ -9303,7 +9331,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 0
+        "valor": 3
       }
     ],
     "Compras": [
@@ -9337,12 +9365,12 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 483,
     "filasInventariosOmuh": 590,
-    "filasCompras": 1732,
+    "filasCompras": 1735,
     "filasSalidas": 142,
-    "filasVentasIzi": 7458,
+    "filasVentasIzi": 7471,
     "filasVentasPY": 12271,
     "filasExtras": 22445,
-    "filasMovInv": 319,
+    "filasMovInv": 320,
     "filasVentasAncIzi": 5126,
     "warnings": []
   }

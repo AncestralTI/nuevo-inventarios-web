@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:19:05.686Z",
+  "generatedAt": "2026-12-22T23:18:22.036Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-22"
@@ -110,42 +110,42 @@
       "producto": "BENDITA HOPPY",
       "weekYear": "202652",
       "invMenos7": 10,
-      "compras": 0,
+      "compras": 12,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 10,
+      "cierre": 22,
       "dif": null
     },
     {
       "producto": "BENDITA IPA",
       "weekYear": "202652",
       "invMenos7": 4,
-      "compras": 0,
+      "compras": 12,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 4,
+      "cierre": 16,
       "dif": null
     },
     {
       "producto": "BENDITA PILS",
       "weekYear": "202652",
       "invMenos7": 0,
-      "compras": 0,
+      "compras": 12,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 12,
       "dif": null
     },
     {
@@ -292,28 +292,28 @@
       "producto": "COCA COLA",
       "weekYear": "202652",
       "invMenos7": 0,
-      "compras": 0,
+      "compras": 36,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 36,
       "dif": null
     },
     {
       "producto": "COCA COLA SIN AZUCAR",
       "weekYear": "202652",
       "invMenos7": 18,
-      "compras": 0,
+      "compras": 36,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 18,
+      "cierre": 54,
       "dif": null
     },
     {
@@ -362,14 +362,14 @@
       "producto": "HUARI",
       "weekYear": "202652",
       "invMenos7": 0,
-      "compras": 0,
+      "compras": 48,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 48,
       "dif": null
     },
     {
@@ -4309,6 +4309,84 @@
   ],
   "detalleDiario": [
     {
+      "producto": "BENDITA HOPPY",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 12,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 22,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "BENDITA IPA",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 12,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 16,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "BENDITA PILS",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 12,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 12,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 36,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 36,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA SIN AZUCAR",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 36,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 54,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "HUARI",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 48,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 48,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "COCA COLA",
       "fecha": "2026-12-15",
       "dia": "mar",
@@ -5022,7 +5100,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 0
+        "valor": 156
       }
     ]
   },
@@ -5030,10 +5108,10 @@
     "ventasIziDisponibles": true,
     "filasApertura": 1584,
     "filasInventariosGs": 4819,
-    "filasCompras": 2683,
+    "filasCompras": 2693,
     "filasMatrizChuleton": 1,
     "filasVentasIzi": 5126,
-    "filasMovInv": 305,
+    "filasMovInv": 306,
     "filasDimProducto": 483,
     "warnings": []
   }

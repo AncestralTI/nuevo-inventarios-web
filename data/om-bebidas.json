@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:37:25.496Z",
+  "generatedAt": "2026-12-23T17:32:49.695Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-23"
@@ -131,14 +131,14 @@
       "weekYear": "202652",
       "invMenos7": 50,
       "compras": 18,
-      "vtasIzi": 4,
+      "vtasIzi": 5,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 5,
       "inv": null,
-      "cierre": 64,
+      "cierre": 63,
       "dif": null
     },
     {
@@ -356,14 +356,14 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 96,
-      "vtasIzi": 13,
+      "vtasIzi": 14,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 13,
+      "vtasTot": 14,
       "inv": null,
-      "cierre": 83,
+      "cierre": 82,
       "dif": null
     },
     {
@@ -746,12 +746,12 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 28,
+      "vtasIzi": 30,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 28,
+      "vtasTot": 30,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -7732,6 +7732,48 @@
     },
     {
       "producto": "Agua",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 63,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Coca Cola",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 82,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Refresco Artesanal",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Agua",
       "fecha": "2026-12-14",
       "dia": "lun",
       "compras": 0,
@@ -9463,7 +9505,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 92.75
+        "valor": 96.75
       }
     ],
     "Vtas Ext.": [
@@ -9541,7 +9583,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 151.75
+        "valor": 155.75
       }
     ],
     "Compras": [
@@ -9577,10 +9619,10 @@
     "filasInventariosOmuh": 590,
     "filasCompras": 1745,
     "filasSalidas": 144,
-    "filasVentasIzi": 7450,
+    "filasVentasIzi": 7466,
     "filasVentasPY": 12306,
     "filasExtras": 22538,
-    "filasMovInv": 316,
+    "filasMovInv": 318,
     "filasVentasAncIzi": 5110,
     "warnings": []
   }

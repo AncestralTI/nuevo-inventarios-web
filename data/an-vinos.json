@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T23:18:07.338Z",
+  "generatedAt": "2026-12-23T03:23:33.440Z",
   "rangoFechas": {
     "desde": "2026-10-19",
-    "hasta": "2026-12-22"
+    "hasta": "2026-12-23"
   },
   "categorias": [
     "CERVEZA",
@@ -528,13 +528,13 @@
       "weekYear": "202652",
       "invMenos7": 1,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 1,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -598,13 +598,13 @@
       "weekYear": "202652",
       "invMenos7": 2,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 2,
+      "cierre": 1,
       "dif": null
     },
     {
@@ -1327,12 +1327,12 @@
       "invMenos7": 0,
       "compras": 48,
       "vtas": 0,
-      "vtasExt": 0,
+      "vtasExt": 1,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 48,
+      "cierre": 47,
       "dif": null
     },
     {
@@ -17790,13 +17790,13 @@
       "weekYear": "202643",
       "invMenos7": 3,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 0,
-      "cierre": 2,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -18140,14 +18140,14 @@
       "weekYear": "202643",
       "invMenos7": 4,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": 1,
-      "cierre": 2,
-      "dif": -1
+      "cierre": 3,
+      "dif": -2
     },
     {
       "producto": "CEPA DE ORO - MISIONERA",
@@ -18434,11 +18434,11 @@
       "weekYear": "202643",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 4,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 0,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -18840,14 +18840,14 @@
       "weekYear": "202643",
       "invMenos7": 30,
       "compras": 0,
-      "vtas": 14,
+      "vtas": 8,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 14,
+      "vtasTot": 8,
       "inv": 12,
-      "cierre": 16,
-      "dif": -4
+      "cierre": 22,
+      "dif": -10
     },
     {
       "producto": "IMPOREÑA - CEPA DE ORO",
@@ -19717,6 +19717,19 @@
       "dif": null
     },
     {
+      "producto": "CAB- FRANC ROSE - CASA SOLUM",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "CAMPOS DE SOLANA / \"ESTHER ORTIZ\"",
       "fecha": "2026-12-22",
       "dia": "mar",
@@ -19730,15 +19743,28 @@
       "dif": null
     },
     {
+      "producto": "CANDADO PORTÓN MERLOT 2022 - COLECCIÓN DE AUTOR",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 1,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "HUARI",
       "fecha": "2026-12-22",
       "dia": "mar",
       "compras": 48,
       "vtas": 0,
-      "vtasExt": 0,
+      "vtasExt": 1,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 48,
+      "invEsperado": 47,
       "invIniFin": null,
       "dif": null
     },
@@ -20937,7 +20963,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 0
+        "valor": 2
       }
     ],
     "Vtas Ext": [
@@ -20963,7 +20989,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 0
+        "valor": 1
       }
     ],
     "Cortesias": [
@@ -21015,7 +21041,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 0
+        "valor": 3
       }
     ],
     "Salidas": [
@@ -21077,8 +21103,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2693,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5126,
-    "filasMovInv": 306,
+    "filasVentasIzi": 5094,
+    "filasMovInv": 301,
     "filasDimProducto": 483,
     "warnings": []
   }

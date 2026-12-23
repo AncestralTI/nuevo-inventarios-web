@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:31:47.273Z",
+  "generatedAt": "2026-12-23T22:07:58.614Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-23"
@@ -137,12 +137,12 @@
       "insumo": "Llama",
       "weekYear": "202652",
       "invMenos7": null,
-      "compras": 0,
+      "compras": 19,
       "vtas": 1,
       "salidas": 0,
       "vtasTot": 1,
       "inv": null,
-      "cierre": 0,
+      "cierre": 18,
       "dif": null
     },
     {
@@ -1819,10 +1819,10 @@
       "insumo": "Llama",
       "fecha": "2026-12-22",
       "dia": "mar",
-      "compras": 0,
+      "compras": 19,
       "vtas": 1,
       "salidas": 0,
-      "invEsperado": 0,
+      "invEsperado": 18,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -2890,7 +2890,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 102
+        "valor": 121
       }
     ]
   },

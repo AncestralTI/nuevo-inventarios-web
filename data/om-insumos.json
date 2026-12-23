@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:32:32.259Z",
+  "generatedAt": "2026-12-23T22:08:44.513Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-23"
@@ -79,16 +79,16 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 189,
-      "vtasIzi": 98,
+      "vtasIzi": 107.5,
       "vtasAnc": 0,
       "vtasPY": 15,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 113,
+      "vtasTot": 122.5,
       "inv": null,
-      "cierre": 76,
+      "cierre": 66.5,
       "dif": null
     },
     {
@@ -96,16 +96,16 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 49,
-      "vtasIzi": 12,
+      "vtasIzi": 16,
       "vtasAnc": 0,
       "vtasPY": 2,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 14,
+      "vtasTot": 18,
       "inv": null,
-      "cierre": 35,
+      "cierre": 31,
       "dif": null
     },
     {
@@ -113,14 +113,14 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 1,
+      "vtasIzi": 5,
       "vtasAnc": 0,
       "vtasPY": 0,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -635,9 +635,9 @@
       "fecha": "2026-12-23",
       "dia": "mié",
       "compras": 0,
-      "vtas": 11,
+      "vtas": 20.5,
       "salidas": 0,
-      "invEsperado": 91,
+      "invEsperado": 81.5,
       "invFin": null,
       "dif": null
     },
@@ -646,9 +646,20 @@
       "fecha": "2026-12-23",
       "dia": "mié",
       "compras": 0,
-      "vtas": 3,
+      "vtas": 7,
       "salidas": 0,
-      "invEsperado": 37,
+      "invEsperado": 33,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Pesca Amazonica",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 4,
+      "salidas": 0,
+      "invEsperado": 0,
       "invFin": null,
       "dif": null
     },
@@ -908,7 +919,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 111
+        "valor": 128.5
       }
     ],
     "Vtas Anc": [
@@ -1064,7 +1075,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 128
+        "valor": 145.5
       }
     ],
     "Compras": [
@@ -1100,7 +1111,7 @@
     "filasInventariosUnitarios": 0,
     "filasCompras": 1745,
     "filasSalidas": 144,
-    "filasVentasIzi": 7466,
+    "filasVentasIzi": 7490,
     "filasVentasPY": 12306,
     "filasExtras": 22538,
     "filasMovInv": 318,

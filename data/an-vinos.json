@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:23:33.440Z",
+  "generatedAt": "2026-12-23T10:36:48.248Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-23"
@@ -626,13 +626,13 @@
       "weekYear": "202652",
       "invMenos7": 13,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 13,
+      "cierre": 12,
       "dif": null
     },
     {
@@ -1564,13 +1564,13 @@
       "weekYear": "202652",
       "invMenos7": 5,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 5,
+      "cierre": 4,
       "dif": null
     },
     {
@@ -2012,13 +2012,13 @@
       "weekYear": "202652",
       "invMenos7": 3,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 3,
+      "cierre": 1,
       "dif": null
     },
     {
@@ -19756,6 +19756,19 @@
       "dif": null
     },
     {
+      "producto": "CAÑON ESCONDIDO - TANNAT",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 12,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "HUARI",
       "fecha": "2026-12-22",
       "dia": "mar",
@@ -19765,6 +19778,32 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 47,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "MAGNUS SANGIOVESE",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 4,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "TANNAT RAIZ - KOHLBERG",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 1,
       "invIniFin": null,
       "dif": null
     },
@@ -20963,7 +21002,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 2
+        "valor": 6
       }
     ],
     "Vtas Ext": [
@@ -21041,7 +21080,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 3
+        "valor": 7
       }
     ],
     "Salidas": [
@@ -21103,8 +21142,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2693,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5094,
-    "filasMovInv": 301,
+    "filasVentasIzi": 5110,
+    "filasMovInv": 303,
     "filasDimProducto": 483,
     "warnings": []
   }

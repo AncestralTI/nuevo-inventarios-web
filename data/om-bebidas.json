@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:13:10.691Z",
+  "generatedAt": "2026-12-24T16:33:49.040Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-24"
@@ -9799,9 +9799,9 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 483,
     "filasInventariosOmuh": 590,
-    "filasCompras": 1745,
+    "filasCompras": 1747,
     "filasSalidas": 144,
-    "filasVentasIzi": 7446,
+    "filasVentasIzi": 7447,
     "filasVentasPY": 12330,
     "filasExtras": 22646,
     "filasMovInv": 323,

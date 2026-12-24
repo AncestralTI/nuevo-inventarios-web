@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T22:08:15.394Z",
+  "generatedAt": "2026-12-24T02:30:36.016Z",
   "rangoFechas": {
     "desde": "2026-10-19",
-    "hasta": "2026-12-23"
+    "hasta": "2026-12-24"
   },
   "categorias": [
     "CERVEZA",
@@ -542,13 +542,13 @@
       "weekYear": "202652",
       "invMenos7": 1,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 1,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -808,11 +808,11 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 2,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1074,11 +1074,11 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1326,13 +1326,13 @@
       "weekYear": "202652",
       "invMenos7": 0,
       "compras": 48,
-      "vtas": 0,
+      "vtas": 2,
       "vtasExt": 1,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 47,
+      "cierre": 45,
       "dif": null
     },
     {
@@ -1592,13 +1592,13 @@
       "weekYear": "202652",
       "invMenos7": 2,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 2,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -1984,13 +1984,13 @@
       "weekYear": "202652",
       "invMenos7": 2,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 2,
+      "cierre": 1,
       "dif": null
     },
     {
@@ -17888,14 +17888,14 @@
       "weekYear": "202643",
       "invMenos7": 9,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 7,
-      "cierre": 8,
-      "dif": -1
+      "cierre": 9,
+      "dif": -2
     },
     {
       "producto": "BARBACANA - SYRAH",
@@ -17944,14 +17944,14 @@
       "weekYear": "202643",
       "invMenos7": 21,
       "compras": 0,
-      "vtas": 3,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 0,
       "inv": 18,
-      "cierre": 18,
-      "dif": 0
+      "cierre": 21,
+      "dif": -3
     },
     {
       "producto": "BENDITA IPA",
@@ -18014,14 +18014,14 @@
       "weekYear": "202643",
       "invMenos7": 11,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 9,
-      "cierre": 10,
-      "dif": -1
+      "cierre": 11,
+      "dif": -2
     },
     {
       "producto": "BRUT NATURE - ALTO SAMA",
@@ -18098,14 +18098,14 @@
       "weekYear": "202643",
       "invMenos7": 3,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 2,
-      "cierre": 2,
-      "dif": 0
+      "cierre": 3,
+      "dif": -1
     },
     {
       "producto": "CANDADO PORTÓN MERLOT 2022 - COLECCIÓN DE AUTOR",
@@ -18280,11 +18280,11 @@
       "weekYear": "202643",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -18406,11 +18406,11 @@
       "weekYear": "202643",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 4,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 0,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -18574,11 +18574,11 @@
       "weekYear": "202643",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 4,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 0,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -18840,14 +18840,14 @@
       "weekYear": "202643",
       "invMenos7": 30,
       "compras": 0,
-      "vtas": 8,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 8,
+      "vtasTot": 0,
       "inv": 12,
-      "cierre": 22,
-      "dif": -10
+      "cierre": 30,
+      "dif": -18
     },
     {
       "producto": "IMPOREÑA - CEPA DE ORO",
@@ -18868,14 +18868,14 @@
       "weekYear": "202643",
       "invMenos7": 4,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 3,
-      "cierre": 3,
-      "dif": 0
+      "cierre": 4,
+      "dif": -1
     },
     {
       "producto": "IMPREDECIBLE - TERRA ANCESTRAL",
@@ -19092,14 +19092,14 @@
       "weekYear": "202643",
       "invMenos7": 7,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": 1,
-      "cierre": 5,
-      "dif": -4
+      "cierre": 6,
+      "dif": -5
     },
     {
       "producto": "MARSELAN - ARSAL",
@@ -19134,14 +19134,14 @@
       "weekYear": "202643",
       "invMenos7": 4,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "vtasTot": 2,
+      "vtasTot": 1,
       "inv": 2,
-      "cierre": 2,
-      "dif": 0
+      "cierre": 3,
+      "dif": -1
     },
     {
       "producto": "MISIONERA - YOKICH",
@@ -19358,14 +19358,14 @@
       "weekYear": "202643",
       "invMenos7": 15,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 13,
-      "cierre": 14,
-      "dif": -1
+      "cierre": 15,
+      "dif": -2
     },
     {
       "producto": "SAV BLANC - 1750",
@@ -19800,6 +19800,84 @@
       "dia": "mar",
       "compras": 0,
       "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 1,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "CAB. SAUVIGNON ZINFANDEL - ALMA OCULTA",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COPA TRIVARIETAL TINTO - MAGNUS",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "HUARI",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 45,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "MARSELAN - ARSAL",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SYRAH - TERRA ANCESTRAL",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
@@ -21002,7 +21080,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 6
+        "valor": 15
       }
     ],
     "Vtas Ext": [
@@ -21080,7 +21158,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 7
+        "valor": 16
       }
     ],
     "Salidas": [
@@ -21142,8 +21220,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2693,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5110,
-    "filasMovInv": 305,
+    "filasVentasIzi": 5014,
+    "filasMovInv": 314,
     "filasDimProducto": 483,
     "warnings": []
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:30:36.016Z",
+  "generatedAt": "2026-12-24T09:12:22.409Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-24"
@@ -626,13 +626,13 @@
       "weekYear": "202652",
       "invMenos7": 13,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 12,
+      "cierre": 11,
       "dif": null
     },
     {
@@ -1298,13 +1298,13 @@
       "weekYear": "202652",
       "invMenos7": 7,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 7,
+      "cierre": 6,
       "dif": null
     },
     {
@@ -1592,11 +1592,11 @@
       "weekYear": "202652",
       "invMenos7": 2,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 5,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1662,13 +1662,13 @@
       "weekYear": "202652",
       "invMenos7": 10,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 10,
+      "cierre": 9,
       "dif": null
     },
     {
@@ -1914,13 +1914,13 @@
       "weekYear": "202652",
       "invMenos7": 3,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 3,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -1984,13 +1984,13 @@
       "weekYear": "202652",
       "invMenos7": 2,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 1,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -19821,6 +19821,19 @@
       "dif": null
     },
     {
+      "producto": "CAÑON ESCONDIDO - TANNAT",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 11,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
       "fecha": "2026-12-23",
       "dia": "mié",
@@ -19847,6 +19860,19 @@
       "dif": null
     },
     {
+      "producto": "GRAN RESERVA CARMENERE - CASA SOLUM",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 6,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "HUARI",
       "fecha": "2026-12-23",
       "dia": "mié",
@@ -19864,7 +19890,33 @@
       "fecha": "2026-12-23",
       "dia": "mié",
       "compras": 0,
-      "vtas": 2,
+      "vtas": 5,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "MOSCATEL PINOT BLANC - CASA SOLUM",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 9,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "STELAR - KOHLBERG",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
@@ -19877,11 +19929,11 @@
       "fecha": "2026-12-23",
       "dia": "mié",
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 1,
+      "invEsperado": 0,
       "invIniFin": null,
       "dif": null
     },
@@ -21080,7 +21132,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 15
+        "valor": 25
       }
     ],
     "Vtas Ext": [
@@ -21158,7 +21210,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 16
+        "valor": 26
       }
     ],
     "Salidas": [
@@ -21220,8 +21272,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2693,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5014,
-    "filasMovInv": 314,
+    "filasVentasIzi": 5062,
+    "filasMovInv": 318,
     "filasDimProducto": 483,
     "warnings": []
   }

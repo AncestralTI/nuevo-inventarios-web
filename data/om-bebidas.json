@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:31:28.321Z",
+  "generatedAt": "2026-12-24T09:13:10.691Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-24"
@@ -404,9 +404,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 7,
+      "vtasAnc": 8,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 8,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -7822,7 +7822,7 @@
       "vtas": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 1,
+      "vtasAnc": 2,
       "salidas": 0,
       "invEsperado": 0,
       "invIniFin": null,
@@ -9765,7 +9765,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 223.75
+        "valor": 224.75
       }
     ],
     "Compras": [
@@ -9803,9 +9803,9 @@
     "filasSalidas": 144,
     "filasVentasIzi": 7446,
     "filasVentasPY": 12330,
-    "filasExtras": 22538,
-    "filasMovInv": 319,
-    "filasVentasAncIzi": 5014,
+    "filasExtras": 22646,
+    "filasMovInv": 323,
+    "filasVentasAncIzi": 5062,
     "warnings": []
   }
 }

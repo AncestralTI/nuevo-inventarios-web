@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:30:20.541Z",
+  "generatedAt": "2026-12-24T09:12:06.189Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-24"
@@ -90,9 +90,9 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 7,
+      "vtas": 8,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 8,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -138,11 +138,11 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 19,
-      "vtas": 3,
+      "vtas": 4,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 4,
       "inv": null,
-      "cierre": 16,
+      "cierre": 15,
       "dif": null
     },
     {
@@ -162,11 +162,11 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 45,
-      "vtas": 20,
+      "vtas": 21,
       "salidas": 0,
-      "vtasTot": 20,
+      "vtasTot": 21,
       "inv": null,
-      "cierre": 25,
+      "cierre": 24,
       "dif": null
     },
     {
@@ -186,9 +186,9 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 9,
+      "vtas": 10,
       "salidas": 0,
-      "vtasTot": 9,
+      "vtasTot": 10,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -210,9 +210,9 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 3,
+      "vtas": 4,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 4,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -234,11 +234,11 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 34,
-      "vtas": 7,
+      "vtas": 9,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 27,
+      "cierre": 25,
       "dif": null
     },
     {
@@ -246,9 +246,9 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 3,
+      "vtas": 4,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 4,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1916,7 +1916,7 @@
       "fecha": "2026-12-23",
       "dia": "mié",
       "compras": 0,
-      "vtas": 3,
+      "vtas": 4,
       "salidas": 0,
       "invEsperado": 0,
       "invIni": null,
@@ -1964,9 +1964,9 @@
       "fecha": "2026-12-23",
       "dia": "mié",
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "salidas": 0,
-      "invEsperado": 16,
+      "invEsperado": 15,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -1976,9 +1976,9 @@
       "fecha": "2026-12-23",
       "dia": "mié",
       "compras": 0,
-      "vtas": 15,
+      "vtas": 16,
       "salidas": 0,
-      "invEsperado": 25,
+      "invEsperado": 24,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -1988,7 +1988,7 @@
       "fecha": "2026-12-23",
       "dia": "mié",
       "compras": 0,
-      "vtas": 3,
+      "vtas": 4,
       "salidas": 0,
       "invEsperado": 0,
       "invIni": null,
@@ -2012,7 +2012,7 @@
       "fecha": "2026-12-23",
       "dia": "mié",
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "salidas": 0,
       "invEsperado": 0,
       "invIni": null,
@@ -2036,9 +2036,9 @@
       "fecha": "2026-12-23",
       "dia": "mié",
       "compras": 0,
-      "vtas": 2,
+      "vtas": 4,
       "salidas": 0,
-      "invEsperado": 27,
+      "invEsperado": 25,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -2048,7 +2048,7 @@
       "fecha": "2026-12-23",
       "dia": "mié",
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "salidas": 0,
       "invEsperado": 0,
       "invIni": null,
@@ -2956,7 +2956,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 83
+        "valor": 91
       }
     ],
     "Salidas": [
@@ -3008,7 +3008,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 83
+        "valor": 91
       }
     ],
     "Compras (Un)": [
@@ -3044,6 +3044,6 @@
     "filasSalidas": 1265,
     "filasMatriz": 20,
     "filasInventarios": 553,
-    "filasVentasIzi": 5014
+    "filasVentasIzi": 5062
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:31:33.605Z",
+  "generatedAt": "2026-12-24T09:13:14.164Z",
   "fuente": "API iZi Soluciones (facturas + items-inventarios), sucursal Ancestral (79344)",
   "rango": {
     "desde": "2026-11-24",
@@ -9661,16 +9661,16 @@
       "producto": "TATAKI DE LLAMA",
       "categoria": "ENTRADAS",
       "fecha": "2026-12-23",
-      "cantidad": 2,
-      "monto": 150
+      "cantidad": 3,
+      "monto": 225
     },
     {
       "codProducto": "ANC00058",
       "producto": "ALCACHOFAS",
       "categoria": "ENTRADAS",
       "fecha": "2026-12-23",
-      "cantidad": 6,
-      "monto": 450
+      "cantidad": 8,
+      "monto": 600
     },
     {
       "codProducto": "ANC00241",
@@ -9693,32 +9693,32 @@
       "producto": "CHULETON (Kg)",
       "categoria": "FUERTES",
       "fecha": "2026-12-23",
-      "cantidad": 2.29,
-      "monto": 916
+      "cantidad": 3.1,
+      "monto": 1240
     },
     {
       "codProducto": "ANC00099",
       "producto": "PARRILLA OJO DE BIFE",
       "categoria": "FUERTES",
       "fecha": "2026-12-23",
-      "cantidad": 15,
-      "monto": 2400
+      "cantidad": 16,
+      "monto": 2560
     },
     {
       "codProducto": "ANC00111",
       "producto": "JAMAICA MENTA",
       "categoria": "JUGOS",
       "fecha": "2026-12-23",
-      "cantidad": 2,
-      "monto": 30
+      "cantidad": 5,
+      "monto": 75
     },
     {
       "codProducto": "ANC00001",
       "producto": "AGUA C/G",
       "categoria": "AGUAS",
       "fecha": "2026-12-23",
-      "cantidad": 9,
-      "monto": 135
+      "cantidad": 14,
+      "monto": 210
     },
     {
       "codProducto": "ANC00007",
@@ -9741,8 +9741,8 @@
       "producto": "NARANJA TUMBO",
       "categoria": "JUGOS",
       "fecha": "2026-12-23",
-      "cantidad": 2,
-      "monto": 30
+      "cantidad": 6,
+      "monto": 90
     },
     {
       "codProducto": "ANC00031",
@@ -9757,8 +9757,8 @@
       "producto": "PARRILLA TRUCHA",
       "categoria": "FUERTES",
       "fecha": "2026-12-23",
-      "cantidad": 2,
-      "monto": 300
+      "cantidad": 3,
+      "monto": 450
     },
     {
       "codProducto": "ANC00104",
@@ -9781,8 +9781,8 @@
       "producto": "SYRAH - TERRA ANCESTRAL",
       "categoria": "VINOS",
       "fecha": "2026-12-23",
-      "cantidad": 1,
-      "monto": 240
+      "cantidad": 2,
+      "monto": 480
     },
     {
       "codProducto": "ANC00208",
@@ -9797,8 +9797,8 @@
       "producto": "OSSOBUCO A LA BOLIVIANA",
       "categoria": "FUERTES",
       "fecha": "2026-12-23",
-      "cantidad": 3,
-      "monto": 480
+      "cantidad": 4,
+      "monto": 640
     },
     {
       "codProducto": "ANC00093",
@@ -9829,16 +9829,16 @@
       "producto": "PESCADO AMAZONICO Y TUMBO",
       "categoria": "COMIDAS",
       "fecha": "2026-12-23",
-      "cantidad": 2,
-      "monto": 280
+      "cantidad": 3,
+      "monto": 420
     },
     {
       "codProducto": "ANC00105",
       "producto": "COCA COLA SIN AZUCAR",
       "categoria": "GASEOSA",
       "fecha": "2026-12-23",
-      "cantidad": 1,
-      "monto": 15
+      "cantidad": 2,
+      "monto": 30
     },
     {
       "codProducto": "ANC00113",
@@ -9853,8 +9853,8 @@
       "producto": "ICED TEA",
       "categoria": "JUGOS",
       "fecha": "2026-12-23",
-      "cantidad": 1,
-      "monto": 15
+      "cantidad": 4,
+      "monto": 60
     },
     {
       "codProducto": "ANC00380",
@@ -9869,8 +9869,8 @@
       "producto": "APEROL SPRITZ",
       "categoria": "COCTELES",
       "fecha": "2026-12-23",
-      "cantidad": 2,
-      "monto": 100
+      "cantidad": 3,
+      "monto": 150
     },
     {
       "codProducto": "ANC00321",
@@ -9885,8 +9885,8 @@
       "producto": "TRUCHA CURADA EN PATACÓN",
       "categoria": "COMIDAS",
       "fecha": "2026-12-23",
-      "cantidad": 1,
-      "monto": 70
+      "cantidad": 2,
+      "monto": 140
     },
     {
       "codProducto": "ANC00110",
@@ -9901,8 +9901,8 @@
       "producto": "CUARTO PATO CONFITADO",
       "categoria": "FUERTES",
       "fecha": "2026-12-23",
-      "cantidad": 1,
-      "monto": 140
+      "cantidad": 2,
+      "monto": 280
     },
     {
       "codProducto": "ANC00098",
@@ -9933,16 +9933,16 @@
       "producto": "MARSELAN - ARSAL",
       "categoria": "VINOS",
       "fecha": "2026-12-23",
-      "cantidad": 2,
-      "monto": 390
+      "cantidad": 5,
+      "monto": 975
     },
     {
       "codProducto": "ANC00046",
       "producto": "CHOCOLATE",
       "categoria": "DULCES",
       "fecha": "2026-12-23",
-      "cantidad": 4,
-      "monto": 200
+      "cantidad": 5,
+      "monto": 250
     },
     {
       "codProducto": "ANC00214",
@@ -9981,8 +9981,8 @@
       "producto": "AGUA S/G",
       "categoria": "AGUAS",
       "fecha": "2026-12-23",
-      "cantidad": 2,
-      "monto": 24
+      "cantidad": 9,
+      "monto": 108
     },
     {
       "codProducto": "ANC00401",
@@ -10005,8 +10005,8 @@
       "producto": "TACO PULLED PORK",
       "categoria": "ENTRADAS",
       "fecha": "2026-12-23",
-      "cantidad": 1,
-      "monto": 70
+      "cantidad": 2,
+      "monto": 140
     },
     {
       "codProducto": "ANC00101",
@@ -10021,8 +10021,8 @@
       "producto": "ARROZ DE CANGREJOS",
       "categoria": "FUERTES",
       "fecha": "2026-12-23",
-      "cantidad": 1,
-      "monto": 150
+      "cantidad": 2,
+      "monto": 300
     },
     {
       "codProducto": "ANC00340",
@@ -10031,6 +10031,134 @@
       "fecha": "2026-12-23",
       "cantidad": 1,
       "monto": 250
+    },
+    {
+      "codProducto": "ANC00135",
+      "producto": "CAÑON ESCONDIDO - TANNAT",
+      "categoria": "VINOS",
+      "fecha": "2026-12-23",
+      "cantidad": 1,
+      "monto": 300
+    },
+    {
+      "codProducto": "ANC00145",
+      "producto": "STELAR - KOHLBERG",
+      "categoria": "VINOS",
+      "fecha": "2026-12-23",
+      "cantidad": 3,
+      "monto": 690
+    },
+    {
+      "codProducto": "ANC00073",
+      "producto": "EXPERIENCIA ANCESTRAL",
+      "categoria": "MENU DEGUSTACION",
+      "fecha": "2026-12-23",
+      "cantidad": 9,
+      "monto": 4410
+    },
+    {
+      "codProducto": "ANC00087",
+      "producto": "VALE DE CONSUMO",
+      "categoria": "EXTRAS",
+      "fecha": "2026-12-23",
+      "cantidad": 3,
+      "monto": 1050
+    },
+    {
+      "codProducto": "ANC00040",
+      "producto": "UYUNI SOUR",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-23",
+      "cantidad": 1,
+      "monto": 50
+    },
+    {
+      "codProducto": "ANC00199",
+      "producto": "GIN & TONIC LA REPUBLICA",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-23",
+      "cantidad": 1,
+      "monto": 50
+    },
+    {
+      "codProducto": "ANC00343",
+      "producto": "GRAN RESERVA CARMENERE - CASA SOLUM",
+      "categoria": "VINOS",
+      "fecha": "2026-12-23",
+      "cantidad": 1,
+      "monto": 455
+    },
+    {
+      "codProducto": "ANC00047",
+      "producto": "ESPRESSO",
+      "categoria": "BEBIDAS CALIENTES",
+      "fecha": "2026-12-23",
+      "cantidad": 1,
+      "monto": 15
+    },
+    {
+      "codProducto": "ANC00226",
+      "producto": "MOSCATEL PINOT BLANC - CASA SOLUM",
+      "categoria": "VINOS",
+      "fecha": "2026-12-23",
+      "cantidad": 1,
+      "monto": 300
+    },
+    {
+      "codProducto": "ANC00242",
+      "producto": "PARRILLA PESCADO AMAZÓNICO",
+      "categoria": "FUERTES",
+      "fecha": "2026-12-23",
+      "cantidad": 1,
+      "monto": 150
+    },
+    {
+      "codProducto": "ANC00024",
+      "producto": "CRISTALINO DE TUMBO",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-23",
+      "cantidad": 1,
+      "monto": 50
+    },
+    {
+      "codProducto": "ANC00243",
+      "producto": "GIN & TONIC GEORG FORSTER",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-23",
+      "cantidad": 1,
+      "monto": 70
+    },
+    {
+      "codProducto": "ANC00170",
+      "producto": "COPA KOHLBERG - ROSE",
+      "categoria": "VINOS POR COPA",
+      "fecha": "2026-12-23",
+      "cantidad": 1,
+      "monto": 40
+    },
+    {
+      "codProducto": "ANC00202",
+      "producto": "JHONNIE WALKER",
+      "categoria": "POR VASO",
+      "fecha": "2026-12-23",
+      "cantidad": 2,
+      "monto": 180
+    },
+    {
+      "codProducto": "ANC00112",
+      "producto": "LIMONADA",
+      "categoria": "JUGOS",
+      "fecha": "2026-12-23",
+      "cantidad": 1,
+      "monto": 15
+    },
+    {
+      "codProducto": "ANC00078",
+      "producto": "MENU 3 TIEMPOS",
+      "categoria": "EVENTOS",
+      "fecha": "2026-12-23",
+      "cantidad": 11,
+      "monto": 2420
     }
   ]
 }

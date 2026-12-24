@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:31:11.673Z",
+  "generatedAt": "2026-12-24T09:12:54.861Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-24"
@@ -82,11 +82,11 @@
       "vtasIzi": 177,
       "vtasAnc": 1,
       "vtasPY": 27,
-      "vtasExt": 0,
+      "vtasExt": 1,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 205,
+      "vtasTot": 206,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -100,12 +100,12 @@
       "vtasAnc": 0,
       "vtasPY": 2,
       "vtasExt": 0,
-      "vtasVegg": 0,
+      "vtasVegg": -1,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 26,
+      "vtasTot": 25,
       "inv": null,
-      "cierre": 23,
+      "cierre": 24,
       "dif": null
     },
     {
@@ -997,7 +997,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 0
+        "valor": 1
       }
     ],
     "Cortesias": [
@@ -1113,9 +1113,9 @@
     "filasSalidas": 144,
     "filasVentasIzi": 7446,
     "filasVentasPY": 12330,
-    "filasExtras": 22538,
-    "filasMovInv": 319,
-    "filasVentasAncIzi": 5014,
+    "filasExtras": 22646,
+    "filasMovInv": 323,
+    "filasVentasAncIzi": 5062,
     "warnings": []
   }
 }

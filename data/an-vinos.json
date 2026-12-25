@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T21:28:08.207Z",
+  "generatedAt": "2026-12-25T01:31:55.221Z",
   "rangoFechas": {
     "desde": "2026-10-19",
-    "hasta": "2026-12-24"
+    "hasta": "2026-12-25"
   },
   "categorias": [
     "CERVEZA",
@@ -18140,14 +18140,14 @@
       "weekYear": "202643",
       "invMenos7": 4,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 1,
-      "cierre": 3,
-      "dif": -2
+      "cierre": 4,
+      "dif": -3
     },
     {
       "producto": "CEPA DE ORO - MISIONERA",
@@ -21298,8 +21298,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2697,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5062,
-    "filasMovInv": 319,
+    "filasVentasIzi": 4956,
+    "filasMovInv": 318,
     "filasDimProducto": 483,
     "warnings": []
   }

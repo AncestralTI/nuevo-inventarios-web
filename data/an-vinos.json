@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:27:17.737Z",
+  "generatedAt": "2026-12-26T22:14:59.947Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-26"
@@ -626,13 +626,13 @@
       "weekYear": "202652",
       "invMenos7": 13,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 11,
+      "cierre": 10,
       "dif": null
     },
     {
@@ -1327,12 +1327,12 @@
       "invMenos7": 0,
       "compras": 48,
       "vtas": 2,
-      "vtasExt": 2,
+      "vtasExt": 8,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 10,
       "inv": null,
-      "cierre": 44,
+      "cierre": 38,
       "dif": null
     },
     {
@@ -1788,13 +1788,13 @@
       "weekYear": "202652",
       "invMenos7": 11,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 11,
+      "cierre": 8,
       "dif": null
     },
     {
@@ -19977,15 +19977,41 @@
       "dif": null
     },
     {
+      "producto": "CAÑON ESCONDIDO - TANNAT",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 10,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "HUARI",
       "fecha": "2026-12-26",
       "dia": "sáb",
       "compras": 0,
       "vtas": 0,
-      "vtasExt": 1,
+      "vtasExt": 7,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 44,
+      "invEsperado": 38,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "POTOSINA PILSNER",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 8,
       "invIniFin": null,
       "dif": null
     },
@@ -21184,7 +21210,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 26
+        "valor": 30
       }
     ],
     "Vtas Ext": [
@@ -21210,7 +21236,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 2
+        "valor": 8
       }
     ],
     "Cortesias": [
@@ -21262,7 +21288,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 28
+        "valor": 38
       }
     ],
     "Salidas": [
@@ -21324,8 +21350,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2697,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4978,
-    "filasMovInv": 316,
+    "filasVentasIzi": 5074,
+    "filasMovInv": 326,
     "filasDimProducto": 483,
     "warnings": []
   }

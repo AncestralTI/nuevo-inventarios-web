@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T20:50:51.861Z",
+  "generatedAt": "2026-12-26T00:45:52.214Z",
   "rangoFechas": {
     "desde": "2026-10-19",
-    "hasta": "2026-12-25"
+    "hasta": "2026-12-26"
   },
   "insumos": [
     "Chuleton",
@@ -3068,6 +3068,6 @@
     "filasSalidas": 1284,
     "filasMatriz": 20,
     "filasInventarios": 566,
-    "filasVentasIzi": 4956
+    "filasVentasIzi": 4952
   }
 }

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T20:51:14.809Z",
+  "generatedAt": "2026-12-26T00:46:15.600Z",
   "rangoFechas": {
     "desde": "2026-10-19",
-    "hasta": "2026-12-25"
+    "hasta": "2026-12-26"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -5162,8 +5162,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2697,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4956,
-    "filasMovInv": 318,
+    "filasVentasIzi": 4952,
+    "filasMovInv": 314,
     "filasDimProducto": 483,
     "warnings": []
   }

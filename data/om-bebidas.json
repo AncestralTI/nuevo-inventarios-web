@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T20:51:48.084Z",
+  "generatedAt": "2026-12-26T00:46:47.143Z",
   "rangoFechas": {
     "desde": "2026-10-19",
-    "hasta": "2026-12-25"
+    "hasta": "2026-12-26"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -6236,14 +6236,14 @@
       "weekYear": "202644",
       "invMenos7": null,
       "compras": 84,
-      "vtasIzi": 10,
+      "vtasIzi": 9,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 74,
+      "cierre": 75,
       "dif": null
     },
     {
@@ -6626,12 +6626,12 @@
       "weekYear": "202644",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 12,
+      "vtasIzi": 11,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 12,
+      "vtasTot": 11,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -9941,11 +9941,11 @@
     "filasInventariosOmuh": 590,
     "filasCompras": 1748,
     "filasSalidas": 144,
-    "filasVentasIzi": 7354,
+    "filasVentasIzi": 7308,
     "filasVentasPY": 12338,
     "filasExtras": 22703,
-    "filasMovInv": 319,
-    "filasVentasAncIzi": 4956,
+    "filasMovInv": 318,
+    "filasVentasAncIzi": 4952,
     "warnings": []
   }
 }

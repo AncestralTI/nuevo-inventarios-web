@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:46:50.356Z",
+  "generatedAt": "2026-12-26T18:27:28.640Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-26"
@@ -139,13 +139,13 @@
       "weekYear": "202652",
       "invMenos7": 0,
       "compras": 12,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 12,
+      "cierre": 11,
       "dif": null
     },
     {
@@ -293,13 +293,13 @@
       "weekYear": "202652",
       "invMenos7": 0,
       "compras": 36,
-      "vtas": 4,
+      "vtas": 5,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 5,
       "inv": null,
-      "cierre": 32,
+      "cierre": 31,
       "dif": null
     },
     {
@@ -364,12 +364,12 @@
       "invMenos7": 0,
       "compras": 48,
       "vtas": 2,
-      "vtasExt": 1,
+      "vtasExt": 2,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 4,
       "inv": null,
-      "cierre": 45,
+      "cierre": 44,
       "dif": null
     },
     {
@@ -4439,6 +4439,45 @@
       "dif": null
     },
     {
+      "producto": "BENDITA PILS",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 11,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 31,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "HUARI",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 1,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 44,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "COCA COLA",
       "fecha": "2026-12-15",
       "dia": "mar",
@@ -5022,7 +5061,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 16
+        "valor": 18
       }
     ],
     "Vtas Ext": [
@@ -5048,7 +5087,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 1
+        "valor": 2
       }
     ],
     "Cortesias": [
@@ -5100,7 +5139,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 17
+        "valor": 20
       }
     ],
     "Salidas": [
@@ -5162,8 +5201,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2697,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 4952,
-    "filasMovInv": 314,
+    "filasVentasIzi": 4978,
+    "filasMovInv": 316,
     "filasDimProducto": 483,
     "warnings": []
   }

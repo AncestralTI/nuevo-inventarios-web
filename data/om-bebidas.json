@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:50:21.893Z",
+  "generatedAt": "2026-12-27T19:13:51.151Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-27"
@@ -281,14 +281,14 @@
       "weekYear": "202652",
       "invMenos7": 87,
       "compras": 0,
-      "vtasIzi": 17,
+      "vtasIzi": 19,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 48,
-      "vtasTot": 65,
+      "vtasTot": 67,
       "inv": null,
-      "cierre": 22,
+      "cierre": 20,
       "dif": null
     },
     {
@@ -356,14 +356,14 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 96,
-      "vtasIzi": 63,
+      "vtasIzi": 69,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 63,
+      "vtasTot": 69,
       "inv": null,
-      "cierre": 33,
+      "cierre": 27,
       "dif": null
     },
     {
@@ -374,11 +374,11 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 5,
+      "vtasAnc": 7,
       "salidas": 0,
-      "vtasTot": 5,
+      "vtasTot": 7,
       "inv": null,
-      "cierre": 165,
+      "cierre": 163,
       "dif": null
     },
     {
@@ -404,9 +404,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 12,
+      "vtasAnc": 18,
       "salidas": 0,
-      "vtasTot": 12,
+      "vtasTot": 18,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -416,14 +416,14 @@
       "weekYear": "202652",
       "invMenos7": 82,
       "compras": 72,
-      "vtasIzi": 30,
+      "vtasIzi": 36,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 30,
+      "vtasTot": 36,
       "inv": null,
-      "cierre": 124,
+      "cierre": 118,
       "dif": null
     },
     {
@@ -446,14 +446,14 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 18,
-      "vtasIzi": 8,
+      "vtasIzi": 10,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 8,
+      "vtasTot": 10,
       "inv": null,
-      "cierre": 10,
+      "cierre": 8,
       "dif": null
     },
     {
@@ -464,11 +464,11 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 2,
+      "vtasAnc": 3,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 85,
+      "cierre": 84,
       "dif": null
     },
     {
@@ -491,14 +491,14 @@
       "weekYear": "202652",
       "invMenos7": 33,
       "compras": 24,
-      "vtasIzi": 3,
+      "vtasIzi": 4,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 4,
       "inv": null,
-      "cierre": 54,
+      "cierre": 53,
       "dif": null
     },
     {
@@ -746,12 +746,12 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 31,
-      "vtasIzi": 48,
+      "vtasIzi": 50,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 48,
+      "vtasTot": 50,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -836,14 +836,14 @@
       "weekYear": "202652",
       "invMenos7": 45,
       "compras": 24,
-      "vtasIzi": 7,
+      "vtasIzi": 9,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 9,
       "inv": null,
-      "cierre": 62,
+      "cierre": 60,
       "dif": null
     },
     {
@@ -8319,6 +8319,146 @@
       "dif": null
     },
     {
+      "producto": "Cerveza Huari",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 20,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Coca Cola",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 6,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 27,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 2,
+      "salidas": 0,
+      "invEsperado": 163,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA SIN AZUCAR",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 6,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Coca Zero",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 6,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 118,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Fanta",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 8,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "FANTA",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 1,
+      "salidas": 0,
+      "invEsperado": 84,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Fanta Papaya",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 53,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Refresco Artesanal",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Sprite Zero",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 60,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "Agua",
       "fecha": "2026-12-14",
       "dia": "lun",
@@ -10051,7 +10191,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 242.75
+        "valor": 263.75
       }
     ],
     "Vtas Ext.": [
@@ -10129,7 +10269,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 320.75
+        "valor": 350.75
       }
     ],
     "Compras": [
@@ -10165,11 +10305,11 @@
     "filasInventariosOmuh": 590,
     "filasCompras": 1748,
     "filasSalidas": 144,
-    "filasVentasIzi": 7400,
+    "filasVentasIzi": 7454,
     "filasVentasPY": 12363,
     "filasExtras": 22818,
-    "filasMovInv": 344,
-    "filasVentasAncIzi": 5106,
+    "filasMovInv": 353,
+    "filasVentasAncIzi": 5191,
     "warnings": []
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:49:40.926Z",
+  "generatedAt": "2026-12-27T19:13:08.393Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-27"
@@ -990,11 +990,11 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 5,
+      "vtas": 8,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 5,
+      "vtasTot": 8,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -20107,6 +20107,19 @@
       "dif": null
     },
     {
+      "producto": "COPA SUMMUN CABERNET 2026 - BARBACANA",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "ALTOSAMA - BRUT",
       "fecha": "2026-12-15",
       "dia": "mar",
@@ -21301,7 +21314,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 50
+        "valor": 53
       }
     ],
     "Vtas Ext": [
@@ -21379,7 +21392,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 58
+        "valor": 61
       }
     ],
     "Salidas": [
@@ -21441,8 +21454,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2697,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5106,
-    "filasMovInv": 331,
+    "filasVentasIzi": 5191,
+    "filasMovInv": 340,
     "filasDimProducto": 483,
     "warnings": []
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:49:50.891Z",
+  "generatedAt": "2026-12-27T19:13:19.040Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-27"
@@ -293,13 +293,13 @@
       "weekYear": "202652",
       "invMenos7": 0,
       "compras": 36,
-      "vtas": 5,
+      "vtas": 7,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 5,
+      "vtasTot": 7,
       "inv": null,
-      "cierre": 31,
+      "cierre": 29,
       "dif": null
     },
     {
@@ -307,13 +307,13 @@
       "weekYear": "202652",
       "invMenos7": 18,
       "compras": 36,
-      "vtas": 12,
+      "vtas": 18,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 12,
+      "vtasTot": 18,
       "inv": null,
-      "cierre": 42,
+      "cierre": 36,
       "dif": null
     },
     {
@@ -321,13 +321,13 @@
       "weekYear": "202652",
       "invMenos7": 22,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 20,
+      "cierre": 19,
       "dif": null
     },
     {
@@ -4518,6 +4518,45 @@
     },
     {
       "producto": "COCA COLA",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 29,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA SIN AZUCAR",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 6,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 36,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "FANTA",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 19,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA",
       "fecha": "2026-12-15",
       "dia": "mar",
       "compras": 12,
@@ -5100,7 +5139,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 30
+        "valor": 39
       }
     ],
     "Vtas Ext": [
@@ -5178,7 +5217,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 38
+        "valor": 47
       }
     ],
     "Salidas": [
@@ -5240,8 +5279,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2697,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5106,
-    "filasMovInv": 331,
+    "filasVentasIzi": 5191,
+    "filasMovInv": 340,
     "filasDimProducto": 483,
     "warnings": []
   }

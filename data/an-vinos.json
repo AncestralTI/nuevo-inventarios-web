@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:33:35.196Z",
+  "generatedAt": "2026-12-27T07:44:18.917Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-27"
@@ -374,13 +374,13 @@
       "weekYear": "202652",
       "invMenos7": 2,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 2,
+      "cierre": 1,
       "dif": null
     },
     {
@@ -906,11 +906,11 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 3,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -990,11 +990,11 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 5,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1326,13 +1326,13 @@
       "weekYear": "202652",
       "invMenos7": 0,
       "compras": 48,
-      "vtas": 2,
+      "vtas": 5,
       "vtasExt": 8,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 13,
       "inv": null,
-      "cierre": 38,
+      "cierre": 35,
       "dif": null
     },
     {
@@ -19964,6 +19964,19 @@
       "dif": null
     },
     {
+      "producto": "ARANJUEZ / TANNAT \"ORIGEN\"",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 1,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "BENDITA HOPPY",
       "fecha": "2026-12-26",
       "dia": "sáb",
@@ -20020,7 +20033,7 @@
       "fecha": "2026-12-26",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 2,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
@@ -20033,7 +20046,7 @@
       "fecha": "2026-12-26",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 1,
+      "vtas": 5,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
@@ -20059,11 +20072,11 @@
       "fecha": "2026-12-26",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 0,
+      "vtas": 3,
       "vtasExt": 7,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 38,
+      "invEsperado": 35,
       "invIniFin": null,
       "dif": null
     },
@@ -21288,7 +21301,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 41
+        "valor": 50
       }
     ],
     "Vtas Ext": [
@@ -21366,7 +21379,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 49
+        "valor": 58
       }
     ],
     "Salidas": [
@@ -21428,8 +21441,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2697,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5036,
-    "filasMovInv": 323,
+    "filasVentasIzi": 5106,
+    "filasMovInv": 331,
     "filasDimProducto": 483,
     "warnings": []
   }

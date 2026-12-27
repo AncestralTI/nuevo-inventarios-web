@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:33:47.528Z",
+  "generatedAt": "2026-12-27T07:44:28.782Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-27"
@@ -307,13 +307,13 @@
       "weekYear": "202652",
       "invMenos7": 18,
       "compras": 36,
-      "vtas": 10,
+      "vtas": 12,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 12,
       "inv": null,
-      "cierre": 44,
+      "cierre": 42,
       "dif": null
     },
     {
@@ -363,13 +363,13 @@
       "weekYear": "202652",
       "invMenos7": 0,
       "compras": 48,
-      "vtas": 2,
+      "vtas": 5,
       "vtasExt": 8,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 13,
       "inv": null,
-      "cierre": 38,
+      "cierre": 35,
       "dif": null
     },
     {
@@ -4482,11 +4482,11 @@
       "fecha": "2026-12-26",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 2,
+      "vtas": 4,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 44,
+      "invEsperado": 42,
       "invIniFin": null,
       "dif": null
     },
@@ -4495,11 +4495,11 @@
       "fecha": "2026-12-26",
       "dia": "sáb",
       "compras": 0,
-      "vtas": 0,
+      "vtas": 3,
       "vtasExt": 7,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 38,
+      "invEsperado": 35,
       "invIniFin": null,
       "dif": null
     },
@@ -5100,7 +5100,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 25
+        "valor": 30
       }
     ],
     "Vtas Ext": [
@@ -5178,7 +5178,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 33
+        "valor": 38
       }
     ],
     "Salidas": [
@@ -5240,8 +5240,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2697,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5036,
-    "filasMovInv": 323,
+    "filasVentasIzi": 5106,
+    "filasMovInv": 331,
     "filasDimProducto": 483,
     "warnings": []
   }

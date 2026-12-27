@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T22:15:11.574Z",
+  "generatedAt": "2026-12-27T01:33:47.528Z",
   "rangoFechas": {
     "desde": "2026-10-19",
-    "hasta": "2026-12-26"
+    "hasta": "2026-12-27"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -111,13 +111,13 @@
       "weekYear": "202652",
       "invMenos7": 10,
       "compras": 12,
-      "vtas": 0,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 22,
+      "cierre": 20,
       "dif": null
     },
     {
@@ -3485,14 +3485,14 @@
       "weekYear": "202644",
       "invMenos7": 8,
       "compras": 12,
-      "vtas": 3,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 2,
       "inv": 17,
-      "cierre": 17,
-      "dif": 0
+      "cierre": 18,
+      "dif": -1
     },
     {
       "producto": "BENDITA PILS",
@@ -3653,28 +3653,28 @@
       "weekYear": "202644",
       "invMenos7": 30,
       "compras": 24,
-      "vtas": 8,
+      "vtas": 6,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 8,
+      "vtasTot": 6,
       "inv": 46,
-      "cierre": 46,
-      "dif": 0
+      "cierre": 48,
+      "dif": -2
     },
     {
       "producto": "COCA COLA SIN AZUCAR",
       "weekYear": "202644",
       "invMenos7": 24,
       "compras": 24,
-      "vtas": 12,
+      "vtas": 8,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 12,
+      "vtasTot": 8,
       "inv": 36,
-      "cierre": 36,
-      "dif": 0
+      "cierre": 40,
+      "dif": -4
     },
     {
       "producto": "FANTA",
@@ -3723,14 +3723,14 @@
       "weekYear": "202644",
       "invMenos7": 12,
       "compras": 48,
-      "vtas": 14,
+      "vtas": 13,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 14,
+      "vtasTot": 13,
       "inv": 46,
-      "cierre": 46,
-      "dif": 0
+      "cierre": 47,
+      "dif": -1
     },
     {
       "producto": "MADERA \"LA KALOR\" GOSE",
@@ -4439,6 +4439,19 @@
       "dif": null
     },
     {
+      "producto": "BENDITA HOPPY",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 20,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "BENDITA PILS",
       "fecha": "2026-12-26",
       "dia": "sáb",
@@ -5087,7 +5100,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 23
+        "valor": 25
       }
     ],
     "Vtas Ext": [
@@ -5165,7 +5178,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 31
+        "valor": 33
       }
     ],
     "Salidas": [
@@ -5227,8 +5240,8 @@
     "filasInventariosGs": 4819,
     "filasCompras": 2697,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5074,
-    "filasMovInv": 326,
+    "filasVentasIzi": 5036,
+    "filasMovInv": 323,
     "filasDimProducto": 483,
     "warnings": []
   }

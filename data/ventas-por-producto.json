@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T22:15:45.364Z",
+  "generatedAt": "2026-12-27T01:34:25.427Z",
   "fuente": "API iZi Soluciones (facturas + items-inventarios), sucursal Ancestral (79344)",
   "rango": {
-    "desde": "2026-11-26",
-    "hasta": "2026-12-26"
+    "desde": "2026-11-27",
+    "hasta": "2026-12-27"
   },
   "categorias": [
     "(Sin categoría / código de prueba)",
@@ -32,294 +32,6 @@
     "VINOS POR COPA"
   ],
   "ventasDiarias": [
-    {
-      "codProducto": "ANC00083",
-      "producto": "RISOTTO AJI",
-      "categoria": "GUARNICIONES",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 50
-    },
-    {
-      "codProducto": "ANC00072",
-      "producto": "ENSALADA EXTRA",
-      "categoria": "GUARNICIONES",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 40
-    },
-    {
-      "codProducto": "ANC00099",
-      "producto": "PARRILLA OJO DE BIFE",
-      "categoria": "FUERTES",
-      "fecha": "2026-11-26",
-      "cantidad": 4,
-      "monto": 640
-    },
-    {
-      "codProducto": "ANC00133",
-      "producto": "CAMPOS DE SOLANA / \"ESTHER ORTIZ\"",
-      "categoria": "VINOS",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 680
-    },
-    {
-      "codProducto": "ANC00002",
-      "producto": "AGUA S/G",
-      "categoria": "AGUAS",
-      "fecha": "2026-11-26",
-      "cantidad": 9,
-      "monto": 108
-    },
-    {
-      "codProducto": "ANC00047",
-      "producto": "ESPRESSO",
-      "categoria": "BEBIDAS CALIENTES",
-      "fecha": "2026-11-26",
-      "cantidad": 2,
-      "monto": 30
-    },
-    {
-      "codProducto": "ANC00065",
-      "producto": "TATAKI DE LLAMA",
-      "categoria": "ENTRADAS",
-      "fecha": "2026-11-26",
-      "cantidad": 3,
-      "monto": 225
-    },
-    {
-      "codProducto": "ANC00103",
-      "producto": "PARRILLA TRUCHA",
-      "categoria": "FUERTES",
-      "fecha": "2026-11-26",
-      "cantidad": 2,
-      "monto": 300
-    },
-    {
-      "codProducto": "ANC00098",
-      "producto": "PARRILLA KEPERI",
-      "categoria": "FUERTES",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 140
-    },
-    {
-      "codProducto": "ANC00018",
-      "producto": "CHIRIMOYA ALEGRE",
-      "categoria": "COCTELES",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 50
-    },
-    {
-      "codProducto": "ANC00024",
-      "producto": "CRISTALINO DE TUMBO",
-      "categoria": "COCTELES",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 50
-    },
-    {
-      "codProducto": "ANC00380",
-      "producto": "COPA TRIVARIETAL TINTO - MAGNUS",
-      "categoria": "VINOS",
-      "fecha": "2026-11-26",
-      "cantidad": 2,
-      "monto": 150
-    },
-    {
-      "codProducto": "ANC00170",
-      "producto": "COPA KOHLBERG - ROSE",
-      "categoria": "VINOS POR COPA",
-      "fecha": "2026-11-26",
-      "cantidad": 2,
-      "monto": 80
-    },
-    {
-      "codProducto": "ANC00001",
-      "producto": "AGUA C/G",
-      "categoria": "AGUAS",
-      "fecha": "2026-11-26",
-      "cantidad": 6,
-      "monto": 90
-    },
-    {
-      "codProducto": "ANC00105",
-      "producto": "COCA COLA SIN AZUCAR",
-      "categoria": "GASEOSA",
-      "fecha": "2026-11-26",
-      "cantidad": 2,
-      "monto": 30
-    },
-    {
-      "codProducto": "ANC00325",
-      "producto": "TABLA ANCESTRAL",
-      "categoria": "ENTRADAS",
-      "fecha": "2026-11-26",
-      "cantidad": 2,
-      "monto": 240
-    },
-    {
-      "codProducto": "ANC00090",
-      "producto": "CHULETON (Kg)",
-      "categoria": "FUERTES",
-      "fecha": "2026-11-26",
-      "cantidad": 0.7,
-      "monto": 280
-    },
-    {
-      "codProducto": "ANC00093",
-      "producto": "KEPERI AHUMADO",
-      "categoria": "FUERTES",
-      "fecha": "2026-11-26",
-      "cantidad": 2,
-      "monto": 280
-    },
-    {
-      "codProducto": "ANC00095",
-      "producto": "OSSOBUCO A LA BOLIVIANA",
-      "categoria": "FUERTES",
-      "fecha": "2026-11-26",
-      "cantidad": 3,
-      "monto": 480
-    },
-    {
-      "codProducto": "ANC00146",
-      "producto": "TANNAT RAIZ - KOHLBERG",
-      "categoria": "VINOS",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 275
-    },
-    {
-      "codProducto": "ANC00073",
-      "producto": "EXPERIENCIA ANCESTRAL",
-      "categoria": "MENU DEGUSTACION",
-      "fecha": "2026-11-26",
-      "cantidad": 2,
-      "monto": 980
-    },
-    {
-      "codProducto": "ANC00032",
-      "producto": "OLD FASHIONED",
-      "categoria": "COCTELES",
-      "fecha": "2026-11-26",
-      "cantidad": 2,
-      "monto": 100
-    },
-    {
-      "codProducto": "ANC00324",
-      "producto": "TRUCHA CURADA EN PATACÓN",
-      "categoria": "COMIDAS",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 70
-    },
-    {
-      "codProducto": "ANC00331",
-      "producto": "CORDERO A LA CRUZ",
-      "categoria": "COMIDAS",
-      "fecha": "2026-11-26",
-      "cantidad": 2,
-      "monto": 300
-    },
-    {
-      "codProducto": "ANC00281",
-      "producto": "CUARTO PATO CONFITADO",
-      "categoria": "FUERTES",
-      "fecha": "2026-11-26",
-      "cantidad": 2,
-      "monto": 280
-    },
-    {
-      "codProducto": "ANC00031",
-      "producto": "NEGRONI",
-      "categoria": "COCTELES",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 50
-    },
-    {
-      "codProducto": "ANC00112",
-      "producto": "LIMONADA",
-      "categoria": "JUGOS",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 15
-    },
-    {
-      "codProducto": "ANC00008",
-      "producto": "MADERA \"LA KALOR\" GOSE",
-      "categoria": "CERVEZA",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 31
-    },
-    {
-      "codProducto": "ANC00114",
-      "producto": "NARANJA TUMBO",
-      "categoria": "JUGOS",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 15
-    },
-    {
-      "codProducto": "ANC00241",
-      "producto": "CEVICHE DE TRUCHA Y HONGOS",
-      "categoria": "ENTRADAS",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 75
-    },
-    {
-      "codProducto": "ANC00283",
-      "producto": "ALAYA - TELLUS",
-      "categoria": "VINOS",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 235
-    },
-    {
-      "codProducto": "ANC00115",
-      "producto": "NARANJA-TUMBO (BOTELLA)",
-      "categoria": "JUGOS",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 40
-    },
-    {
-      "codProducto": "ANC00092",
-      "producto": "GNOCCHIS CON HONGOS A LA BRASA",
-      "categoria": "FUERTES",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 140
-    },
-    {
-      "codProducto": "ANC00161",
-      "producto": "COPA 1750 - SAV BLANC",
-      "categoria": "VINOS POR COPA",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 45
-    },
-    {
-      "codProducto": "ANC00215",
-      "producto": "EXPRESO MARTINI DE CHOCOLATE",
-      "categoria": "COCTELES",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 50
-    },
-    {
-      "codProducto": "ANC00127",
-      "producto": "SAV BLANC - 1750",
-      "categoria": "VINOS",
-      "fecha": "2026-11-26",
-      "cantidad": 1,
-      "monto": 285
-    },
     {
       "codProducto": "ANC00095",
       "producto": "OSSOBUCO A LA BOLIVIANA",
@@ -9541,24 +9253,24 @@
       "producto": "AGUA C/G",
       "categoria": "AGUAS",
       "fecha": "2026-12-26",
-      "cantidad": 14,
-      "monto": 210
+      "cantidad": 18,
+      "monto": 270
     },
     {
       "codProducto": "ANC00095",
       "producto": "OSSOBUCO A LA BOLIVIANA",
       "categoria": "FUERTES",
       "fecha": "2026-12-26",
-      "cantidad": 3,
-      "monto": 480
+      "cantidad": 4,
+      "monto": 640
     },
     {
       "codProducto": "ANC00281",
       "producto": "CUARTO PATO CONFITADO",
       "categoria": "FUERTES",
       "fecha": "2026-12-26",
-      "cantidad": 4,
-      "monto": 560
+      "cantidad": 5,
+      "monto": 700
     },
     {
       "codProducto": "ANC00018",
@@ -9589,16 +9301,16 @@
       "producto": "UYUNI SOUR",
       "categoria": "COCTELES",
       "fecha": "2026-12-26",
-      "cantidad": 1,
-      "monto": 50
+      "cantidad": 6,
+      "monto": 300
     },
     {
       "codProducto": "ANC00002",
       "producto": "AGUA S/G",
       "categoria": "AGUAS",
       "fecha": "2026-12-26",
-      "cantidad": 8,
-      "monto": 96
+      "cantidad": 21,
+      "monto": 252
     },
     {
       "codProducto": "ANC00241",
@@ -9621,8 +9333,8 @@
       "producto": "PARRILLA KEPERI",
       "categoria": "FUERTES",
       "fecha": "2026-12-26",
-      "cantidad": 2,
-      "monto": 280
+      "cantidad": 3,
+      "monto": 420
     },
     {
       "codProducto": "ANC00242",
@@ -9661,32 +9373,32 @@
       "producto": "PARRILLA TRUCHA",
       "categoria": "FUERTES",
       "fecha": "2026-12-26",
-      "cantidad": 2,
-      "monto": 300
+      "cantidad": 3,
+      "monto": 450
     },
     {
       "codProducto": "ANC00099",
       "producto": "PARRILLA OJO DE BIFE",
       "categoria": "FUERTES",
       "fecha": "2026-12-26",
-      "cantidad": 6,
-      "monto": 960
+      "cantidad": 8,
+      "monto": 1280
     },
     {
       "codProducto": "ANC00331",
       "producto": "CORDERO A LA CRUZ",
       "categoria": "COMIDAS",
       "fecha": "2026-12-26",
-      "cantidad": 4,
-      "monto": 600
+      "cantidad": 6,
+      "monto": 900
     },
     {
       "codProducto": "ANC00207",
       "producto": "BERRIES TONIC",
       "categoria": "COCTELES",
       "fecha": "2026-12-26",
-      "cantidad": 1,
-      "monto": 50
+      "cantidad": 2,
+      "monto": 100
     },
     {
       "codProducto": "ANC00113",
@@ -9701,8 +9413,8 @@
       "producto": "ESPRESSO",
       "categoria": "BEBIDAS CALIENTES",
       "fecha": "2026-12-26",
-      "cantidad": 2,
-      "monto": 30
+      "cantidad": 3,
+      "monto": 45
     },
     {
       "codProducto": "ANC00115",
@@ -9717,16 +9429,16 @@
       "producto": "JAMAICA (BOTELLA)",
       "categoria": "JUGOS",
       "fecha": "2026-12-26",
-      "cantidad": 6,
-      "monto": 240
+      "cantidad": 9,
+      "monto": 360
     },
     {
       "codProducto": "ANC00058",
       "producto": "ALCACHOFAS",
       "categoria": "ENTRADAS",
       "fecha": "2026-12-26",
-      "cantidad": 9,
-      "monto": 675
+      "cantidad": 11,
+      "monto": 825
     },
     {
       "codProducto": "ANC00183",
@@ -9741,32 +9453,32 @@
       "producto": "ANTICUCHO DE POLLO",
       "categoria": "ENTRADAS",
       "fecha": "2026-12-26",
-      "cantidad": 4,
-      "monto": 220
+      "cantidad": 5,
+      "monto": 275
     },
     {
       "codProducto": "ANC00063",
       "producto": "TACO PULLED PORK",
       "categoria": "ENTRADAS",
       "fecha": "2026-12-26",
-      "cantidad": 1,
-      "monto": 70
+      "cantidad": 2,
+      "monto": 140
     },
     {
       "codProducto": "ANC00090",
       "producto": "CHULETON (Kg)",
       "categoria": "FUERTES",
       "fecha": "2026-12-26",
-      "cantidad": 1.47,
-      "monto": 588
+      "cantidad": 3.29,
+      "monto": 1316
     },
     {
       "codProducto": "ANC00092",
       "producto": "GNOCCHIS CON HONGOS A LA BRASA",
       "categoria": "FUERTES",
       "fecha": "2026-12-26",
-      "cantidad": 4,
-      "monto": 560
+      "cantidad": 6,
+      "monto": 840
     },
     {
       "codProducto": "ANC00105",
@@ -9797,8 +9509,8 @@
       "producto": "PAVLOVA DE PIÑA A LA BRASA",
       "categoria": "COMIDAS",
       "fecha": "2026-12-26",
-      "cantidad": 2,
-      "monto": 100
+      "cantidad": 3,
+      "monto": 150
     },
     {
       "codProducto": "ANC00052",
@@ -9829,48 +9541,48 @@
       "producto": "LIMONADA",
       "categoria": "JUGOS",
       "fecha": "2026-12-26",
-      "cantidad": 1,
-      "monto": 15
+      "cantidad": 2,
+      "monto": 30
     },
     {
       "codProducto": "ANC00064",
       "producto": "TARTAR DE RES",
       "categoria": "ENTRADAS",
       "fecha": "2026-12-26",
-      "cantidad": 3,
-      "monto": 210
+      "cantidad": 5,
+      "monto": 350
     },
     {
       "codProducto": "ANC00330",
       "producto": "PESCADO AMAZONICO Y TUMBO",
       "categoria": "COMIDAS",
       "fecha": "2026-12-26",
-      "cantidad": 2,
-      "monto": 280
+      "cantidad": 3,
+      "monto": 420
     },
     {
       "codProducto": "ANC00114",
       "producto": "NARANJA TUMBO",
       "categoria": "JUGOS",
       "fecha": "2026-12-26",
-      "cantidad": 2,
-      "monto": 30
+      "cantidad": 3,
+      "monto": 45
     },
     {
       "codProducto": "ANC00093",
       "producto": "KEPERI AHUMADO",
       "categoria": "FUERTES",
       "fecha": "2026-12-26",
-      "cantidad": 4,
-      "monto": 560
+      "cantidad": 9,
+      "monto": 1260
     },
     {
       "codProducto": "ANC00101",
       "producto": "PECHUGA DE POLLO CROCANTE",
       "categoria": "FUERTES",
       "fecha": "2026-12-26",
-      "cantidad": 7,
-      "monto": 910
+      "cantidad": 8,
+      "monto": 1040
     },
     {
       "codProducto": "ANC00049",
@@ -9885,16 +9597,16 @@
       "producto": "TUETANO BRULEE",
       "categoria": "DULCES",
       "fecha": "2026-12-26",
-      "cantidad": 1,
-      "monto": 50
+      "cantidad": 2,
+      "monto": 100
     },
     {
       "codProducto": "ANC00046",
       "producto": "CHOCOLATE",
       "categoria": "DULCES",
       "fecha": "2026-12-26",
-      "cantidad": 5,
-      "monto": 250
+      "cantidad": 6,
+      "monto": 300
     },
     {
       "codProducto": "ANC00080",
@@ -9949,8 +9661,8 @@
       "producto": "BURGER DE NIÑOS",
       "categoria": "MENÚ DE NIÑOS",
       "fecha": "2026-12-26",
-      "cantidad": 1,
-      "monto": 50
+      "cantidad": 2,
+      "monto": 100
     },
     {
       "codProducto": "ANC00135",
@@ -9959,6 +9671,126 @@
       "fecha": "2026-12-26",
       "cantidad": 1,
       "monto": 300
+    },
+    {
+      "codProducto": "ANC00004",
+      "producto": "BENDITA HOPPY",
+      "categoria": "CERVEZA",
+      "fecha": "2026-12-26",
+      "cantidad": 2,
+      "monto": 54
+    },
+    {
+      "codProducto": "ANC00325",
+      "producto": "TABLA ANCESTRAL",
+      "categoria": "ENTRADAS",
+      "fecha": "2026-12-26",
+      "cantidad": 1,
+      "monto": 120
+    },
+    {
+      "codProducto": "ANC00073",
+      "producto": "EXPERIENCIA ANCESTRAL",
+      "categoria": "MENU DEGUSTACION",
+      "fecha": "2026-12-26",
+      "cantidad": 8,
+      "monto": 3920
+    },
+    {
+      "codProducto": "ANC00380",
+      "producto": "COPA TRIVARIETAL TINTO - MAGNUS",
+      "categoria": "VINOS",
+      "fecha": "2026-12-26",
+      "cantidad": 3,
+      "monto": 225
+    },
+    {
+      "codProducto": "ANC00015",
+      "producto": "BLOODY MARY DE TOCINO",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-26",
+      "cantidad": 1,
+      "monto": 50
+    },
+    {
+      "codProducto": "ANC00200",
+      "producto": "GOLDEN RUSH",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-26",
+      "cantidad": 1,
+      "monto": 50
+    },
+    {
+      "codProducto": "ANC00023",
+      "producto": "COCTELITO DE TUMBO",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-26",
+      "cantidad": 1,
+      "monto": 40
+    },
+    {
+      "codProducto": "ANC00354",
+      "producto": "COPA LOCURA 5.1.1. - MAGNUS",
+      "categoria": "VINOS",
+      "fecha": "2026-12-26",
+      "cantidad": 2,
+      "monto": 110
+    },
+    {
+      "codProducto": "ANC00387",
+      "producto": "COPA SUMMUN CABERNET 2026 - BARBACANA",
+      "categoria": "VINOS",
+      "fecha": "2026-12-26",
+      "cantidad": 1,
+      "monto": 50
+    },
+    {
+      "codProducto": "ANC00401",
+      "producto": "COPA CORTE DE FINCA CABERNET FRANC, RUBY CABERNET, TANNAT, MARSELAN - CAÑON ESCONDIDO",
+      "categoria": "VINOS",
+      "fecha": "2026-12-26",
+      "cantidad": 1,
+      "monto": 40
+    },
+    {
+      "codProducto": "ANC00020",
+      "producto": "CHUFLAY",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-26",
+      "cantidad": 1,
+      "monto": 40
+    },
+    {
+      "codProducto": "ANC00152",
+      "producto": "MALBEC CALADOC - KUHLMANN",
+      "categoria": "VINOS",
+      "fecha": "2026-12-26",
+      "cantidad": 2,
+      "monto": 400
+    },
+    {
+      "codProducto": "ANC00081",
+      "producto": "PORCION PAPAS",
+      "categoria": "GUARNICIONES",
+      "fecha": "2026-12-26",
+      "cantidad": 1,
+      "monto": 40
+    },
+    {
+      "codProducto": "ANC00070",
+      "producto": "ARVEJAS CHINAS",
+      "categoria": "GUARNICIONES",
+      "fecha": "2026-12-26",
+      "cantidad": 2,
+      "monto": 80
+    },
+    {
+      "codProducto": "ANC00048",
+      "producto": "ESPRESSO DOBLE",
+      "categoria": "BEBIDAS CALIENTES",
+      "fecha": "2026-12-26",
+      "cantidad": 1,
+      "monto": 20
     }
   ]
 }

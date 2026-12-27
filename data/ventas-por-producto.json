@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:13:52.865Z",
+  "generatedAt": "2026-12-27T22:55:16.857Z",
   "fuente": "API iZi Soluciones (facturas + items-inventarios), sucursal Ancestral (79344)",
   "rango": {
     "desde": "2026-11-27",
@@ -9893,16 +9893,16 @@
       "producto": "COCA COLA",
       "categoria": "GASEOSA",
       "fecha": "2026-12-27",
-      "cantidad": 2,
-      "monto": 30
+      "cantidad": 3,
+      "monto": 45
     },
     {
       "codProducto": "ANC00058",
       "producto": "ALCACHOFAS",
       "categoria": "ENTRADAS",
       "fecha": "2026-12-27",
-      "cantidad": 4,
-      "monto": 300
+      "cantidad": 5,
+      "monto": 375
     },
     {
       "codProducto": "ANC00324",
@@ -9917,24 +9917,24 @@
       "producto": "KEPERI AHUMADO",
       "categoria": "FUERTES",
       "fecha": "2026-12-27",
-      "cantidad": 11,
-      "monto": 1540
+      "cantidad": 14,
+      "monto": 1960
     },
     {
       "codProducto": "ANC00095",
       "producto": "OSSOBUCO A LA BOLIVIANA",
       "categoria": "FUERTES",
       "fecha": "2026-12-27",
-      "cantidad": 5,
-      "monto": 800
+      "cantidad": 7,
+      "monto": 1120
     },
     {
       "codProducto": "ANC00099",
       "producto": "PARRILLA OJO DE BIFE",
       "categoria": "FUERTES",
       "fecha": "2026-12-27",
-      "cantidad": 11,
-      "monto": 1760
+      "cantidad": 12,
+      "monto": 1920
     },
     {
       "codProducto": "ANC00081",
@@ -9949,8 +9949,8 @@
       "producto": "JAMAICA (BOTELLA)",
       "categoria": "JUGOS",
       "fecha": "2026-12-27",
-      "cantidad": 2,
-      "monto": 80
+      "cantidad": 3,
+      "monto": 120
     },
     {
       "codProducto": "ANC00167",
@@ -9973,8 +9973,8 @@
       "producto": "FLAN",
       "categoria": "DULCES",
       "fecha": "2026-12-27",
-      "cantidad": 3,
-      "monto": 150
+      "cantidad": 4,
+      "monto": 200
     },
     {
       "codProducto": "ANC00065",
@@ -9989,24 +9989,24 @@
       "producto": "ANTICUCHO DE POLLO",
       "categoria": "ENTRADAS",
       "fecha": "2026-12-27",
-      "cantidad": 2,
-      "monto": 110
+      "cantidad": 3,
+      "monto": 165
     },
     {
       "codProducto": "ANC00331",
       "producto": "CORDERO A LA CRUZ",
       "categoria": "COMIDAS",
       "fecha": "2026-12-27",
-      "cantidad": 1,
-      "monto": 150
+      "cantidad": 3,
+      "monto": 450
     },
     {
       "codProducto": "ANC00098",
       "producto": "PARRILLA KEPERI",
       "categoria": "FUERTES",
       "fecha": "2026-12-27",
-      "cantidad": 2,
-      "monto": 280
+      "cantidad": 5,
+      "monto": 700
     },
     {
       "codProducto": "ANC00249",
@@ -10029,8 +10029,8 @@
       "producto": "AGUA S/G",
       "categoria": "AGUAS",
       "fecha": "2026-12-27",
-      "cantidad": 4,
-      "monto": 48
+      "cantidad": 5,
+      "monto": 60
     },
     {
       "codProducto": "ANC00023",
@@ -10045,24 +10045,24 @@
       "producto": "PAVLOVA DE PIÑA A LA BRASA",
       "categoria": "COMIDAS",
       "fecha": "2026-12-27",
-      "cantidad": 2,
-      "monto": 100
+      "cantidad": 4,
+      "monto": 200
     },
     {
       "codProducto": "ANC00057",
       "producto": "TUETANO BRULEE",
       "categoria": "DULCES",
       "fecha": "2026-12-27",
-      "cantidad": 2,
-      "monto": 100
+      "cantidad": 4,
+      "monto": 200
     },
     {
       "codProducto": "ANC00046",
       "producto": "CHOCOLATE",
       "categoria": "DULCES",
       "fecha": "2026-12-27",
-      "cantidad": 3,
-      "monto": 150
+      "cantidad": 4,
+      "monto": 200
     },
     {
       "codProducto": "ANC00064",
@@ -10077,8 +10077,8 @@
       "producto": "PESCADO AMAZONICO Y TUMBO",
       "categoria": "COMIDAS",
       "fecha": "2026-12-27",
-      "cantidad": 1,
-      "monto": 140
+      "cantidad": 2,
+      "monto": 280
     },
     {
       "codProducto": "ANC00178",
@@ -10093,8 +10093,8 @@
       "producto": "UYUNI SOUR",
       "categoria": "COCTELES",
       "fecha": "2026-12-27",
-      "cantidad": 1,
-      "monto": 50
+      "cantidad": 2,
+      "monto": 100
     },
     {
       "codProducto": "ANC00325",
@@ -10109,8 +10109,8 @@
       "producto": "PECHUGA DE POLLO CROCANTE",
       "categoria": "FUERTES",
       "fecha": "2026-12-27",
-      "cantidad": 1,
-      "monto": 130
+      "cantidad": 2,
+      "monto": 260
     },
     {
       "codProducto": "ANC00329",
@@ -10125,8 +10125,8 @@
       "producto": "COPA SUMMUN CABERNET 2026 - BARBACANA",
       "categoria": "VINOS",
       "fecha": "2026-12-27",
-      "cantidad": 3,
-      "monto": 150
+      "cantidad": 4,
+      "monto": 200
     },
     {
       "codProducto": "ANC00038",
@@ -10149,15 +10149,111 @@
       "producto": "NARANJA-TUMBO (BOTELLA)",
       "categoria": "JUGOS",
       "fecha": "2026-12-27",
-      "cantidad": 2,
-      "monto": 80
+      "cantidad": 5,
+      "monto": 200
     },
     {
       "codProducto": "ANC00047",
       "producto": "ESPRESSO",
       "categoria": "BEBIDAS CALIENTES",
       "fecha": "2026-12-27",
-      "cantidad": 4,
+      "cantidad": 5,
+      "monto": 75
+    },
+    {
+      "codProducto": "ANC00007",
+      "producto": "HUARI",
+      "categoria": "CERVEZA",
+      "fecha": "2026-12-27",
+      "cantidad": 1,
+      "monto": 33
+    },
+    {
+      "codProducto": "ANC00241",
+      "producto": "CEVICHE DE TRUCHA Y HONGOS",
+      "categoria": "ENTRADAS",
+      "fecha": "2026-12-27",
+      "cantidad": 1,
+      "monto": 75
+    },
+    {
+      "codProducto": "ANC00063",
+      "producto": "TACO PULLED PORK",
+      "categoria": "ENTRADAS",
+      "fecha": "2026-12-27",
+      "cantidad": 2,
+      "monto": 140
+    },
+    {
+      "codProducto": "ANC00103",
+      "producto": "PARRILLA TRUCHA",
+      "categoria": "FUERTES",
+      "fecha": "2026-12-27",
+      "cantidad": 1,
+      "monto": 150
+    },
+    {
+      "codProducto": "ANC00020",
+      "producto": "CHUFLAY",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-27",
+      "cantidad": 2,
+      "monto": 80
+    },
+    {
+      "codProducto": "ANC00112",
+      "producto": "LIMONADA",
+      "categoria": "JUGOS",
+      "fecha": "2026-12-27",
+      "cantidad": 1,
+      "monto": 15
+    },
+    {
+      "codProducto": "ANC00069",
+      "producto": "PECHUGA DE NIÑOS",
+      "categoria": "MENÚ DE NIÑOS",
+      "fecha": "2026-12-27",
+      "cantidad": 2,
+      "monto": 100
+    },
+    {
+      "codProducto": "ANC00130",
+      "producto": "BONARDA \"PIONERO\" - ARANJUEZ",
+      "categoria": "VINOS",
+      "fecha": "2026-12-27",
+      "cantidad": 1,
+      "monto": 235
+    },
+    {
+      "codProducto": "ANC00078",
+      "producto": "MENU 3 TIEMPOS",
+      "categoria": "EVENTOS",
+      "fecha": "2026-12-27",
+      "cantidad": 15,
+      "monto": 3420
+    },
+    {
+      "codProducto": "ANC00366",
+      "producto": "SERVICIO DE BEBIDAS SIN ALCOHOL",
+      "categoria": "BEBIDAS SIN ALCOHOL",
+      "fecha": "2026-12-27",
+      "cantidad": 15,
+      "monto": 675
+    },
+    {
+      "codProducto": "ANC00207",
+      "producto": "BERRIES TONIC",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-27",
+      "cantidad": 1,
+      "monto": 50
+    },
+    {
+      "codProducto": "ANC00183",
+      "producto": "PANZA FRITA",
+      "categoria": "ENTRADAS",
+      "fecha": "2026-12-27",
+      "cantidad": 1,
       "monto": 60
     },
     {

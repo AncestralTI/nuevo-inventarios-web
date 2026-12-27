@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:13:51.151Z",
+  "generatedAt": "2026-12-27T22:55:13.730Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-27"
@@ -131,14 +131,14 @@
       "weekYear": "202652",
       "invMenos7": 50,
       "compras": 18,
-      "vtasIzi": 16,
+      "vtasIzi": 19,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 16,
+      "vtasTot": 19,
       "inv": null,
-      "cierre": 52,
+      "cierre": 49,
       "dif": null
     },
     {
@@ -356,14 +356,14 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 96,
-      "vtasIzi": 69,
+      "vtasIzi": 70,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 69,
+      "vtasTot": 70,
       "inv": null,
-      "cierre": 27,
+      "cierre": 26,
       "dif": null
     },
     {
@@ -374,11 +374,11 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 7,
+      "vtasAnc": 8,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 8,
       "inv": null,
-      "cierre": 163,
+      "cierre": 162,
       "dif": null
     },
     {
@@ -416,14 +416,14 @@
       "weekYear": "202652",
       "invMenos7": 82,
       "compras": 72,
-      "vtasIzi": 36,
+      "vtasIzi": 39,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 36,
+      "vtasTot": 39,
       "inv": null,
-      "cierre": 118,
+      "cierre": 115,
       "dif": null
     },
     {
@@ -536,14 +536,14 @@
       "weekYear": "202652",
       "invMenos7": 131,
       "compras": 72,
-      "vtasIzi": 5,
+      "vtasIzi": 6,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 5,
+      "vtasTot": 6,
       "inv": null,
-      "cierre": 198,
+      "cierre": 197,
       "dif": null
     },
     {
@@ -569,9 +569,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 5,
+      "vtasAnc": 6,
       "salidas": 0,
-      "vtasTot": 5,
+      "vtasTot": 6,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -746,12 +746,12 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 31,
-      "vtasIzi": 50,
+      "vtasIzi": 53,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 50,
+      "vtasTot": 53,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -8319,6 +8319,20 @@
       "dif": null
     },
     {
+      "producto": "Agua",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 49,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "Cerveza Huari",
       "fecha": "2026-12-27",
       "dia": "dom",
@@ -8337,12 +8351,12 @@
       "fecha": "2026-12-27",
       "dia": "dom",
       "compras": 0,
-      "vtas": 6,
+      "vtas": 7,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 27,
+      "invEsperado": 26,
       "invIniFin": null,
       "dif": null
     },
@@ -8354,9 +8368,9 @@
       "vtas": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 2,
+      "vtasAnc": 3,
       "salidas": 0,
-      "invEsperado": 163,
+      "invEsperado": 162,
       "invIniFin": null,
       "dif": null
     },
@@ -8379,12 +8393,12 @@
       "fecha": "2026-12-27",
       "dia": "dom",
       "compras": 0,
-      "vtas": 6,
+      "vtas": 9,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "invEsperado": 118,
+      "invEsperado": 115,
       "invIniFin": null,
       "dif": null
     },
@@ -8431,11 +8445,39 @@
       "dif": null
     },
     {
+      "producto": "Guaraná Antártica",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 197,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "HUARI",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 1,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "Refresco Artesanal",
       "fecha": "2026-12-27",
       "dia": "dom",
       "compras": 0,
-      "vtas": 2,
+      "vtas": 5,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
@@ -10191,7 +10233,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 263.75
+        "valor": 274.75
       }
     ],
     "Vtas Ext.": [
@@ -10269,7 +10311,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 350.75
+        "valor": 363.75
       }
     ],
     "Compras": [
@@ -10305,11 +10347,11 @@
     "filasInventariosOmuh": 590,
     "filasCompras": 1748,
     "filasSalidas": 144,
-    "filasVentasIzi": 7454,
+    "filasVentasIzi": 7482,
     "filasVentasPY": 12363,
     "filasExtras": 22818,
-    "filasMovInv": 353,
-    "filasVentasAncIzi": 5191,
+    "filasMovInv": 356,
+    "filasVentasAncIzi": 5235,
     "warnings": []
   }
 }

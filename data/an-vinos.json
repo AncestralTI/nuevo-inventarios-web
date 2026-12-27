@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:13:08.393Z",
+  "generatedAt": "2026-12-27T22:54:22.940Z",
   "rangoFechas": {
     "desde": "2026-10-19",
     "hasta": "2026-12-27"
@@ -225,9 +225,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 3,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "1750 - TANNAT",
@@ -253,9 +253,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 3,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "1750-SUBLIME",
@@ -281,7 +281,7 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -295,9 +295,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 2,
       "cierre": 0,
-      "dif": null
+      "dif": 2
     },
     {
       "producto": "ALMA OCULTA - FORTIFICADO BLANCO",
@@ -309,9 +309,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 1,
       "cierre": 1,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "ALMA OCULTA - FORTIFICADO TINTO",
@@ -323,9 +323,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 1,
       "cierre": 1,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "ALTOSAMA - BRUT",
@@ -335,11 +335,11 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 6,
-      "dif": null
+      "salidas": 3,
+      "vtasTot": 3,
+      "inv": 5,
+      "cierre": 3,
+      "dif": 2
     },
     {
       "producto": "AMOR FATI - TELLUS",
@@ -351,9 +351,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 4,
       "cierre": 4,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "ARANJUEZ - JUAN CRUZ",
@@ -365,9 +365,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 4,
       "cierre": 4,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "ARANJUEZ / TANNAT \"ORIGEN\"",
@@ -379,9 +379,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
-      "inv": null,
+      "inv": 1,
       "cierre": 1,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "BARBACANA - SYRAH",
@@ -421,9 +421,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 5,
       "cierre": 5,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "BENDITA HOPPY",
@@ -435,9 +435,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 2,
-      "inv": null,
+      "inv": 6,
       "cierre": 20,
-      "dif": null
+      "dif": -14
     },
     {
       "producto": "BENDITA IPA",
@@ -449,9 +449,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 16,
       "cierre": 16,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "BENDITA PILS",
@@ -463,9 +463,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
-      "inv": null,
+      "inv": 11,
       "cierre": 11,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "BLANC DE NOIR - CEPA DE ORO",
@@ -477,9 +477,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 4,
       "cierre": 4,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "BLANCO - MUGA",
@@ -491,23 +491,23 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 3,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "BONARDA \"PIONERO\" - ARANJUEZ",
       "weekYear": "202652",
       "invMenos7": 0,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
+      "salidas": 1,
+      "vtasTot": 2,
+      "inv": 4,
       "cierre": 0,
-      "dif": null
+      "dif": 4
     },
     {
       "producto": "BRUT NATURE - ALTO SAMA",
@@ -519,9 +519,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 3,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "CAB- FRANC ROSE - CASA SOLUM",
@@ -533,7 +533,7 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -547,9 +547,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
-      "inv": null,
+      "inv": 3,
       "cierre": 0,
-      "dif": null
+      "dif": 3
     },
     {
       "producto": "CABERNET FRANC - CRUCE DEL ZORRO",
@@ -561,9 +561,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 1,
       "cierre": 1,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "CABERNET FRANC 2024 - CAÑON ESCONDIDO",
@@ -589,9 +589,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 4,
       "cierre": 4,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "CANDADO PORTÓN MERLOT 2022 - COLECCIÓN DE AUTOR",
@@ -603,9 +603,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
-      "inv": null,
+      "inv": 1,
       "cierre": 1,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "CAÑON ESCONDIDO - RED BLEND",
@@ -617,9 +617,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 1,
       "cierre": 1,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "CAÑON ESCONDIDO - TANNAT",
@@ -631,9 +631,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 3,
-      "inv": null,
+      "inv": 10,
       "cierre": 10,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "CEPA DE ORO - MISIONERA",
@@ -673,9 +673,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 6,
       "cierre": 6,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "CHARDONNAY - APALTAGUA",
@@ -687,9 +687,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 2,
       "cierre": 2,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "CHARDONNAY, SAV. BLANC - LANDSÚA",
@@ -701,9 +701,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 1,
       "cierre": 1,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "CONDE DE HARO",
@@ -990,11 +990,11 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 8,
+      "vtas": 9,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 8,
+      "vtasTot": 9,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1121,7 +1121,7 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1135,9 +1135,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 2,
       "cierre": 2,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "CREATION - GROSSET",
@@ -1163,9 +1163,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 3,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "CRISTO AYMARA MALBEC 2023 - COLECCIÓN DE AUTOR",
@@ -1177,9 +1177,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 2,
       "cierre": 2,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "CRUCE DEL ZORRO-PETIT VERDOT",
@@ -1191,7 +1191,7 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1205,9 +1205,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 2,
       "cierre": 2,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "DESCORCHE",
@@ -1233,7 +1233,7 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1247,7 +1247,7 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1261,7 +1261,7 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1289,7 +1289,7 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1303,9 +1303,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
-      "inv": null,
+      "inv": 6,
       "cierre": 6,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "HOPPY BARRIL",
@@ -1326,14 +1326,14 @@
       "weekYear": "202652",
       "invMenos7": 0,
       "compras": 48,
-      "vtas": 5,
+      "vtas": 6,
       "vtasExt": 8,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 13,
-      "inv": null,
-      "cierre": 35,
-      "dif": null
+      "vtasTot": 14,
+      "inv": 34,
+      "cierre": 34,
+      "dif": 0
     },
     {
       "producto": "IMPOREÑA - CEPA DE ORO",
@@ -1345,9 +1345,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 4,
       "cierre": 4,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "IMPOREÑA - YOKICH",
@@ -1359,7 +1359,7 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1373,9 +1373,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 0,
-      "dif": null
+      "dif": 3
     },
     {
       "producto": "JARDIN OCULTO - MOSCATEL",
@@ -1387,7 +1387,7 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1401,9 +1401,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 5,
       "cierre": 5,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "JARDIN OCULTO - VISCHOQUEÑA BLANC DE NOIR",
@@ -1415,9 +1415,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 9,
       "cierre": 9,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "KOHLBERG - FLAMANT ROSE",
@@ -1427,10 +1427,10 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 1,
+      "salidas": 1,
+      "vtasTot": 1,
+      "inv": 0,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -1443,9 +1443,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 2,
       "cierre": 2,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "KUHLLMANN- MALBEC",
@@ -1485,9 +1485,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 2,
       "cierre": 2,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "LOCO POR TI VISCHOQUEÑA 2024 - COLECCIÓN DE AUTOR",
@@ -1499,9 +1499,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 2,
       "cierre": 2,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "LOCURA 5.1.1. - MAGNUS",
@@ -1511,11 +1511,11 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 8,
-      "dif": null
+      "salidas": 1,
+      "vtasTot": 1,
+      "inv": 7,
+      "cierre": 7,
+      "dif": 0
     },
     {
       "producto": "MADERA \"LA KALOR\" GOSE",
@@ -1527,9 +1527,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 9,
       "cierre": 9,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MADERA DOMINGA",
@@ -1541,9 +1541,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 13,
       "cierre": 13,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MAGNUS - MERLOT",
@@ -1555,9 +1555,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 4,
       "cierre": 4,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MAGNUS SANGIOVESE",
@@ -1569,9 +1569,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
-      "inv": null,
+      "inv": 4,
       "cierre": 4,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MALBEC CALADOC - KUHLMANN",
@@ -1581,10 +1581,10 @@
       "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 2,
-      "inv": null,
-      "cierre": 1,
+      "salidas": 1,
+      "vtasTot": 3,
+      "inv": 0,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -1597,9 +1597,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 5,
-      "inv": null,
+      "inv": 11,
       "cierre": 11,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MDLV - TRI VARIETAL",
@@ -1625,9 +1625,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 4,
       "cierre": 4,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MISIONERA - YOKICH",
@@ -1639,9 +1639,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 3,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MOSCATEL - TIERRA ROJA",
@@ -1653,9 +1653,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 1,
       "cierre": 1,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MOSCATEL PINOT BLANC - CASA SOLUM",
@@ -1667,9 +1667,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
-      "inv": null,
+      "inv": 9,
       "cierre": 9,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MOSCATEL RESERVA - MARQUEZ DE LA VIÑA",
@@ -1681,9 +1681,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 3,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MUGA - RESERVA",
@@ -1695,9 +1695,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 3,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "MUNDO CUADRADO CABERNET SAUVIGNON 2023 - COLECCIÓN DE AUTOR",
@@ -1709,9 +1709,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 1,
-      "dif": null
+      "dif": 2
     },
     {
       "producto": "NARANJO - CEPA DE ORO",
@@ -1721,11 +1721,11 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 2,
-      "dif": null
+      "salidas": 1,
+      "vtasTot": 1,
+      "inv": 1,
+      "cierre": 1,
+      "dif": 0
     },
     {
       "producto": "PEDRO XIMENEZ - LANDSÚA",
@@ -1737,9 +1737,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 4,
       "cierre": 4,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "PIPA SYRAH 2022 - COLECCIÓN DE AUTOR",
@@ -1751,9 +1751,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 2,
       "cierre": 2,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "POTOSINA 4000",
@@ -1793,9 +1793,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 3,
-      "inv": null,
+      "inv": 8,
       "cierre": 8,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "REBELION ALBA WEIZEN",
@@ -1807,9 +1807,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 6,
       "cierre": 6,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "REBELION OBSESSION IPA",
@@ -1821,9 +1821,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 8,
       "cierre": 8,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "SAN MIGUEL MATILDA PALE ALE",
@@ -1835,9 +1835,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 7,
       "cierre": 7,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "SAN MIGUEL SOLSTICIO",
@@ -1849,9 +1849,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 6,
       "cierre": 6,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "SAV BLANC - 1750",
@@ -1863,9 +1863,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 5,
       "cierre": 5,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "SERVICIO DE BRINDIS",
@@ -1891,9 +1891,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 1,
       "cierre": 1,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "SOLUM PET-NAT",
@@ -1919,7 +1919,7 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 3,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1931,11 +1931,11 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 4,
-      "dif": null
+      "salidas": 3,
+      "vtasTot": 3,
+      "inv": 1,
+      "cierre": 1,
+      "dif": 0
     },
     {
       "producto": "SUMMUN MALBEC 2026 - BARBACANA",
@@ -1947,7 +1947,7 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 0,
       "cierre": 0,
       "dif": null
     },
@@ -1961,9 +1961,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 5,
       "cierre": 5,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "SYRAH - KHOLBERG",
@@ -1975,9 +1975,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 3,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "SYRAH - TERRA ANCESTRAL",
@@ -1989,9 +1989,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 2,
-      "inv": null,
+      "inv": 3,
       "cierre": 0,
-      "dif": null
+      "dif": 3
     },
     {
       "producto": "TANNAT LADO B - JARDIN OCULTO",
@@ -2003,9 +2003,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 8,
       "cierre": 8,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "TANNAT RAIZ - KOHLBERG",
@@ -2015,10 +2015,10 @@
       "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 2,
-      "inv": null,
-      "cierre": 1,
+      "salidas": 1,
+      "vtasTot": 3,
+      "inv": 0,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -2031,9 +2031,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 3,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "TRIVARIETAL BLANCO - CAMPOS",
@@ -2045,9 +2045,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 3,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "TRIVARIETAL TINTO - MAGNUS",
@@ -2057,11 +2057,11 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 3,
-      "dif": null
+      "salidas": 1,
+      "vtasTot": 1,
+      "inv": 2,
+      "cierre": 2,
+      "dif": 0
     },
     {
       "producto": "UNICO - CAMPOS DE SOLANA",
@@ -2073,9 +2073,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 1,
       "cierre": 1,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "UYUNI",
@@ -2101,23 +2101,23 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 1,
       "cierre": 1,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "VISCHOQUEÑA - DON CRISTIAN TIERRA ROJA",
       "weekYear": "202652",
-      "invMenos7": 3,
+      "invMenos7": 1,
       "compras": 0,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
-      "cierre": 3,
-      "dif": null
+      "inv": 1,
+      "cierre": 1,
+      "dif": 0
     },
     {
       "producto": "VISCHOQUEÑA - SAN FRANCISCO",
@@ -2129,9 +2129,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 1,
       "cierre": 1,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "VISCHOQUEÑA - YOKICH",
@@ -2157,9 +2157,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
-      "inv": null,
+      "inv": 3,
       "cierre": 3,
-      "dif": null
+      "dif": 0
     },
     {
       "producto": "1750 - SYRAH ROSE",
@@ -4061,9 +4061,9 @@
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 3,
-      "inv": 3,
+      "inv": 1,
       "cierre": 1,
-      "dif": 2
+      "dif": 0
     },
     {
       "producto": "VISCHOQUEÑA - SAN FRANCISCO",
@@ -19678,6 +19678,19 @@
   ],
   "detalleDiario": [
     {
+      "producto": "ALTOSAMA - BRUT",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "BENDITA HOPPY",
       "fecha": "2026-12-22",
       "dia": "mar",
@@ -19808,6 +19821,19 @@
       "dif": null
     },
     {
+      "producto": "SUMMUN  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "fecha": "2026-12-22",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "TANNAT RAIZ - KOHLBERG",
       "fecha": "2026-12-22",
       "dia": "mar",
@@ -19815,8 +19841,8 @@
       "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 1,
+      "salidas": 1,
+      "invEsperado": 0,
       "invIniFin": null,
       "dif": null
     },
@@ -19828,8 +19854,8 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "invEsperado": 6,
+      "salidas": 1,
+      "invEsperado": 4,
       "invIniFin": null,
       "dif": null
     },
@@ -19912,6 +19938,19 @@
       "dif": null
     },
     {
+      "producto": "KOHLBERG - FLAMANT ROSE",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "MARSELAN - ARSAL",
       "fecha": "2026-12-23",
       "dia": "mié",
@@ -19960,6 +19999,32 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "TRIVARIETAL TINTO - MAGNUS",
+      "fecha": "2026-12-23",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 2,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "ALTOSAMA - BRUT",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 3,
       "invIniFin": null,
       "dif": null
     },
@@ -20081,6 +20146,19 @@
       "dif": null
     },
     {
+      "producto": "LOCURA 5.1.1. - MAGNUS",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 7,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "MALBEC CALADOC - KUHLMANN",
       "fecha": "2026-12-26",
       "dia": "sáb",
@@ -20088,7 +20166,20 @@
       "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
+      "salidas": 1,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "NARANJO - CEPA DE ORO",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
       "invEsperado": 1,
       "invIniFin": null,
       "dif": null
@@ -20107,17 +20198,69 @@
       "dif": null
     },
     {
+      "producto": "SUMMUN  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 2,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "BONARDA \"PIONERO\" - ARANJUEZ",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 0,
+      "invIniFin": 4,
+      "dif": 4
+    },
+    {
       "producto": "COPA SUMMUN CABERNET 2026 - BARBACANA",
       "fecha": "2026-12-27",
       "dia": "dom",
       "compras": 0,
-      "vtas": 3,
+      "vtas": 4,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 0,
       "invIniFin": null,
       "dif": null
+    },
+    {
+      "producto": "HUARI",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 34,
+      "invIniFin": 34,
+      "dif": 0
+    },
+    {
+      "producto": "SUMMUN  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "fecha": "2026-12-27",
+      "dia": "dom",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 1,
+      "invIniFin": 1,
+      "dif": 0
     },
     {
       "producto": "ALTOSAMA - BRUT",
@@ -21314,7 +21457,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 53
+        "valor": 56
       }
     ],
     "Vtas Ext": [
@@ -21392,7 +21535,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 61
+        "valor": 77
       }
     ],
     "Salidas": [
@@ -21418,7 +21561,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 0
+        "valor": 13
       }
     ],
     "Compras": [
@@ -21450,12 +21593,12 @@
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasApertura": 1584,
-    "filasInventariosGs": 4819,
+    "filasApertura": 1597,
+    "filasInventariosGs": 4914,
     "filasCompras": 2697,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5191,
-    "filasMovInv": 340,
+    "filasVentasIzi": 5235,
+    "filasMovInv": 343,
     "filasDimProducto": 483,
     "warnings": []
   }

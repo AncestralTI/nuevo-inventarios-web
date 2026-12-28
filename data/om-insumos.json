@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T22:54:55.920Z",
+  "generatedAt": "2026-12-28T02:34:34.785Z",
   "rangoFechas": {
-    "desde": "2026-10-19",
-    "hasta": "2026-12-27"
+    "desde": "2026-10-26",
+    "hasta": "2026-12-28"
   },
   "insumos": [
     "Carne Molida 130g",
@@ -10,6 +10,7 @@
     "Pesca Amazonica"
   ],
   "semanas": [
+    "202653",
     "202652",
     "202651",
     "202650",
@@ -18,10 +19,14 @@
     "202647",
     "202646",
     "202645",
-    "202644",
-    "202643"
+    "202644"
   ],
   "semanasInfo": [
+    {
+      "weekYear": "202653",
+      "desde": "2026-12-28",
+      "hasta": "2027-01-03"
+    },
     {
       "weekYear": "202652",
       "desde": "2026-12-21",
@@ -66,27 +71,73 @@
       "weekYear": "202644",
       "desde": "2026-10-26",
       "hasta": "2026-11-01"
-    },
-    {
-      "weekYear": "202643",
-      "desde": "2026-10-19",
-      "hasta": "2026-10-25"
     }
   ],
   "resumenSemanal": [
     {
       "insumo": "Carne Molida 130g",
+      "weekYear": "202653",
+      "invMenos7": null,
+      "compras": 0,
+      "vtasIzi": 0,
+      "vtasAnc": 0,
+      "vtasPY": 0,
+      "vtasExt": 0,
+      "vtasVegg": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "insumo": "Pechuga de Pollo",
+      "weekYear": "202653",
+      "invMenos7": null,
+      "compras": 0,
+      "vtasIzi": 0,
+      "vtasAnc": 0,
+      "vtasPY": 0,
+      "vtasExt": 0,
+      "vtasVegg": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "insumo": "Pesca Amazonica",
+      "weekYear": "202653",
+      "invMenos7": null,
+      "compras": 0,
+      "vtasIzi": 0,
+      "vtasAnc": 0,
+      "vtasPY": 0,
+      "vtasExt": 0,
+      "vtasVegg": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "vtasTot": 0,
+      "inv": null,
+      "cierre": 0,
+      "dif": null
+    },
+    {
+      "insumo": "Carne Molida 130g",
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 189,
-      "vtasIzi": 366,
+      "vtasIzi": 430.5,
       "vtasAnc": 3,
-      "vtasPY": 43,
-      "vtasExt": 5,
+      "vtasPY": 53,
+      "vtasExt": 7,
       "vtasVegg": -7,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 410,
+      "vtasTot": 486.5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -96,14 +147,14 @@
       "weekYear": "202652",
       "invMenos7": null,
       "compras": 49,
-      "vtasIzi": 57,
+      "vtasIzi": 61,
       "vtasAnc": 0,
-      "vtasPY": 6,
+      "vtasPY": 13,
       "vtasExt": 0,
       "vtasVegg": -3,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 60,
+      "vtasTot": 71,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -487,16 +538,16 @@
       "weekYear": "202644",
       "invMenos7": null,
       "compras": 497,
-      "vtasIzi": 317.5,
+      "vtasIzi": 289.5,
       "vtasAnc": 2,
       "vtasPY": 41,
       "vtasExt": 15,
       "vtasVegg": -9,
       "cortesias": 0,
       "salidas": 2,
-      "vtasTot": 368.5,
+      "vtasTot": 340.5,
       "inv": null,
-      "cierre": 128.5,
+      "cierre": 156.5,
       "dif": null
     },
     {
@@ -504,14 +555,14 @@
       "weekYear": "202644",
       "invMenos7": null,
       "compras": 55,
-      "vtasIzi": 55,
+      "vtasIzi": 47,
       "vtasAnc": 0,
       "vtasPY": 13,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 68,
+      "vtasTot": 60,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -521,67 +572,16 @@
       "weekYear": "202644",
       "invMenos7": null,
       "compras": 20,
-      "vtasIzi": 16,
+      "vtasIzi": 12,
       "vtasAnc": 0,
       "vtasPY": 0,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 16,
+      "vtasTot": 12,
       "inv": null,
-      "cierre": 4,
-      "dif": null
-    },
-    {
-      "insumo": "Carne Molida 130g",
-      "weekYear": "202643",
-      "invMenos7": null,
-      "compras": 594,
-      "vtasIzi": 0,
-      "vtasAnc": 0,
-      "vtasPY": 40,
-      "vtasExt": 22,
-      "vtasVegg": -5,
-      "cortesias": 0,
-      "salidas": -1,
-      "vtasTot": 56,
-      "inv": null,
-      "cierre": 538,
-      "dif": null
-    },
-    {
-      "insumo": "Pechuga de Pollo",
-      "weekYear": "202643",
-      "invMenos7": null,
-      "compras": 76,
-      "vtasIzi": 0,
-      "vtasAnc": 0,
-      "vtasPY": 10,
-      "vtasExt": 0,
-      "vtasVegg": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 10,
-      "inv": null,
-      "cierre": 66,
-      "dif": null
-    },
-    {
-      "insumo": "Pesca Amazonica",
-      "weekYear": "202643",
-      "invMenos7": null,
-      "compras": 16,
-      "vtasIzi": 0,
-      "vtasAnc": 0,
-      "vtasPY": 0,
-      "vtasExt": 0,
-      "vtasVegg": 0,
-      "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
-      "inv": null,
-      "cierre": 16,
+      "cierre": 8,
       "dif": null
     }
   ],
@@ -723,7 +723,7 @@
       "fecha": "2026-12-27",
       "dia": "dom",
       "compras": 0,
-      "vtas": 55.5,
+      "vtas": 120,
       "salidas": 0,
       "invEsperado": 0,
       "invFin": null,
@@ -734,7 +734,7 @@
       "fecha": "2026-12-27",
       "dia": "dom",
       "compras": 0,
-      "vtas": 7,
+      "vtas": 11,
       "salidas": 0,
       "invEsperado": 0,
       "invFin": null,
@@ -748,247 +748,12 @@
       "vtas": 6,
       "salidas": 0,
       "invEsperado": 0,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Carne Molida 130g",
-      "fecha": "2026-12-14",
-      "dia": "lun",
-      "compras": 727.5,
-      "vtas": 70,
-      "salidas": 0,
-      "invEsperado": 657.5,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pechuga de Pollo",
-      "fecha": "2026-12-14",
-      "dia": "lun",
-      "compras": 0,
-      "vtas": 9,
-      "salidas": 0,
-      "invEsperado": 0,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pesca Amazonica",
-      "fecha": "2026-12-14",
-      "dia": "lun",
-      "compras": 0,
-      "vtas": 3,
-      "salidas": 0,
-      "invEsperado": 0,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Carne Molida 130g",
-      "fecha": "2026-12-15",
-      "dia": "mar",
-      "compras": 0,
-      "vtas": 49.5,
-      "salidas": 0,
-      "invEsperado": 608,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pechuga de Pollo",
-      "fecha": "2026-12-15",
-      "dia": "mar",
-      "compras": 84,
-      "vtas": 8,
-      "salidas": 0,
-      "invEsperado": 67,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pesca Amazonica",
-      "fecha": "2026-12-15",
-      "dia": "mar",
-      "compras": 17,
-      "vtas": 4,
-      "salidas": 0,
-      "invEsperado": 10,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Carne Molida 130g",
-      "fecha": "2026-12-16",
-      "dia": "mié",
-      "compras": 0,
-      "vtas": 49.5,
-      "salidas": 0,
-      "invEsperado": 558.5,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pechuga de Pollo",
-      "fecha": "2026-12-16",
-      "dia": "mié",
-      "compras": 0,
-      "vtas": 9,
-      "salidas": 0,
-      "invEsperado": 58,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pesca Amazonica",
-      "fecha": "2026-12-16",
-      "dia": "mié",
-      "compras": 0,
-      "vtas": 1,
-      "salidas": 0,
-      "invEsperado": 9,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Carne Molida 130g",
-      "fecha": "2026-12-17",
-      "dia": "jue",
-      "compras": 0,
-      "vtas": 70,
-      "salidas": 1,
-      "invEsperado": 488.5,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pechuga de Pollo",
-      "fecha": "2026-12-17",
-      "dia": "jue",
-      "compras": 0,
-      "vtas": 7,
-      "salidas": 1,
-      "invEsperado": 51,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pesca Amazonica",
-      "fecha": "2026-12-17",
-      "dia": "jue",
-      "compras": 0,
-      "vtas": 2,
-      "salidas": 0,
-      "invEsperado": 7,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Carne Molida 130g",
-      "fecha": "2026-12-18",
-      "dia": "vie",
-      "compras": 0,
-      "vtas": 96,
-      "salidas": 0,
-      "invEsperado": 392.5,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pechuga de Pollo",
-      "fecha": "2026-12-18",
-      "dia": "vie",
-      "compras": 35,
-      "vtas": 13,
-      "salidas": 0,
-      "invEsperado": 73,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pesca Amazonica",
-      "fecha": "2026-12-18",
-      "dia": "vie",
-      "compras": 16,
-      "vtas": 3,
-      "salidas": 0,
-      "invEsperado": 20,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Carne Molida 130g",
-      "fecha": "2026-12-19",
-      "dia": "sáb",
-      "compras": 0,
-      "vtas": 136.5,
-      "salidas": 0,
-      "invEsperado": 256,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pechuga de Pollo",
-      "fecha": "2026-12-19",
-      "dia": "sáb",
-      "compras": 0,
-      "vtas": 19,
-      "salidas": 0,
-      "invEsperado": 54,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pesca Amazonica",
-      "fecha": "2026-12-19",
-      "dia": "sáb",
-      "compras": 0,
-      "vtas": 6,
-      "salidas": 0,
-      "invEsperado": 14,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Carne Molida 130g",
-      "fecha": "2026-12-20",
-      "dia": "dom",
-      "compras": 0,
-      "vtas": 86.5,
-      "salidas": 0,
-      "invEsperado": 169.5,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pechuga de Pollo",
-      "fecha": "2026-12-20",
-      "dia": "dom",
-      "compras": 0,
-      "vtas": 20,
-      "salidas": 0,
-      "invEsperado": 34,
-      "invFin": null,
-      "dif": null
-    },
-    {
-      "insumo": "Pesca Amazonica",
-      "fecha": "2026-12-20",
-      "dia": "dom",
-      "compras": 0,
-      "vtas": 3,
-      "salidas": 0,
-      "invEsperado": 11,
       "invFin": null,
       "dif": null
     }
   ],
   "serieSemanal": {
     "Vtas": [
-      {
-        "weekYear": "202647",
-        "valor": 515.5
-      },
       {
         "weekYear": "202648",
         "valor": 580.5
@@ -1007,14 +772,14 @@
       },
       {
         "weekYear": "202652",
-        "valor": 442
+        "valor": 510.5
+      },
+      {
+        "weekYear": "202653",
+        "valor": 0
       }
     ],
     "Vtas Anc": [
-      {
-        "weekYear": "202647",
-        "valor": 3
-      },
       {
         "weekYear": "202648",
         "valor": 1
@@ -1034,13 +799,13 @@
       {
         "weekYear": "202652",
         "valor": 3
+      },
+      {
+        "weekYear": "202653",
+        "valor": 0
       }
     ],
     "Vtas PY": [
-      {
-        "weekYear": "202647",
-        "valor": 94
-      },
       {
         "weekYear": "202648",
         "valor": 71
@@ -1059,14 +824,14 @@
       },
       {
         "weekYear": "202652",
-        "valor": 49
+        "valor": 66
+      },
+      {
+        "weekYear": "202653",
+        "valor": 0
       }
     ],
     "Vtas Ext.": [
-      {
-        "weekYear": "202647",
-        "valor": 18
-      },
       {
         "weekYear": "202648",
         "valor": 24
@@ -1085,14 +850,14 @@
       },
       {
         "weekYear": "202652",
-        "valor": 5
+        "valor": 7
+      },
+      {
+        "weekYear": "202653",
+        "valor": 0
       }
     ],
     "Cortesias": [
-      {
-        "weekYear": "202647",
-        "valor": 0
-      },
       {
         "weekYear": "202648",
         "valor": 0
@@ -1112,13 +877,13 @@
       {
         "weekYear": "202652",
         "valor": 0
+      },
+      {
+        "weekYear": "202653",
+        "valor": 0
       }
     ],
     "Salidas": [
-      {
-        "weekYear": "202647",
-        "valor": 5.5
-      },
       {
         "weekYear": "202648",
         "valor": 159.5
@@ -1138,13 +903,13 @@
       {
         "weekYear": "202652",
         "valor": 0
+      },
+      {
+        "weekYear": "202653",
+        "valor": 0
       }
     ],
     "Vtas Tot.": [
-      {
-        "weekYear": "202647",
-        "valor": 630
-      },
       {
         "weekYear": "202648",
         "valor": 829
@@ -1163,14 +928,14 @@
       },
       {
         "weekYear": "202652",
-        "valor": 489
+        "valor": 576.5
+      },
+      {
+        "weekYear": "202653",
+        "valor": 0
       }
     ],
     "Compras": [
-      {
-        "weekYear": "202647",
-        "valor": 1031
-      },
       {
         "weekYear": "202648",
         "valor": 430
@@ -1190,6 +955,10 @@
       {
         "weekYear": "202652",
         "valor": 238
+      },
+      {
+        "weekYear": "202653",
+        "valor": 0
       }
     ]
   },
@@ -1199,11 +968,11 @@
     "filasInventariosUnitarios": 0,
     "filasCompras": 1748,
     "filasSalidas": 144,
-    "filasVentasIzi": 7482,
-    "filasVentasPY": 12363,
-    "filasExtras": 22818,
-    "filasMovInv": 356,
-    "filasVentasAncIzi": 5235,
+    "filasVentasIzi": 7507,
+    "filasVentasPY": 12388,
+    "filasExtras": 22936,
+    "filasMovInv": 344,
+    "filasVentasAncIzi": 5157,
     "warnings": []
   }
 }

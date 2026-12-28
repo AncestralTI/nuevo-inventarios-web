@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:18:15.992Z",
+  "generatedAt": "2026-12-28T20:53:46.196Z",
   "rangoFechas": {
     "desde": "2026-10-26",
     "hasta": "2026-12-28"
@@ -356,12 +356,12 @@
       "weekYear": "202653",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 0,
+      "vtasIzi": 1,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -416,14 +416,14 @@
       "weekYear": "202653",
       "invMenos7": 112,
       "compras": 0,
-      "vtasIzi": 0,
+      "vtasIzi": 4,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 4,
       "inv": null,
-      "cierre": 112,
+      "cierre": 108,
       "dif": null
     },
     {
@@ -626,14 +626,14 @@
       "weekYear": "202653",
       "invMenos7": 29,
       "compras": 0,
-      "vtasIzi": 0,
+      "vtasIzi": 1,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 29,
+      "cierre": 28,
       "dif": null
     },
     {
@@ -806,12 +806,12 @@
       "weekYear": "202653",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 0,
+      "vtasIzi": 1,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -7479,6 +7479,62 @@
   ],
   "detalleDiario": [
     {
+      "producto": "Coca Cola",
+      "fecha": "2026-12-28",
+      "dia": "lun",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "Coca Zero",
+      "fecha": "2026-12-28",
+      "dia": "lun",
+      "compras": 0,
+      "vtas": 4,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 108,
+      "invIniFin": 112,
+      "dif": 4
+    },
+    {
+      "producto": "Mandala Frambuesa",
+      "fecha": "2026-12-28",
+      "dia": "lun",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 28,
+      "invIniFin": 29,
+      "dif": 1
+    },
+    {
+      "producto": "Sprite",
+      "fecha": "2026-12-28",
+      "dia": "lun",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "Guaraná Antártica",
       "fecha": "2026-12-21",
       "dia": "lun",
@@ -8567,7 +8623,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 0
+        "valor": 7
       }
     ],
     "Vtas Ext.": [
@@ -8645,7 +8701,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 0
+        "valor": 7
       }
     ],
     "Compras": [
@@ -8681,10 +8737,10 @@
     "filasInventariosOmuh": 606,
     "filasCompras": 1748,
     "filasSalidas": 144,
-    "filasVentasIzi": 7507,
+    "filasVentasIzi": 7532,
     "filasVentasPY": 12388,
     "filasExtras": 22936,
-    "filasMovInv": 344,
+    "filasMovInv": 345,
     "filasVentasAncIzi": 5157,
     "warnings": []
   }

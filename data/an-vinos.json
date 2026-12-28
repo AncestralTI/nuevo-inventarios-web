@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:17:43.173Z",
+  "generatedAt": "2026-12-28T20:53:02.677Z",
   "rangoFechas": {
     "desde": "2026-10-26",
     "hasta": "2026-12-28"
@@ -2277,15 +2277,15 @@
       "producto": "ALTOSAMA - BRUT",
       "weekYear": "202652",
       "invMenos7": 0,
-      "compras": 6,
+      "compras": 8,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 3,
       "vtasTot": 3,
       "inv": 5,
-      "cierre": 3,
-      "dif": 2
+      "cierre": 5,
+      "dif": 0
     },
     {
       "producto": "AMOR FATI - TELLUS",
@@ -2445,15 +2445,15 @@
       "producto": "BONARDA \"PIONERO\" - ARANJUEZ",
       "weekYear": "202652",
       "invMenos7": 0,
-      "compras": 0,
+      "compras": 6,
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
       "vtasTot": 2,
       "inv": 4,
-      "cierre": 0,
-      "dif": 4
+      "cierre": 4,
+      "dif": 0
     },
     {
       "producto": "BRUT NATURE - ALTO SAMA",
@@ -2487,15 +2487,15 @@
       "producto": "CAB. SAUVIGNON ZINFANDEL - ALMA OCULTA",
       "weekYear": "202652",
       "invMenos7": 1,
-      "compras": 0,
+      "compras": 3,
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
       "inv": 3,
-      "cierre": 0,
-      "dif": 3
+      "cierre": 3,
+      "dif": 0
     },
     {
       "producto": "CABERNET FRANC - CRUCE DEL ZORRO",
@@ -3313,15 +3313,15 @@
       "producto": "IMPREDECIBLE - TERRA ANCESTRAL",
       "weekYear": "202652",
       "invMenos7": 0,
-      "compras": 0,
+      "compras": 3,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": 3,
-      "cierre": 0,
-      "dif": 3
+      "cierre": 3,
+      "dif": 0
     },
     {
       "producto": "JARDIN OCULTO - MOSCATEL",
@@ -3929,15 +3929,15 @@
       "producto": "SYRAH - TERRA ANCESTRAL",
       "weekYear": "202652",
       "invMenos7": 2,
-      "compras": 0,
+      "compras": 3,
       "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 2,
       "inv": 3,
-      "cierre": 0,
-      "dif": 3
+      "cierre": 3,
+      "dif": 0
     },
     {
       "producto": "TANNAT LADO B - JARDIN OCULTO",
@@ -19681,12 +19681,12 @@
       "producto": "ALTOSAMA - BRUT",
       "fecha": "2026-12-22",
       "dia": "mar",
-      "compras": 0,
+      "compras": 2,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "invEsperado": 0,
+      "invEsperado": 1,
       "invIniFin": null,
       "dif": null
     },
@@ -19855,7 +19855,7 @@
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "invEsperado": 4,
+      "invEsperado": 6,
       "invIniFin": null,
       "dif": null
     },
@@ -20024,7 +20024,7 @@
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "invEsperado": 3,
+      "invEsperado": 5,
       "invIniFin": null,
       "dif": null
     },
@@ -20064,6 +20064,32 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 11,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "BONARDA \"PIONERO\" - ARANJUEZ",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 6,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 6,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "CAB. SAUVIGNON ZINFANDEL - ALMA OCULTA",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 3,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
       "invIniFin": null,
       "dif": null
     },
@@ -20146,6 +20172,19 @@
       "dif": null
     },
     {
+      "producto": "IMPREDECIBLE - TERRA ANCESTRAL",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 3,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "LOCURA 5.1.1. - MAGNUS",
       "fecha": "2026-12-26",
       "dia": "sáb",
@@ -20211,6 +20250,19 @@
       "dif": null
     },
     {
+      "producto": "SYRAH - TERRA ANCESTRAL",
+      "fecha": "2026-12-26",
+      "dia": "sáb",
+      "compras": 3,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "BONARDA \"PIONERO\" - ARANJUEZ",
       "fecha": "2026-12-27",
       "dia": "dom",
@@ -20219,9 +20271,9 @@
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "invEsperado": 0,
+      "invEsperado": 4,
       "invIniFin": 4,
-      "dif": 4
+      "dif": 0
     },
     {
       "producto": "COPA SUMMUN CABERNET 2026 - BARBACANA",
@@ -20413,7 +20465,7 @@
       },
       {
         "weekYear": "202652",
-        "valor": 108
+        "valor": 125
       },
       {
         "weekYear": "202653",
@@ -20425,10 +20477,10 @@
     "ventasIziDisponibles": true,
     "filasApertura": 1597,
     "filasInventariosGs": 4914,
-    "filasCompras": 2697,
+    "filasCompras": 2704,
     "filasMatrizChuleton": 1,
     "filasVentasIzi": 5157,
-    "filasMovInv": 336,
+    "filasMovInv": 337,
     "filasDimProducto": 483,
     "warnings": []
   }

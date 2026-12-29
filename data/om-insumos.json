@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:26:13.617Z",
+  "generatedAt": "2026-12-29T18:59:30.402Z",
   "rangoFechas": {
     "desde": "2026-10-26",
     "hasta": "2026-12-29"
@@ -79,14 +79,14 @@
       "weekYear": "202653",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 87,
+      "vtasIzi": 92.5,
       "vtasAnc": 0,
       "vtasPY": 15,
       "vtasExt": 8,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 110,
+      "vtasTot": 115.5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -96,14 +96,14 @@
       "weekYear": "202653",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 7,
+      "vtasIzi": 8,
       "vtasAnc": 0,
       "vtasPY": 0,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 7,
+      "vtasTot": 8,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -113,14 +113,14 @@
       "weekYear": "202653",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 2,
+      "vtasIzi": 3,
       "vtasAnc": 0,
       "vtasPY": 0,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 3,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -621,6 +621,39 @@
     },
     {
       "insumo": "Carne Molida 130g",
+      "fecha": "2026-12-29",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 5.5,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Pechuga de Pollo",
+      "fecha": "2026-12-29",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 1,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Pesca Amazonica",
+      "fecha": "2026-12-29",
+      "dia": "mar",
+      "compras": 0,
+      "vtas": 1,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invFin": null,
+      "dif": null
+    },
+    {
+      "insumo": "Carne Molida 130g",
       "fecha": "2026-12-21",
       "dia": "lun",
       "compras": 189,
@@ -809,7 +842,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 96
+        "valor": 103.5
       }
     ],
     "Vtas Anc": [
@@ -965,7 +998,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 119
+        "valor": 126.5
       }
     ],
     "Compras": [
@@ -999,12 +1032,12 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 483,
     "filasInventariosUnitarios": 0,
-    "filasCompras": 1748,
+    "filasCompras": 1757,
     "filasSalidas": 144,
-    "filasVentasIzi": 7575,
+    "filasVentasIzi": 7592,
     "filasVentasPY": 12400,
     "filasExtras": 23030,
-    "filasMovInv": 340,
+    "filasMovInv": 341,
     "filasVentasAncIzi": 5054,
     "warnings": []
   }

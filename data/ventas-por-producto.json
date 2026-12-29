@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T20:53:48.123Z",
+  "generatedAt": "2026-12-29T03:22:20.851Z",
   "fuente": "API iZi Soluciones (facturas + items-inventarios), sucursal Ancestral (79344)",
   "rango": {
-    "desde": "2026-11-28",
-    "hasta": "2026-12-28"
+    "desde": "2026-11-29",
+    "hasta": "2026-12-29"
   },
   "categorias": [
     "(Sin categoría / código de prueba)",

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T20:53:12.743Z",
+  "generatedAt": "2026-12-29T03:21:49.026Z",
   "rangoFechas": {
     "desde": "2026-10-26",
-    "hasta": "2026-12-28"
+    "hasta": "2026-12-29"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -3891,14 +3891,14 @@
       "weekYear": "202644",
       "invMenos7": 18,
       "compras": 12,
-      "vtas": 6,
+      "vtas": 5,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 6,
+      "vtasTot": 5,
       "inv": 23,
-      "cierre": 24,
-      "dif": -1
+      "cierre": 25,
+      "dif": -2
     },
     {
       "producto": "BENDITA IPA",
@@ -4073,28 +4073,28 @@
       "weekYear": "202644",
       "invMenos7": 30,
       "compras": 24,
-      "vtas": 5,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 5,
+      "vtasTot": 2,
       "inv": 46,
-      "cierre": 49,
-      "dif": -3
+      "cierre": 52,
+      "dif": -6
     },
     {
       "producto": "COCA COLA SIN AZUCAR",
       "weekYear": "202644",
       "invMenos7": 24,
       "compras": 24,
-      "vtas": 8,
+      "vtas": 5,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 8,
+      "vtasTot": 5,
       "inv": 36,
-      "cierre": 40,
-      "dif": -4
+      "cierre": 43,
+      "dif": -7
     },
     {
       "producto": "FANTA",
@@ -4143,14 +4143,14 @@
       "weekYear": "202644",
       "invMenos7": 12,
       "compras": 48,
-      "vtas": 11,
+      "vtas": 6,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 11,
+      "vtasTot": 6,
       "inv": 46,
-      "cierre": 49,
-      "dif": -3
+      "cierre": 54,
+      "dif": -8
     },
     {
       "producto": "MADERA \"LA KALOR\" GOSE",
@@ -4733,8 +4733,8 @@
     "filasInventariosGs": 4914,
     "filasCompras": 2704,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5157,
-    "filasMovInv": 337,
+    "filasVentasIzi": 5054,
+    "filasMovInv": 326,
     "filasDimProducto": 483,
     "warnings": []
   }

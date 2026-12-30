@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T18:58:45.906Z",
+  "generatedAt": "2026-12-30T00:11:13.708Z",
   "rangoFechas": {
     "desde": "2026-10-26",
-    "hasta": "2026-12-29"
+    "hasta": "2026-12-30"
   },
   "insumos": [
     "Chuleton",
@@ -331,11 +331,11 @@
       "invMenos7": 30,
       "compras": 44,
       "vtas": 45,
-      "salidas": 19.89,
-      "vtasTot": 64.89,
+      "salidas": 20.75,
+      "vtasTot": 65.75,
       "inv": 6,
-      "cierre": 9.11,
-      "dif": -3.11
+      "cierre": 8.25,
+      "dif": -2.25
     },
     {
       "insumo": "Oreja de cerdo",
@@ -499,11 +499,11 @@
       "invMenos7": 34,
       "compras": 102,
       "vtas": 62,
-      "salidas": 41.78,
-      "vtasTot": 103.78,
+      "salidas": 41.77,
+      "vtasTot": 103.77,
       "inv": 30,
-      "cierre": 32.22,
-      "dif": -2.22
+      "cierre": 32.23,
+      "dif": -2.23
     },
     {
       "insumo": "Oreja de cerdo",
@@ -667,11 +667,11 @@
       "invMenos7": 14,
       "compras": 135,
       "vtas": 58,
-      "salidas": 55.88,
-      "vtasTot": 113.88,
+      "salidas": 55.86,
+      "vtasTot": 113.86,
       "inv": 34,
-      "cierre": 35.12,
-      "dif": -1.12
+      "cierre": 35.14,
+      "dif": -1.14
     },
     {
       "insumo": "Oreja de cerdo",
@@ -835,11 +835,11 @@
       "invMenos7": 37,
       "compras": 70,
       "vtas": 63,
-      "salidas": 30.87,
-      "vtasTot": 93.87,
+      "salidas": 30.86,
+      "vtasTot": 93.86,
       "inv": 14,
-      "cierre": 13.13,
-      "dif": 0.87
+      "cierre": 13.14,
+      "dif": 0.86
     },
     {
       "insumo": "Oreja de cerdo",
@@ -1171,11 +1171,11 @@
       "invMenos7": 14,
       "compras": 88,
       "vtas": 66,
-      "salidas": 14.09,
-      "vtasTot": 80.09,
+      "salidas": 14.08,
+      "vtasTot": 80.08,
       "inv": 19,
-      "cierre": 21.91,
-      "dif": -2.91
+      "cierre": 21.92,
+      "dif": -2.92
     },
     {
       "insumo": "Oreja de cerdo",
@@ -1339,11 +1339,11 @@
       "invMenos7": 40,
       "compras": 58,
       "vtas": 52,
-      "salidas": 23.45,
-      "vtasTot": 75.45,
+      "salidas": 23.44,
+      "vtasTot": 75.44,
       "inv": 14,
-      "cierre": 22.55,
-      "dif": -8.55
+      "cierre": 22.56,
+      "dif": -8.56
     },
     {
       "insumo": "Oreja de cerdo",
@@ -1602,60 +1602,60 @@
       "weekYear": "202644",
       "invMenos7": 10,
       "compras": 26,
-      "vtas": 11,
+      "vtas": 6,
       "salidas": 1,
-      "vtasTot": 12,
+      "vtasTot": 7,
       "inv": 13,
-      "cierre": 24,
-      "dif": -11
+      "cierre": 29,
+      "dif": -16
     },
     {
       "insumo": "Corazon de pollo",
       "weekYear": "202644",
       "invMenos7": 19,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 14,
-      "cierre": 18,
-      "dif": -4
+      "cierre": 19,
+      "dif": -5
     },
     {
       "insumo": "Cordero",
       "weekYear": "202644",
       "invMenos7": 22,
       "compras": 25,
-      "vtas": 7,
+      "vtas": 2,
       "salidas": 11,
-      "vtasTot": 18,
+      "vtasTot": 13,
       "inv": 23,
-      "cierre": 29,
-      "dif": -6
+      "cierre": 34,
+      "dif": -11
     },
     {
       "insumo": "Keperi",
       "weekYear": "202644",
       "invMenos7": 29,
       "compras": 36,
-      "vtas": 15,
+      "vtas": 9,
       "salidas": 6,
-      "vtasTot": 21,
+      "vtasTot": 15,
       "inv": 27,
-      "cierre": 44,
-      "dif": -17
+      "cierre": 50,
+      "dif": -23
     },
     {
       "insumo": "Llama",
       "weekYear": "202644",
       "invMenos7": 31,
       "compras": 23,
-      "vtas": 3,
+      "vtas": 2,
       "salidas": 17.81,
-      "vtasTot": 20.81,
+      "vtasTot": 19.81,
       "inv": 14,
-      "cierre": 33.19,
-      "dif": -19.19
+      "cierre": 34.19,
+      "dif": -20.19
     },
     {
       "insumo": "Matambre de cerdo",
@@ -1674,12 +1674,12 @@
       "weekYear": "202644",
       "invMenos7": 38,
       "compras": 83,
-      "vtas": 31,
-      "salidas": 30.49,
-      "vtasTot": 61.49,
+      "vtas": 26,
+      "salidas": 30.48,
+      "vtasTot": 56.48,
       "inv": 29,
-      "cierre": 59.51,
-      "dif": -30.51
+      "cierre": 64.52,
+      "dif": -35.52
     },
     {
       "insumo": "Oreja de cerdo",
@@ -1698,72 +1698,72 @@
       "weekYear": "202644",
       "invMenos7": 29,
       "compras": 19,
-      "vtas": 10,
+      "vtas": 8,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 8,
       "inv": 33,
-      "cierre": 38,
-      "dif": -5
+      "cierre": 40,
+      "dif": -7
     },
     {
       "insumo": "Panza",
       "weekYear": "202644",
       "invMenos7": 21,
       "compras": 8,
-      "vtas": 4,
+      "vtas": 3,
       "salidas": 3.55,
-      "vtasTot": 7.55,
+      "vtasTot": 6.55,
       "inv": 20,
-      "cierre": 21.45,
-      "dif": -1.45
+      "cierre": 22.45,
+      "dif": -2.45
     },
     {
       "insumo": "Pato",
       "weekYear": "202644",
       "invMenos7": 35,
       "compras": 6,
-      "vtas": 11,
+      "vtas": 7,
       "salidas": 5.86,
-      "vtasTot": 16.86,
+      "vtasTot": 12.86,
       "inv": 20,
-      "cierre": 24.14,
-      "dif": -4.14
+      "cierre": 28.14,
+      "dif": -8.14
     },
     {
       "insumo": "Pechuga de pollo",
       "weekYear": "202644",
       "invMenos7": 16,
       "compras": 15,
-      "vtas": 9,
+      "vtas": 5,
       "salidas": 0,
-      "vtasTot": 9,
+      "vtasTot": 5,
       "inv": 13,
-      "cierre": 22,
-      "dif": -9
+      "cierre": 26,
+      "dif": -13
     },
     {
       "insumo": "Pescado amazonico",
       "weekYear": "202644",
       "invMenos7": 17,
       "compras": 34,
-      "vtas": 4,
+      "vtas": 2,
       "salidas": 12,
-      "vtasTot": 16,
+      "vtasTot": 14,
       "inv": 30,
-      "cierre": 35,
-      "dif": -5
+      "cierre": 37,
+      "dif": -7
     },
     {
       "insumo": "Trucha",
       "weekYear": "202644",
       "invMenos7": 24,
       "compras": 60,
-      "vtas": 8,
+      "vtas": 6,
       "salidas": 15,
-      "vtasTot": 23,
+      "vtasTot": 21,
       "inv": 51,
-      "cierre": 61,
-      "dif": -10
+      "cierre": 63,
+      "dif": -12
     }
   ],
   "detalleDiario": [
@@ -1857,7 +1857,7 @@
       "dia": "mar",
       "compras": 44,
       "vtas": 5,
-      "salidas": 1.5403975198941717,
+      "salidas": 1.5398679625125347,
       "invEsperado": 43.46,
       "invIni": null,
       "invFin": null,
@@ -2013,7 +2013,7 @@
       "dia": "mié",
       "compras": 0,
       "vtas": 16,
-      "salidas": 5.717467404675901,
+      "salidas": 5.715845635194637,
       "invEsperado": 21.74,
       "invIni": null,
       "invFin": null,
@@ -2169,8 +2169,8 @@
       "dia": "sáb",
       "compras": 0,
       "vtas": 12,
-      "salidas": 9.627484499338575,
-      "invEsperado": 0.11,
+      "salidas": 9.62417476570334,
+      "invEsperado": 0.12,
       "invIni": null,
       "invFin": null,
       "dif": null
@@ -2325,7 +2325,7 @@
       "dia": "dom",
       "compras": 0,
       "vtas": 12,
-      "salidas": 3,
+      "salidas": 3.8661757289133005,
       "invEsperado": 0,
       "invIni": 6,
       "invFin": 6,
@@ -2446,23 +2446,23 @@
     "Salidas": [
       {
         "weekYear": "202648",
-        "valor": 22.81
+        "valor": 22.8
       },
       {
         "weekYear": "202649",
-        "valor": 135.89
+        "valor": 135.88
       },
       {
         "weekYear": "202650",
-        "valor": 117.56
+        "valor": 117.54
       },
       {
         "weekYear": "202651",
-        "valor": 143.49
+        "valor": 143.47
       },
       {
         "weekYear": "202652",
-        "valor": 71.93
+        "valor": 72.79
       },
       {
         "weekYear": "202653",
@@ -2472,23 +2472,23 @@
     "Vtas Tot": [
       {
         "weekYear": "202648",
-        "valor": 106.81
+        "valor": 106.8
       },
       {
         "weekYear": "202649",
-        "valor": 386.89
+        "valor": 386.88
       },
       {
         "weekYear": "202650",
-        "valor": 355.56
+        "valor": 355.54
       },
       {
         "weekYear": "202651",
-        "valor": 448.49
+        "valor": 448.47
       },
       {
         "weekYear": "202652",
-        "valor": 313.93
+        "valor": 314.79
       },
       {
         "weekYear": "202653",
@@ -2528,6 +2528,6 @@
     "filasSalidas": 1305,
     "filasMatriz": 20,
     "filasInventarios": 579,
-    "filasVentasIzi": 5054
+    "filasVentasIzi": 4941
   }
 }

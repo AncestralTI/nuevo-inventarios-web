@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:40:55.971Z",
+  "generatedAt": "2026-12-30T20:55:16.115Z",
   "rangoFechas": {
     "desde": "2026-10-26",
     "hasta": "2026-12-30"
@@ -275,14 +275,14 @@
       "producto": "ALAYA - TELLUS",
       "weekYear": "202653",
       "invMenos7": 0,
-      "compras": 0,
+      "compras": 4,
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 1,
       "inv": null,
-      "cierre": 0,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -611,14 +611,14 @@
       "producto": "CAÑON ESCONDIDO - RED BLEND",
       "weekYear": "202653",
       "invMenos7": 1,
-      "compras": 0,
+      "compras": 6,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 1,
+      "cierre": 7,
       "dif": null
     },
     {
@@ -1227,28 +1227,28 @@
       "producto": "EL ENEMIGO-CABERNET FRANC",
       "weekYear": "202653",
       "invMenos7": 0,
-      "compras": 0,
+      "compras": 3,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 3,
       "dif": null
     },
     {
       "producto": "EL ENEMIGO-MALBEC",
       "weekYear": "202653",
       "invMenos7": 0,
-      "compras": 0,
+      "compras": 3,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -1283,14 +1283,14 @@
       "producto": "GRAN PATRONO MARSELAN - KUHLMANN",
       "weekYear": "202653",
       "invMenos7": 0,
-      "compras": 0,
+      "compras": 3,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -1577,14 +1577,14 @@
       "producto": "MALBEC CALADOC - KUHLMANN",
       "weekYear": "202653",
       "invMenos7": 0,
-      "compras": 0,
+      "compras": 6,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
       "vtasTot": 0,
       "inv": null,
-      "cierre": 0,
+      "cierre": 6,
       "dif": null
     },
     {
@@ -19681,12 +19681,12 @@
       "producto": "ALAYA - TELLUS",
       "fecha": "2026-12-29",
       "dia": "mar",
-      "compras": 0,
+      "compras": 4,
       "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 0,
+      "invEsperado": 3,
       "invIniFin": null,
       "dif": null
     },
@@ -19765,6 +19765,19 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "CAÑON ESCONDIDO - RED BLEND",
+      "fecha": "2026-12-29",
+      "dia": "mar",
+      "compras": 6,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 7,
       "invIniFin": null,
       "dif": null
     },
@@ -19882,6 +19895,58 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 4,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "EL ENEMIGO-CABERNET FRANC",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 3,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "EL ENEMIGO-MALBEC",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 3,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "GRAN PATRONO MARSELAN - KUHLMANN",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 3,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "MALBEC CALADOC - KUHLMANN",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 6,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 6,
       "invIniFin": null,
       "dif": null
     },
@@ -20677,7 +20742,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 0
+        "valor": 25
       }
     ]
   },
@@ -20685,10 +20750,10 @@
     "ventasIziDisponibles": true,
     "filasApertura": 1601,
     "filasInventariosGs": 4914,
-    "filasCompras": 2710,
+    "filasCompras": 2723,
     "filasMatrizChuleton": 1,
     "filasVentasIzi": 5079,
-    "filasMovInv": 329,
+    "filasMovInv": 332,
     "filasDimProducto": 483,
     "warnings": []
   }

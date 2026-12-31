@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:30:42.320Z",
+  "generatedAt": "2026-12-31T22:04:40.269Z",
   "rangoFechas": {
     "desde": "2026-10-26",
     "hasta": "2026-12-31"
@@ -111,13 +111,13 @@
       "weekYear": "202653",
       "invMenos7": 8,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 7,
+      "cierre": 6,
       "dif": null
     },
     {
@@ -293,13 +293,13 @@
       "weekYear": "202653",
       "invMenos7": 26,
       "compras": 36,
-      "vtas": 10,
+      "vtas": 13,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 10,
+      "vtasTot": 13,
       "inv": null,
-      "cierre": 52,
+      "cierre": 49,
       "dif": null
     },
     {
@@ -307,13 +307,13 @@
       "weekYear": "202653",
       "invMenos7": 30,
       "compras": 30,
-      "vtas": 6,
+      "vtas": 12,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 6,
+      "vtasTot": 12,
       "inv": null,
-      "cierre": 54,
+      "cierre": 48,
       "dif": null
     },
     {
@@ -4517,15 +4517,41 @@
       "dif": null
     },
     {
+      "producto": "BENDITA HOPPY",
+      "fecha": "2026-12-31",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 6,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COCA COLA",
+      "fecha": "2026-12-31",
+      "dia": "jue",
+      "compras": 0,
+      "vtas": 3,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 49,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "COCA COLA SIN AZUCAR",
       "fecha": "2026-12-31",
       "dia": "jue",
       "compras": 30,
-      "vtas": 0,
+      "vtas": 6,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "invEsperado": 54,
+      "invEsperado": 48,
       "invIniFin": null,
       "dif": null
     },
@@ -4814,7 +4840,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 34
+        "valor": 44
       }
     ],
     "Vtas Ext": [
@@ -4892,7 +4918,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 35
+        "valor": 45
       }
     ],
     "Salidas": [
@@ -4954,8 +4980,8 @@
     "filasInventariosGs": 4914,
     "filasCompras": 2726,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5114,
-    "filasMovInv": 339,
+    "filasVentasIzi": 5227,
+    "filasMovInv": 351,
     "filasDimProducto": 483,
     "warnings": []
   }

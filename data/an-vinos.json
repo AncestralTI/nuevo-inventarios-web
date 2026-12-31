@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:18:34.894Z",
+  "generatedAt": "2026-12-31T16:30:27.102Z",
   "rangoFechas": {
     "desde": "2026-10-26",
     "hasta": "2026-12-31"
@@ -1843,14 +1843,14 @@
       "producto": "SAN MIGUEL SOLSTICIO",
       "weekYear": "202653",
       "invMenos7": 6,
-      "compras": 0,
+      "compras": 24,
       "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
       "vtasTot": 3,
       "inv": null,
-      "cierre": 3,
+      "cierre": 27,
       "dif": null
     },
     {
@@ -20058,12 +20058,12 @@
       "producto": "SAN MIGUEL SOLSTICIO",
       "fecha": "2026-12-30",
       "dia": "mié",
-      "compras": 0,
+      "compras": 24,
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 1,
-      "invEsperado": 3,
+      "invEsperado": 27,
       "invIniFin": null,
       "dif": null
     },
@@ -20898,7 +20898,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 25
+        "valor": 49
       }
     ]
   },
@@ -20906,7 +20906,7 @@
     "ventasIziDisponibles": true,
     "filasApertura": 1603,
     "filasInventariosGs": 4914,
-    "filasCompras": 2723,
+    "filasCompras": 2726,
     "filasMatrizChuleton": 1,
     "filasVentasIzi": 5114,
     "filasMovInv": 339,

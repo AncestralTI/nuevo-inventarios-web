@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:19:11.657Z",
+  "generatedAt": "2026-12-31T16:31:11.745Z",
   "rangoFechas": {
     "desde": "2026-10-26",
     "hasta": "2026-12-31"
@@ -415,7 +415,7 @@
       "producto": "Coca Zero",
       "weekYear": "202653",
       "invMenos7": 112,
-      "compras": 0,
+      "compras": 30,
       "vtasIzi": 29,
       "vtasExt": 0,
       "vtasPY": 3,
@@ -423,7 +423,7 @@
       "salidas": 0,
       "vtasTot": 32,
       "inv": null,
-      "cierre": 80,
+      "cierre": 110,
       "dif": null
     },
     {
@@ -8193,6 +8193,20 @@
       "dif": null
     },
     {
+      "producto": "Coca Zero",
+      "fecha": "2026-12-31",
+      "dia": "jue",
+      "compras": 30,
+      "vtas": 0,
+      "vtasExt": 0,
+      "vtasPY": 0,
+      "vtasAnc": 0,
+      "salidas": 0,
+      "invEsperado": 110,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "Guaraná Antártica",
       "fecha": "2026-12-21",
       "dia": "lun",
@@ -9385,7 +9399,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 173
+        "valor": 203
       }
     ]
   },
@@ -9393,9 +9407,9 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 483,
     "filasInventariosOmuh": 606,
-    "filasCompras": 1762,
+    "filasCompras": 1763,
     "filasSalidas": 145,
-    "filasVentasIzi": 7517,
+    "filasVentasIzi": 7518,
     "filasVentasPY": 12438,
     "filasExtras": 23208,
     "filasMovInv": 339,

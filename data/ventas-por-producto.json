@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T20:56:00.869Z",
+  "generatedAt": "2026-12-31T01:28:27.622Z",
   "fuente": "API iZi Soluciones (facturas + items-inventarios), sucursal Ancestral (79344)",
   "rango": {
-    "desde": "2026-11-30",
-    "hasta": "2026-12-30"
+    "desde": "2026-12-01",
+    "hasta": "2026-12-31"
   },
   "categorias": [
     "(Sin categoría / código de prueba)",
@@ -10471,6 +10471,126 @@
       "fecha": "2026-12-29",
       "cantidad": 1,
       "monto": 250
+    },
+    {
+      "codProducto": "ANC00058",
+      "producto": "ALCACHOFAS",
+      "categoria": "ENTRADAS",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 75
+    },
+    {
+      "codProducto": "ANC00324",
+      "producto": "TRUCHA CURADA EN PATACÓN",
+      "categoria": "COMIDAS",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 70
+    },
+    {
+      "codProducto": "ANC00331",
+      "producto": "CORDERO A LA CRUZ",
+      "categoria": "COMIDAS",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 150
+    },
+    {
+      "codProducto": "ANC00212",
+      "producto": "AMERICANO",
+      "categoria": "COCTELES",
+      "fecha": "2026-12-30",
+      "cantidad": 3,
+      "monto": 150
+    },
+    {
+      "codProducto": "ANC00001",
+      "producto": "AGUA C/G",
+      "categoria": "AGUAS",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 15
+    },
+    {
+      "codProducto": "ANC00046",
+      "producto": "CHOCOLATE",
+      "categoria": "DULCES",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 50
+    },
+    {
+      "codProducto": "ANC00090",
+      "producto": "CHULETON (Kg)",
+      "categoria": "FUERTES",
+      "fecha": "2026-12-30",
+      "cantidad": 0.75,
+      "monto": 300
+    },
+    {
+      "codProducto": "ANC00066",
+      "producto": "BURGER DE NIÑOS",
+      "categoria": "MENÚ DE NIÑOS",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 50
+    },
+    {
+      "codProducto": "ANC00112",
+      "producto": "LIMONADA",
+      "categoria": "JUGOS",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 15
+    },
+    {
+      "codProducto": "ANC00328",
+      "producto": "PAVLOVA DE PIÑA A LA BRASA",
+      "categoria": "COMIDAS",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 50
+    },
+    {
+      "codProducto": "ANC00381",
+      "producto": "BEERLOCHA - SIRWISA",
+      "categoria": "BEBIDAS ALCOHOLICAS",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 33
+    },
+    {
+      "codProducto": "ANC00065",
+      "producto": "TATAKI DE LLAMA",
+      "categoria": "ENTRADAS",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 75
+    },
+    {
+      "codProducto": "ANC00099",
+      "producto": "PARRILLA OJO DE BIFE",
+      "categoria": "FUERTES",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 160
+    },
+    {
+      "codProducto": "ANC00170",
+      "producto": "COPA KOHLBERG - ROSE",
+      "categoria": "VINOS POR COPA",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 40
+    },
+    {
+      "codProducto": "ANC00387",
+      "producto": "COPA SUMMUN CABERNET 2026 - BARBACANA",
+      "categoria": "VINOS",
+      "fecha": "2026-12-30",
+      "cantidad": 1,
+      "monto": 50
     }
   ]
 }

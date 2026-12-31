@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:27:39.754Z",
+  "generatedAt": "2026-12-31T08:18:34.894Z",
   "rangoFechas": {
     "desde": "2026-10-26",
     "hasta": "2026-12-31"
@@ -276,13 +276,13 @@
       "weekYear": "202653",
       "invMenos7": 0,
       "compras": 4,
-      "vtas": 1,
+      "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 2,
       "inv": null,
-      "cierre": 3,
+      "cierre": 2,
       "dif": null
     },
     {
@@ -500,13 +500,13 @@
       "weekYear": "202653",
       "invMenos7": 4,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 4,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -920,11 +920,11 @@
       "weekYear": "202653",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 3,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 3,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -990,11 +990,11 @@
       "weekYear": "202653",
       "invMenos7": null,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 5,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -1298,13 +1298,13 @@
       "weekYear": "202653",
       "invMenos7": 6,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 6,
+      "cierre": 5,
       "dif": null
     },
     {
@@ -1522,13 +1522,13 @@
       "weekYear": "202653",
       "invMenos7": 9,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 9,
+      "cierre": 8,
       "dif": null
     },
     {
@@ -1550,13 +1550,13 @@
       "weekYear": "202653",
       "invMenos7": 4,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 4,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -1788,13 +1788,13 @@
       "weekYear": "202653",
       "invMenos7": 8,
       "compras": 0,
-      "vtas": 1,
+      "vtas": 6,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 6,
       "inv": null,
-      "cierre": 7,
+      "cierre": 2,
       "dif": null
     },
     {
@@ -1847,10 +1847,10 @@
       "vtas": 2,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 2,
+      "salidas": 1,
+      "vtasTot": 3,
       "inv": null,
-      "cierre": 4,
+      "cierre": 3,
       "dif": null
     },
     {
@@ -1931,10 +1931,10 @@
       "vtas": 0,
       "vtasExt": 0,
       "cortesias": 0,
-      "salidas": 0,
-      "vtasTot": 0,
+      "salidas": 1,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 1,
+      "cierre": 0,
       "dif": null
     },
     {
@@ -1984,13 +1984,13 @@
       "weekYear": "202653",
       "invMenos7": 3,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 3,
+      "cierre": 2,
       "dif": null
     },
     {
@@ -2054,13 +2054,13 @@
       "weekYear": "202653",
       "invMenos7": 2,
       "compras": 0,
-      "vtas": 0,
+      "vtas": 1,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 0,
+      "vtasTot": 1,
       "inv": null,
-      "cierre": 2,
+      "cierre": 1,
       "dif": null
     },
     {
@@ -19899,11 +19899,50 @@
       "dif": null
     },
     {
-      "producto": "COPA SUMMUN CABERNET 2026 - BARBACANA",
+      "producto": "ALAYA - TELLUS",
       "fecha": "2026-12-30",
       "dia": "mié",
       "compras": 0,
       "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 2,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "BONARDA \"PIONERO\" - ARANJUEZ",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COPA MARSELAN - ARSAL",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 2,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "COPA SUMMUN CABERNET 2026 - BARBACANA",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 5,
       "vtasExt": 0,
       "cortesias": 0,
       "salidas": 0,
@@ -19951,6 +19990,45 @@
       "dif": null
     },
     {
+      "producto": "GRAN RESERVA CARMENERE - CASA SOLUM",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 5,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "MADERA \"LA KALOR\" GOSE",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 8,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "MAGNUS - MERLOT",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
       "producto": "MALBEC CALADOC - KUHLMANN",
       "fecha": "2026-12-30",
       "dia": "mié",
@@ -19960,6 +20038,71 @@
       "cortesias": 0,
       "salidas": 0,
       "invEsperado": 6,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "POTOSINA PILSNER",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 5,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 2,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SAN MIGUEL SOLSTICIO",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 3,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SUMMUN  CABERNET SAUVIGNON 2026 - BARBACANA",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 0,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 1,
+      "invEsperado": 0,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "SYRAH - TERRA ANCESTRAL",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 2,
+      "invIniFin": null,
+      "dif": null
+    },
+    {
+      "producto": "TRIVARIETAL TINTO - MAGNUS",
+      "fecha": "2026-12-30",
+      "dia": "mié",
+      "compras": 0,
+      "vtas": 1,
+      "vtasExt": 0,
+      "cortesias": 0,
+      "salidas": 0,
+      "invEsperado": 1,
       "invIniFin": null,
       "dif": null
     },
@@ -20625,7 +20768,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 17
+        "valor": 35
       }
     ],
     "Vtas Ext": [
@@ -20703,7 +20846,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 19
+        "valor": 39
       }
     ],
     "Salidas": [
@@ -20729,7 +20872,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 2
+        "valor": 4
       }
     ],
     "Compras": [
@@ -20761,12 +20904,12 @@
   },
   "meta": {
     "ventasIziDisponibles": true,
-    "filasApertura": 1601,
+    "filasApertura": 1603,
     "filasInventariosGs": 4914,
     "filasCompras": 2723,
     "filasMatrizChuleton": 1,
-    "filasVentasIzi": 5007,
-    "filasMovInv": 335,
+    "filasVentasIzi": 5114,
+    "filasMovInv": 339,
     "filasDimProducto": 483,
     "warnings": []
   }

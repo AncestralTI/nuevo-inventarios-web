@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:28:11.720Z",
+  "generatedAt": "2026-12-31T08:18:58.038Z",
   "rangoFechas": {
     "desde": "2026-10-26",
     "hasta": "2026-12-31"
@@ -79,14 +79,14 @@
       "weekYear": "202653",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 225.5,
-      "vtasAnc": 1,
-      "vtasPY": 20,
+      "vtasIzi": 234.5,
+      "vtasAnc": 2,
+      "vtasPY": 35,
       "vtasExt": 10,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 256.5,
+      "vtasTot": 281.5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -98,14 +98,14 @@
       "compras": 67,
       "vtasIzi": 20,
       "vtasAnc": 0,
-      "vtasPY": 0,
+      "vtasPY": 5,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 20,
+      "vtasTot": 25,
       "inv": null,
-      "cierre": 47,
+      "cierre": 42,
       "dif": null
     },
     {
@@ -657,7 +657,7 @@
       "fecha": "2026-12-30",
       "dia": "mié",
       "compras": 0,
-      "vtas": 55,
+      "vtas": 64,
       "salidas": 0,
       "invEsperado": 0,
       "invFin": null,
@@ -875,7 +875,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 254.5
+        "valor": 263.5
       }
     ],
     "Vtas Anc": [
@@ -901,7 +901,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 1
+        "valor": 2
       }
     ],
     "Vtas PY": [
@@ -927,7 +927,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 20
+        "valor": 40
       }
     ],
     "Vtas Ext.": [
@@ -1031,7 +1031,7 @@
       },
       {
         "weekYear": "202653",
-        "valor": 285.5
+        "valor": 315.5
       }
     ],
     "Compras": [
@@ -1065,13 +1065,13 @@
     "ventasIziDisponibles": true,
     "filasDimProducto": 483,
     "filasInventariosUnitarios": 0,
-    "filasCompras": 1761,
+    "filasCompras": 1762,
     "filasSalidas": 145,
-    "filasVentasIzi": 7510,
-    "filasVentasPY": 12408,
-    "filasExtras": 23131,
-    "filasMovInv": 335,
-    "filasVentasAncIzi": 5007,
+    "filasVentasIzi": 7517,
+    "filasVentasPY": 12438,
+    "filasExtras": 23208,
+    "filasMovInv": 339,
+    "filasVentasAncIzi": 5114,
     "warnings": []
   }
 }

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T22:05:13.144Z",
+  "generatedAt": "2027-01-01T02:40:25.148Z",
   "rangoFechas": {
     "desde": "2026-10-26",
-    "hasta": "2026-12-31"
+    "hasta": "2027-01-01"
   },
   "categorias": [
     "5. Bebidas alcohólicas",
@@ -6746,30 +6746,30 @@
       "weekYear": "202644",
       "invMenos7": 54,
       "compras": 24,
-      "vtasIzi": 3,
+      "vtasIzi": 0,
       "vtasExt": 13,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 16,
+      "vtasTot": 13,
       "inv": 51,
-      "cierre": 62,
-      "dif": -11
+      "cierre": 65,
+      "dif": -14
     },
     {
       "producto": "Agua con gas",
       "weekYear": "202644",
       "invMenos7": 52,
       "compras": 12,
-      "vtasIzi": 1,
+      "vtasIzi": 0,
       "vtasExt": 19,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 20,
+      "vtasTot": 19,
       "inv": 44,
-      "cierre": 44,
-      "dif": 0
+      "cierre": 45,
+      "dif": -1
     },
     {
       "producto": "BENDITA HOPPY",
@@ -6794,9 +6794,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 2,
+      "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 0,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -6971,14 +6971,14 @@
       "weekYear": "202644",
       "invMenos7": null,
       "compras": 84,
-      "vtasIzi": 1,
+      "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": null,
-      "cierre": 83,
+      "cierre": 84,
       "dif": null
     },
     {
@@ -6989,12 +6989,12 @@
       "vtasIzi": 0,
       "vtasExt": 78,
       "vtasPY": 0,
-      "vtasAnc": 1,
+      "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 79,
+      "vtasTot": 78,
       "inv": 151,
-      "cierre": 79,
-      "dif": 72
+      "cierre": 80,
+      "dif": 71
     },
     {
       "producto": "Coca Cola MINI",
@@ -7019,9 +7019,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 3,
+      "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 3,
+      "vtasTot": 0,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -7031,30 +7031,30 @@
       "weekYear": "202644",
       "invMenos7": 68,
       "compras": 60,
-      "vtasIzi": 2,
+      "vtasIzi": 0,
       "vtasExt": 42,
       "vtasPY": 1,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 45,
+      "vtasTot": 43,
       "inv": 80,
-      "cierre": 83,
-      "dif": -3
+      "cierre": 85,
+      "dif": -5
     },
     {
       "producto": "Curandero",
       "weekYear": "202644",
       "invMenos7": 9,
       "compras": 24,
-      "vtasIzi": 1,
+      "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": 27,
-      "cierre": 32,
-      "dif": -5
+      "cierre": 33,
+      "dif": -6
     },
     {
       "producto": "Fanta",
@@ -7184,9 +7184,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 4,
+      "vtasAnc": 0,
       "salidas": 48,
-      "vtasTot": 52,
+      "vtasTot": 48,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -7361,12 +7361,12 @@
       "weekYear": "202644",
       "invMenos7": null,
       "compras": 0,
-      "vtasIzi": 4,
+      "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
       "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 4,
+      "vtasTot": 0,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -7379,9 +7379,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 1,
+      "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 1,
+      "vtasTot": 0,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -7394,9 +7394,9 @@
       "vtasIzi": 0,
       "vtasExt": 0,
       "vtasPY": 0,
-      "vtasAnc": 2,
+      "vtasAnc": 0,
       "salidas": 0,
-      "vtasTot": 2,
+      "vtasTot": 0,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -9549,11 +9549,11 @@
     "filasInventariosOmuh": 606,
     "filasCompras": 1763,
     "filasSalidas": 146,
-    "filasVentasIzi": 7562,
+    "filasVentasIzi": 7444,
     "filasVentasPY": 12444,
     "filasExtras": 23241,
-    "filasMovInv": 351,
-    "filasVentasAncIzi": 5227,
+    "filasMovInv": 345,
+    "filasVentasAncIzi": 5126,
     "warnings": []
   }
 }

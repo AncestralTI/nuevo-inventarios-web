@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T23:46:07.990Z",
+  "generatedAt": "2027-01-02T03:43:54.146Z",
   "rangoFechas": {
     "desde": "2026-10-26",
-    "hasta": "2027-01-01"
+    "hasta": "2027-01-02"
   },
   "insumos": [
     "Carne Molida 130g",
@@ -487,14 +487,14 @@
       "weekYear": "202645",
       "invMenos7": null,
       "compras": 475,
-      "vtasIzi": 489.5,
+      "vtasIzi": 388.5,
       "vtasAnc": 1,
       "vtasPY": 82,
       "vtasExt": 19,
       "vtasVegg": -6,
       "cortesias": 0,
       "salidas": -1,
-      "vtasTot": 584.5,
+      "vtasTot": 483.5,
       "inv": null,
       "cierre": 0,
       "dif": null
@@ -504,16 +504,16 @@
       "weekYear": "202645",
       "invMenos7": null,
       "compras": 123,
-      "vtasIzi": 57,
+      "vtasIzi": 49,
       "vtasAnc": 0,
       "vtasPY": 23,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 80,
+      "vtasTot": 72,
       "inv": null,
-      "cierre": 43,
+      "cierre": 51,
       "dif": null
     },
     {
@@ -521,16 +521,16 @@
       "weekYear": "202645",
       "invMenos7": null,
       "compras": 17,
-      "vtasIzi": 11,
+      "vtasIzi": 8,
       "vtasAnc": 0,
       "vtasPY": 0,
       "vtasExt": 0,
       "vtasVegg": 0,
       "cortesias": 0,
       "salidas": 0,
-      "vtasTot": 11,
+      "vtasTot": 8,
       "inv": null,
-      "cierre": 6,
+      "cierre": 9,
       "dif": null
     },
     {
@@ -1100,7 +1100,7 @@
     "filasInventariosUnitarios": 0,
     "filasCompras": 1763,
     "filasSalidas": 146,
-    "filasVentasIzi": 7444,
+    "filasVentasIzi": 7281,
     "filasVentasPY": 12444,
     "filasExtras": 23241,
     "filasMovInv": 345,
